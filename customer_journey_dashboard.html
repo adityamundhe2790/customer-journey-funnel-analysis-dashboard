@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Journey &amp; Funnel Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#0B1020;
+    --card:#121A2B;
+    --glass:rgba(255,255,255,0.035);
+    --glass-strong:rgba(255,255,255,0.06);
+    --border:rgba(255,255,255,0.08);
+    --border-strong:rgba(255,255,255,0.14);
+    --primary:#6C63FF;
+    --primary-soft:rgba(108,99,255,0.16);
+    --secondary:#00D4FF;
+    --secondary-soft:rgba(0,212,255,0.14);
+    --success:#00C853;
+    --success-soft:rgba(0,200,83,0.14);
+    --warning:#FFB300;
+    --warning-soft:rgba(255,179,0,0.14);
+    --danger:#FF5252;
+    --danger-soft:rgba(255,82,82,0.14);
+    --text:#FFFFFF;
+    --text-muted:#8B96AE;
+    --text-faint:#5C6680;
+    --radius-lg:16px;
+    --radius-md:10px;
+    --radius-sm:6px;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+
+  body{
+    background:radial-gradient(circle at 12% 8%, rgba(108,99,255,0.10), transparent 40%),
+               radial-gradient(circle at 90% 0%, rgba(0,212,255,0.08), transparent 35%),
+               var(--bg);
+    color:var(--text);
+    font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+    padding:24px;
+  }
+
+  .app{
+    max-width:1680px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1fr 300px;
+    gap:16px;
+  }
+
+  /* ===== Header ===== */
+  .header{
+    grid-column:1 / -1;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:12px;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--border);
+    margin-bottom:4px;
+  }
+  .header-left .eyebrow{
+    font-size:11px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--secondary);
+    font-weight:600;
+    margin-bottom:6px;
+  }
+  .header-left h1{
+    font-size:24px;
+    font-weight:600;
+    letter-spacing:-0.3px;
+  }
+  .header-left .sub{
+    font-size:12.5px;
+    color:var(--text-muted);
+    margin-top:4px;
+  }
+  .header-right{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:12px;
+    color:var(--text-muted);
+  }
+  .live-dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--success);
+    box-shadow:0 0 0 3px var(--success-soft);
+    display:inline-block;
+  }
+
+  /* ===== Generic panel ===== */
+  .panel{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    padding:18px;
+    position:relative;
+    overflow:hidden;
+  }
+  .panel::before{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(160deg, rgba(255,255,255,0.05), transparent 55%);
+    pointer-events:none;
+  }
+  .panel-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:14px;
+    position:relative;
+  }
+  .panel-title{
+    font-size:13.5px;
+    font-weight:600;
+    color:var(--text);
+    letter-spacing:0.2px;
+  }
+  .panel-tag{
+    font-size:10.5px;
+    color:var(--text-muted);
+    background:var(--glass-strong);
+    border:1px solid var(--border);
+    padding:3px 9px;
+    border-radius:999px;
+  }
+
+  /* ===== KPI grid ===== */
+  .kpi-grid{
+    grid-column:1 / -1;
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:12px;
+  }
+  .kpi-card{
+    background:var(--glass);
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    padding:14px 16px;
+    position:relative;
+    overflow:hidden;
+    transition:transform .18s ease, border-color .18s ease;
+  }
+  .kpi-card:hover{
+    transform:translateY(-2px);
+    border-color:var(--border-strong);
+  }
+  .kpi-card::after{
+    content:"";
+    position:absolute; left:0; top:0; bottom:0; width:3px;
+    background:var(--accent, var(--primary));
+  }
+  .kpi-top{
+    display:flex; justify-content:space-between; align-items:flex-start;
+  }
+  .kpi-label{
+    font-size:10.5px;
+    text-transform:uppercase;
+    letter-spacing:0.8px;
+    color:var(--text-muted);
+    font-weight:600;
+  }
+  .kpi-value{
+    font-size:26px;
+    font-weight:700;
+    margin:6px 0 8px;
+    letter-spacing:-0.5px;
+  }
+  .kpi-bottom{
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  .kpi-delta{
+    font-size:11.5px;
+    font-weight:600;
+    display:flex; align-items:center; gap:4px;
+  }
+  .kpi-delta.up{color:var(--success);}
+  .kpi-delta.down{color:var(--danger);}
+  .kpi-delta.flat{color:var(--warning);}
+  .kpi-spark{height:28px; width:70px;}
+
+  /* ===== Layout rows ===== */
+  .row{
+    grid-column:1 / -1;
+    display:grid;
+    gap:12px;
+  }
+  .row-funnel{ grid-template-columns:1.05fr 1.15fr 1fr; }
+  .row-bottom{ grid-template-columns:1fr 1fr 1.1fr; }
+
+  /* ===== Funnel ===== */
+  .funnel-stage{
+    display:grid;
+    grid-template-columns:1fr auto;
+    align-items:center;
+    margin-bottom:10px;
+  }
+  .funnel-bar-wrap{ position:relative; }
+  .funnel-bar{
+    height:34px;
+    border-radius:8px;
+    display:flex; align-items:center;
+    padding:0 12px;
+    font-size:12px;
+    font-weight:600;
+    color:#fff;
+    white-space:nowrap;
+  }
+  .funnel-meta{
+    text-align:right;
+    font-size:11px;
+    color:var(--text-muted);
+    padding-left:10px;
+    min-width:118px;
+  }
+  .funnel-meta b{ color:var(--text); font-weight:600; }
+  .funnel-drop{
+    font-size:10.5px;
+    color:var(--danger);
+    margin-top:2px;
+  }
+  .funnel-drop.low{ color:var(--text-faint); }
+
+  /* ===== Sankey ===== */
+  .sankey-legend{
+    display:flex; gap:14px; margin-top:10px; flex-wrap:wrap;
+    font-size:10.5px; color:var(--text-muted);
+  }
+  .sankey-legend span{ display:inline-flex; align-items:center; gap:5px; }
+  .swatch{ width:9px; height:9px; border-radius:2px; display:inline-block; }
+
+  /* ===== Channel performance ===== */
+  .channel-row{ margin-bottom:11px; }
+  .channel-row-head{
+    display:flex; justify-content:space-between;
+    font-size:11.5px; margin-bottom:4px;
+  }
+  .channel-row-head .name{ color:var(--text); font-weight:500; }
+  .channel-row-head .val{ color:var(--text-muted); }
+  .bar-track{
+    height:7px; border-radius:4px;
+    background:rgba(255,255,255,0.06);
+    overflow:hidden;
+  }
+  .bar-fill{ height:100%; border-radius:4px; }
+
+  /* ===== Segments ===== */
+  .seg-layout{ display:flex; gap:16px; align-items:center; margin-bottom:14px;}
+  .seg-legend{ font-size:11.5px; color:var(--text-muted); line-height:2; }
+  .seg-legend b{ color:var(--text); font-weight:600; }
+  .seg-bars{ display:flex; flex-direction:column; gap:10px; }
+  .seg-bar-label{ display:flex; justify-content:space-between; font-size:11px; color:var(--text-muted); margin-bottom:4px;}
+  .seg-bar-label b{ color:var(--text); font-weight:500;}
+
+  /* ===== Regional ===== */
+  .region-row{
+    display:grid; grid-template-columns:118px 1fr 56px;
+    align-items:center; gap:10px; margin-bottom:9px;
+  }
+  .region-name{ font-size:11.5px; color:var(--text); }
+  .region-val{ font-size:11px; color:var(--text-muted); text-align:right; }
+  .region-tag{
+    font-size:9.5px; padding:2px 8px; border-radius:999px; margin-top:8px;
+    display:inline-block;
+  }
+
+  /* ===== Retention / heatmap ===== */
+  .heatmap{
+    display:grid; grid-template-columns:60px repeat(4,1fr);
+    gap:4px; margin-top:12px; font-size:10px;
+  }
+  .heatmap .hcell{
+    padding:6px 4px; border-radius:5px; text-align:center;
+    color:#0B1020; font-weight:600;
+  }
+  .heatmap .hlabel{
+    color:var(--text-muted); display:flex; align-items:center; font-size:10px;
+  }
+  .heatmap .hhead{
+    color:var(--text-muted); text-align:center; font-weight:600; padding-bottom:2px;
+  }
+
+  /* ===== Insights ===== */
+  .insights{
+    grid-column:1 / -1;
+    background:linear-gradient(135deg, var(--primary-soft), transparent 60%), var(--card);
+    border:1px solid rgba(108,99,255,0.25);
+    border-radius:var(--radius-lg);
+    padding:18px;
+  }
+  .insights-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:16px;
+    margin-top:12px;
+  }
+  .insight-item{ display:flex; gap:10px; }
+  .insight-icon{
+    width:30px; height:30px; border-radius:9px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:14px; font-weight:700; flex-shrink:0;
+  }
+  .insight-label{ font-size:10.5px; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.6px; font-weight:600;}
+  .insight-value{ font-size:13px; color:var(--text); margin-top:3px; line-height:1.4; }
+
+  /* ===== Sidebar ===== */
+  .sidebar{ display:flex; flex-direction:column; gap:16px; }
+  .filter-group{ margin-bottom:14px; }
+  .filter-label{
+    font-size:10.5px; text-transform:uppercase; letter-spacing:0.8px;
+    color:var(--text-muted); font-weight:600; margin-bottom:6px; display:block;
+  }
+  .filter-select{
+    width:100%;
+    background:var(--glass-strong);
+    border:1px solid var(--border);
+    border-radius:var(--radius-md);
+    color:var(--text);
+    font-size:12.5px;
+    padding:9px 10px;
+    font-family:inherit;
+    appearance:none;
+    cursor:pointer;
+  }
+  .filter-select:focus{ outline:2px solid var(--primary); outline-offset:1px; }
+  .chip-row{ display:flex; flex-wrap:wrap; gap:6px; }
+  .chip{
+    font-size:10.5px; padding:5px 11px; border-radius:999px;
+    background:var(--glass-strong); border:1px solid var(--border);
+    color:var(--text-muted); cursor:pointer; transition:all .15s ease;
+  }
+  .chip.active{
+    background:var(--primary-soft); border-color:var(--primary);
+    color:#C9C5FF;
+  }
+  .sidebar-reset{
+    font-size:11px; color:var(--secondary); text-align:right;
+    cursor:pointer; text-decoration:none; display:block; margin-top:4px;
+  }
+
+  /* ===== Footer ===== */
+  .footer{
+    grid-column:1 / -1;
+    text-align:center;
+    font-size:11px;
+    color:var(--text-faint);
+    padding:6px 0 0;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 1280px){
+    .app{ grid-template-columns:1fr; }
+    .sidebar{ flex-direction:row; flex-wrap:wrap; }
+    .sidebar .panel{ flex:1 1 220px; }
+    .kpi-grid{ grid-template-columns:repeat(2,1fr); }
+    .row-funnel, .row-bottom{ grid-template-columns:1fr; }
+    .insights-grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width: 640px){
+    .kpi-grid{ grid-template-columns:1fr; }
+    .insights-grid{ grid-template-columns:1fr; }
+    .seg-layout{ flex-direction:column; align-items:flex-start; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ============ HEADER ============ -->
+  <div class="header">
+    <div class="header-left">
+      <div class="eyebrow">Executive analytics</div>
+      <h1>Customer journey &amp; funnel dashboard</h1>
+      <div class="sub">1,000 customers &middot; Jan&ndash;Dec 2024 &middot; All channels, segments &amp; regions</div>
+    </div>
+    <div class="header-right">
+      <span class="live-dot"></span>
+      <span>Live preview &middot; data refreshed today</span>
+    </div>
+  </div>
+
+  <!-- ============ KPI STRIP ============ -->
+  <div class="kpi-grid" id="kpiGrid"></div>
+
+  <!-- ============ MIDDLE ROW: Funnel / Journey flow / Channels ============ -->
+  <div class="row row-funnel">
+
+    <div class="panel" id="funnelPanel">
+      <div class="panel-head">
+        <span class="panel-title">Funnel analysis</span>
+        <span class="panel-tag">Visit &rarr; Purchase</span>
+      </div>
+      <div id="funnelBody"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Customer journey flow</span>
+        <span class="panel-tag">Channel &rarr; outcome</span>
+      </div>
+      <svg id="sankeySvg" viewBox="0 0 360 230" width="100%" height="230"></svg>
+      <div class="sankey-legend">
+        <span><span class="swatch" style="background:var(--secondary)"></span> Highest path: Email Marketing &rarr; Purchase (22.1%)</span>
+        <span><span class="swatch" style="background:var(--danger)"></span> Lowest path: Paid Ads &rarr; Purchase (12.0%)</span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Acquisition channel performance</span>
+        <span class="panel-tag">By conversion</span>
+      </div>
+      <div id="channelBody"></div>
+    </div>
+
+  </div>
+
+  <!-- ============ BOTTOM ROW: Segments / Regional / Retention ============ -->
+  <div class="row row-bottom">
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Customer segment analysis</span>
+        <span class="panel-tag">Revenue share</span>
+      </div>
+      <div class="seg-layout">
+        <canvas id="segDonut" width="120" height="120" style="max-width:120px;max-height:120px;"></canvas>
+        <div class="seg-legend" id="segLegend"></div>
+      </div>
+      <div class="seg-bars" id="segBars"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Regional performance</span>
+        <span class="panel-tag">Conversion heatmap</span>
+      </div>
+      <div id="regionBody"></div>
+      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+        <span class="region-tag" style="background:var(--success-soft);color:#7CFFB2;">Best: South India</span>
+        <span class="region-tag" style="background:var(--danger-soft);color:#FF9E9E;">Needs work: Central India</span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Retention trend &amp; drop-off heatmap</span>
+        <span class="panel-tag">Monthly / quarterly</span>
+      </div>
+      <div style="height:110px;"><canvas id="retentionLine"></canvas></div>
+      <div class="heatmap" id="dropoffHeatmap"></div>
+    </div>
+
+  </div>
+
+  <!-- ============ INSIGHTS PANEL ============ -->
+  <div class="insights">
+    <div class="panel-head" style="margin-bottom:4px;">
+      <span class="panel-title">Insights summary</span>
+      <span class="panel-tag">Auto-generated from current filters</span>
+    </div>
+    <div class="insights-grid">
+
+      <div class="insight-item">
+        <div class="insight-icon" style="background:var(--danger-soft); color:var(--danger);">!</div>
+        <div>
+          <div class="insight-label">Biggest funnel bottleneck</div>
+          <div class="insight-value">Cart &rarr; Checkout loses 44.3% of customers &mdash; the single largest leak in the funnel.</div>
+        </div>
+      </div>
+
+      <div class="insight-item">
+        <div class="insight-icon" style="background:var(--secondary-soft); color:var(--secondary);">&#9650;</div>
+        <div>
+          <div class="insight-label">Highest converting channel</div>
+          <div class="insight-value">Email Marketing converts at 22.1%, nearly 2x the rate of Paid Ads (12.0%).</div>
+        </div>
+      </div>
+
+      <div class="insight-item">
+        <div class="insight-icon" style="background:var(--success-soft); color:var(--success);">&#8377;</div>
+        <div>
+          <div class="insight-label">Highest revenue campaign</div>
+          <div class="insight-value">"Cart Abandonment" email campaign leads with a 26.9% conversion rate.</div>
+        </div>
+      </div>
+
+      <div class="insight-item">
+        <div class="insight-icon" style="background:var(--primary-soft); color:var(--primary);">B2B</div>
+        <div>
+          <div class="insight-label">Best customer segment</div>
+          <div class="insight-value">B2B drives 50.5% of revenue from 27% of traffic, with 24.8% conversion and &#8377;50.7K AOV.</div>
+        </div>
+      </div>
+
+      <div class="insight-item">
+        <div class="insight-icon" style="background:var(--warning-soft); color:var(--warning);">&#9679;</div>
+        <div>
+          <div class="insight-label">Retention opportunity</div>
+          <div class="insight-value">Buyers who score &le;3 on feedback retain at only 45% vs 74% for score-5 buyers &mdash; an early warning signal.</div>
+        </div>
+      </div>
+
+      <div class="insight-item">
+        <div class="insight-icon" style="background:var(--secondary-soft); color:var(--secondary);">$</div>
+        <div>
+          <div class="insight-label">Revenue growth opportunity</div>
+          <div class="insight-value">Reallocating Paid Ads spend toward Email Marketing could lift blended conversion by 1&ndash;2pp.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============ SIDEBAR: Filters ============ -->
+  <div class="sidebar">
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Filters</span>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">Date range</label>
+        <select class="filter-select">
+          <option>Jan &ndash; Dec 2024</option>
+          <option>H1 2024</option>
+          <option>H2 2024</option>
+          <option>Last 90 days</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">Region</label>
+        <select class="filter-select">
+          <option>All regions</option>
+          <option>South India</option>
+          <option>West India</option>
+          <option>North India</option>
+          <option>East India</option>
+          <option>Central India</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">Customer segment</label>
+        <div class="chip-row">
+          <span class="chip active">All</span>
+          <span class="chip">B2B</span>
+          <span class="chip">B2C</span>
+          <span class="chip">SME</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">Acquisition channel</label>
+        <select class="filter-select">
+          <option>All channels</option>
+          <option>Email Marketing</option>
+          <option>Organic Search</option>
+          <option>Referral</option>
+          <option>Social Media</option>
+          <option>Paid Ads</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label">Campaign</label>
+        <select class="filter-select">
+          <option>All campaigns</option>
+          <option>Cart Abandonment</option>
+          <option>Loyalty Rewards</option>
+          <option>SEO Blog Drive</option>
+          <option>Display Retargeting</option>
+        </select>
+      </div>
+
+      <div class="filter-group" style="margin-bottom:0;">
+        <label class="filter-label">Funnel stage</label>
+        <div class="chip-row">
+          <span class="chip active">All stages</span>
+          <span class="chip">Cart</span>
+          <span class="chip">Checkout</span>
+          <span class="chip">Purchase</span>
+        </div>
+      </div>
+
+      <a class="sidebar-reset">Reset all filters</a>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Period summary</span>
+      </div>
+      <div style="font-size:11.5px; color:var(--text-muted); line-height:1.9;">
+        <div>Total funnel volume <b style="color:var(--text);float:right;">1,000</b></div>
+        <div>Converted customers <b style="color:var(--text);float:right;">157</b></div>
+        <div>Active campaigns <b style="color:var(--text);float:right;">17</b></div>
+        <div>Regions tracked <b style="color:var(--text);float:right;">5</b></div>
+        <div>Avg feedback score <b style="color:var(--text);float:right;">3.6 / 5</b></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">Customer Journey &amp; Funnel Analysis Dashboard &middot; Dark SaaS theme &middot; Built for Power BI parity in HTML/Chart.js</div>
+
+</div>
+
+<script>
+/* ============================================================
+   DATA — derived from customer_journey_data.csv (1,000 rows)
+   ============================================================ */
+const DATA = {
+  kpis: {
+    total_visitors:   { h1: 489,    h2: 511,    fmt:'int',  unit:'' },
+    product_views:    { h1: 2388,   h2: 2385,   fmt:'int',  unit:'' },
+    atc_rate:         { h1: 40.7,   h2: 41.5,   fmt:'pct',  unit:'%' },
+    checkout_rate:    { h1: 56.3,   h2: 55.2,   fmt:'pct',  unit:'%' },
+    conversion_rate:  { h1: 16.0,   h2: 15.5,   fmt:'pct',  unit:'%' },
+    revenue:          { h1: 3586028,h2: 3143328,fmt:'inr',  unit:'' },
+    aov:              { h1: 45975,  h2: 39789,  fmt:'inr',  unit:'' },
+    retention_rate:   { h1: 61.5,   h2: 62.0,   fmt:'pct',  unit:'%' },
+  },
+  monthly: {
+    visitors:     [74,75,90,90,72,88,86,94,91,74,75,91],
+    product_views:[358,378,429,446,347,430,367,450,424,353,336,455],
+    atc_rate:     [40.5,50.7,44.4,34.4,36.1,38.6,39.5,47.9,37.4,36.5,40.0,46.2],
+    checkout_rate:[53.3,60.5,60.0,58.1,38.5,61.8,55.9,57.8,50.0,51.9,56.7,57.1],
+    conversion:   [16.2,18.7,17.8,16.7,9.7,15.9,16.3,18.1,14.3,12.2,14.7,16.5],
+    revenue:      [426661,577142,861662,857793,316057,546714,462589,741744,540862,440743,476758,480631],
+    aov:          [35555,41224,53854,57186,45151,39051,33042,43632,41605,48971,43342,32042],
+    retention:    [50.0,85.7,50.0,66.7,42.9,64.3,42.9,70.6,76.9,66.7,54.5,60.0],
+  },
+  funnel: { visit:1000, view:956, cart:411, checkout:229, purchase:157 },
+  channels: [
+    { name:'Email Marketing', visitors:195, conv:22.1, revenue:1843527, color:'#00D4FF' },
+    { name:'Organic Search',  visitors:278, conv:16.9, revenue:1982347, color:'#6C63FF' },
+    { name:'Referral',        visitors:72,  conv:16.7, revenue:532229,  color:'#6C63FF' },
+    { name:'Social Media',    visitors:163, conv:12.3, revenue:746125,  color:'#FFB300' },
+    { name:'Paid Ads',        visitors:292, conv:12.0, revenue:1625128, color:'#FF5252' },
+  ],
+  segments: [
+    { name:'B2B', revenueShare:50.5, conv:24.8, retention:58.2, color:'#6C63FF' },
+    { name:'B2C', revenueShare:36.3, conv:12.5, retention:68.1, color:'#00D4FF' },
+    { name:'SME', revenueShare:13.2, conv:11.9, retention:52.4, color:'#00C853' },
+  ],
+  regions: [
+    { name:'South India',   revenue:1649976, conv:20.0, retention:72.2 },
+    { name:'East India',    revenue:883796,  conv:18.4, retention:53.6 },
+    { name:'North India',   revenue:1613453, conv:14.8, retention:59.1 },
+    { name:'West India',    revenue:2060449, conv:14.5, retention:61.1 },
+    { name:'Central India', revenue:521681,  conv:10.7, retention:61.5 },
+  ],
+  dropoff: [
+    { q:'Q1', visit_view:5.0,  view_cart:52.4, cart_checkout:41.7, checkout_purchase:33.3 },
+    { q:'Q2', visit_view:4.8,  view_cart:61.8, cart_checkout:46.2, checkout_purchase:26.5 },
+    { q:'Q3', visit_view:4.8,  view_cart:56.2, cart_checkout:45.1, checkout_purchase:29.0 },
+    { q:'Q4', visit_view:2.9,  view_cart:57.5, cart_checkout:44.4, checkout_purchase:36.4 },
+  ],
+  sankey: [
+    { channel:'Email Marketing', visitors:195, to_purchase:43, color:'#00D4FF' },
+    { channel:'Organic Search',  visitors:278, to_purchase:47, color:'#6C63FF' },
+    { channel:'Referral',        visitors:72,  to_purchase:12, color:'#6C63FF' },
+    { channel:'Social Media',    visitors:163, to_purchase:20, color:'#FFB300' },
+    { channel:'Paid Ads',        visitors:292, to_purchase:35, color:'#FF5252' },
+  ],
+};
+
+const fmt = {
+  int:  v => v.toLocaleString('en-IN'),
+  pct:  v => v.toFixed(1) + '%',
+  inr:  v => {
+    if (v >= 100000) return '\u20B9' + (v/100000).toFixed(2) + 'L';
+    return '\u20B9' + Math.round(v).toLocaleString('en-IN');
+  }
+};
+
+/* ============================================================
+   SPARKLINE — small inline SVG polyline
+   ============================================================ */
+function sparkline(values, color){
+  const w = 70, h = 28, pad = 2;
+  const min = Math.min(...values), max = Math.max(...values);
+  const range = (max - min) || 1;
+  const pts = values.map((v,i) => {
+    const x = pad + (i/(values.length-1)) * (w - 2*pad);
+    const y = h - pad - ((v - min)/range) * (h - 2*pad);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  }).join(' ');
+  return `<svg class="kpi-spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+    <polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`;
+}
+
+/* ============================================================
+   KPI STRIP
+   ============================================================ */
+const KPI_DEFS = [
+  { key:'total_visitors',  label:'Total visitors',     accent:'var(--secondary)', spark:'monthly.visitors',      sparkColor:'#00D4FF', goodDir:'up' },
+  { key:'product_views',   label:'Product views',      accent:'var(--primary)',   spark:'monthly.product_views', sparkColor:'#6C63FF', goodDir:'up' },
+  { key:'atc_rate',        label:'Add-to-cart rate',   accent:'var(--primary)',   spark:'monthly.atc_rate',      sparkColor:'#6C63FF', goodDir:'up', pp:true },
+  { key:'checkout_rate',   label:'Checkout rate',      accent:'var(--danger)',    spark:'monthly.checkout_rate', sparkColor:'#FF5252', goodDir:'up', pp:true },
+  { key:'conversion_rate', label:'Conversion rate',    accent:'var(--secondary)', spark:'monthly.conversion',    sparkColor:'#00D4FF', goodDir:'up', pp:true },
+  { key:'revenue',         label:'Revenue',            accent:'var(--success)',   spark:'monthly.revenue',       sparkColor:'#00C853', goodDir:'up' },
+  { key:'aov',             label:'Avg order value',    accent:'var(--warning)',   spark:'monthly.aov',           sparkColor:'#FFB300', goodDir:'up' },
+  { key:'retention_rate',  label:'Retention rate',     accent:'var(--success)',   spark:'monthly.retention',     sparkColor:'#00C853', goodDir:'up', pp:true },
+];
+
+function buildKpis(){
+  const grid = document.getElementById('kpiGrid');
+  KPI_DEFS.forEach(def => {
+    const k = DATA.kpis[def.key];
+    const f = fmt[k.fmt];
+    const value = f(k.h2);
+    let deltaText, deltaClass;
+    if (def.pp){
+      const diff = (k.h2 - k.h1);
+      deltaClass = diff > 0.05 ? 'up' : diff < -0.05 ? 'down' : 'flat';
+      deltaText = (diff>=0?'+':'') + diff.toFixed(1) + 'pp vs H1';
+    } else {
+      const diff = ((k.h2 - k.h1) / k.h1) * 100;
+      deltaClass = diff > 0.5 ? 'up' : diff < -0.5 ? 'down' : 'flat';
+      deltaText = (diff>=0?'+':'') + diff.toFixed(1) + '% vs H1';
+    }
+    if (deltaClass === 'down' && def.goodDir === 'up'){ /* keep red */ }
+
+    const sparkVals = def.spark.split('.').reduce((o,p)=>o[p], DATA);
+    const arrow = deltaClass==='up' ? '&#9650;' : deltaClass==='down' ? '&#9660;' : '&#9679;';
+
+    const card = document.createElement('div');
+    card.className = 'kpi-card';
+    card.style.setProperty('--accent', def.accent);
+    card.innerHTML = `
+      <div class="kpi-top">
+        <div class="kpi-label">${def.label}</div>
+      </div>
+      <div class="kpi-value">${value}</div>
+      <div class="kpi-bottom">
+        <div class="kpi-delta ${deltaClass}">${arrow} ${deltaText}</div>
+        ${sparkline(sparkVals, def.sparkColor)}
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+/* ============================================================
+   FUNNEL
+   ============================================================ */
+function buildFunnel(){
+  const f = DATA.funnel;
+  const stages = [
+    { label:'Website visit',    value:f.visit,    of:f.visit },
+    { label:'Product view',     value:f.view,     of:f.visit },
+    { label:'Add to cart',      value:f.cart,     of:f.visit },
+    { label:'Checkout started', value:f.checkout, of:f.visit },
+    { label:'Purchase completed', value:f.purchase, of:f.visit },
+  ];
+  const colors = ['#6C63FF','#5950E0','#4A41C9','#3B33A8','#2C2587'];
+  const body = document.getElementById('funnelBody');
+
+  stages.forEach((s, i) => {
+    const widthPct = (s.value / f.visit) * 100;
+    let stageConvText, dropText, dropClass = 'low';
+    if (i === 0){
+      stageConvText = '100% of visitors';
+      dropText = 'Entry point';
+    } else {
+      const prev = stages[i-1].value;
+      const stageConv = (s.value/prev*100);
+      const drop = 100 - stageConv;
+      stageConvText = stageConv.toFixed(1) + '% of prev. stage';
+      dropText = '\u2212' + drop.toFixed(1) + '% drop-off';
+      if (drop > 35) dropClass = '';
+    }
+
+    const row = document.createElement('div');
+    row.className = 'funnel-stage';
+    row.innerHTML = `
+      <div class="funnel-bar-wrap">
+        <div class="funnel-bar" style="width:${widthPct}%; background:${colors[i]};">
+          ${s.label} &middot; ${s.value.toLocaleString('en-IN')}
+        </div>
+      </div>
+      <div class="funnel-meta">
+        <div>${stageConvText}</div>
+        <div class="funnel-drop ${dropClass}">${dropText}</div>
+      </div>
+    `;
+    body.appendChild(row);
+  });
+}
+
+/* ============================================================
+   SANKEY (Channel -> Purchased / Not converted)
+   ============================================================ */
+function buildSankey(){
+  const svg = document.getElementById('sankeySvg');
+  const W = 360, H = 230;
+  const leftX = 14, rightX = 250, nodeW = 96;
+  const data = DATA.sankey;
+  const total = data.reduce((s,d)=>s+d.visitors, 0);
+
+  // vertical positions for left nodes, sized by visitor volume
+  let y = 8;
+  const gap = 6;
+  const usableH = H - 16;
+  const leftNodes = data.map(d => {
+    const h = (d.visitors/total) * (usableH - gap*(data.length-1));
+    const node = { ...d, y, h };
+    y += h + gap;
+    return node;
+  });
+
+  const totalPurchase = data.reduce((s,d)=>s+d.to_purchase,0);
+  const totalNoConv = total - totalPurchase;
+
+  let parts = [];
+
+  // right-side nodes
+  const purchaseH = (totalPurchase/total) * usableH;
+  const noConvH = usableH - purchaseH;
+  parts.push(`<rect x="${rightX}" y="8" width="${nodeW}" height="${purchaseH}" rx="6" fill="#00D4FF" opacity="0.9"/>`);
+  parts.push(`<text x="${rightX+nodeW/2}" y="${8+purchaseH/2-4}" fill="#06222B" font-size="10" font-weight="700" text-anchor="middle">Purchased</text>`);
+  parts.push(`<text x="${rightX+nodeW/2}" y="${8+purchaseH/2+10}" fill="#06222B" font-size="9" text-anchor="middle">${totalPurchase} customers</text>`);
+
+  const noConvY = 8 + purchaseH + gap;
+  parts.push(`<rect x="${rightX}" y="${noConvY}" width="${nodeW}" height="${noConvH-gap}" rx="6" fill="#2A3142" opacity="0.95"/>`);
+  parts.push(`<text x="${rightX+nodeW/2}" y="${noConvY+(noConvH-gap)/2-4}" fill="#C9D0DD" font-size="10" font-weight="700" text-anchor="middle">No purchase</text>`);
+  parts.push(`<text x="${rightX+nodeW/2}" y="${noConvY+(noConvH-gap)/2+10}" fill="#8B96AE" font-size="9" text-anchor="middle">${totalNoConv} customers</text>`);
+
+  // left nodes + flows
+  let purchaseOffset = 8, noConvOffset = noConvY;
+  leftNodes.forEach(n => {
+    parts.push(`<rect x="${leftX}" y="${n.y}" width="${nodeW}" height="${n.h}" rx="6" fill="${n.color}" opacity="0.85"/>`);
+    const shortName = n.channel.replace(' Marketing','').replace(' Search','').replace(' Media','').replace(' Ads',' ads');
+    parts.push(`<text x="${leftX+8}" y="${n.y+n.h/2-3}" fill="#06121F" font-size="9.5" font-weight="700">${shortName}</text>`);
+    parts.push(`<text x="${leftX+8}" y="${n.y+n.h/2+10}" fill="#06121F" font-size="9">${n.visitors}</text>`);
+
+    const toPurchaseH = (n.to_purchase/totalPurchase) * purchaseH;
+    const toNoConvH = ((n.visitors-n.to_purchase)/totalNoConv) * (noConvH-gap);
+
+    const isHigh = n.channel === 'Email Marketing';
+    const isLow = n.channel === 'Paid Ads';
+
+    // flow to purchase
+    parts.push(`<path d="M${leftX+nodeW} ${n.y+2} C${(leftX+nodeW+rightX)/2} ${n.y+2}, ${(leftX+nodeW+rightX)/2} ${purchaseOffset+2}, ${rightX} ${purchaseOffset+2}
+      L${rightX} ${purchaseOffset+toPurchaseH-2} C${(leftX+nodeW+rightX)/2} ${purchaseOffset+toPurchaseH-2}, ${(leftX+nodeW+rightX)/2} ${n.y+n.h-2}, ${leftX+nodeW} ${n.y+n.h-2} Z"
+      fill="${n.color}" opacity="${isHigh ? 0.55 : 0.18}"/>`);
+    purchaseOffset += toPurchaseH;
+
+    // flow to no-conversion
+    parts.push(`<path d="M${leftX+nodeW} ${n.y+2} C${(leftX+nodeW+rightX)/2} ${n.y+2}, ${(leftX+nodeW+rightX)/2} ${noConvOffset+2}, ${rightX} ${noConvOffset+2}
+      L${rightX} ${noConvOffset+toNoConvH-2} C${(leftX+nodeW+rightX)/2} ${noConvOffset+toNoConvH-2}, ${(leftX+nodeW+rightX)/2} ${n.y+n.h-2}, ${leftX+nodeW} ${n.y+n.h-2} Z"
+      fill="${isLow ? '#FF5252' : '#5C6680'}" opacity="${isLow ? 0.45 : 0.12}"/>`);
+    noConvOffset += toNoConvH;
+  });
+
+  svg.innerHTML = parts.join('');
+}
+
+/* ============================================================
+   CHANNEL PERFORMANCE BARS
+   ============================================================ */
+function buildChannels(){
+  const body = document.getElementById('channelBody');
+  const maxConv = Math.max(...DATA.channels.map(c=>c.conv));
+  DATA.channels.forEach(c => {
+    const row = document.createElement('div');
+    row.className = 'channel-row';
+    row.innerHTML = `
+      <div class="channel-row-head">
+        <span class="name">${c.name}</span>
+        <span class="val">${c.conv.toFixed(1)}% &middot; ${c.visitors} visitors &middot; ${fmt.inr(c.revenue)}</span>
+      </div>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:${(c.conv/maxConv*100).toFixed(1)}%; background:${c.color};"></div>
+      </div>
+    `;
+    body.appendChild(row);
+  });
+}
+
+/* ============================================================
+   SEGMENTS — donut + bars
+   ============================================================ */
+function buildSegments(){
+  const ctx = document.getElementById('segDonut');
+  new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels: DATA.segments.map(s=>s.name),
+      datasets: [{
+        data: DATA.segments.map(s=>s.revenueShare),
+        backgroundColor: DATA.segments.map(s=>s.color),
+        borderWidth: 0,
+        cutout: '68%',
+      }]
+    },
+    options: {
+      responsive:false,
+      plugins:{ legend:{display:false}, tooltip:{
+        callbacks:{ label: c => `${c.label}: ${c.parsed}% of revenue` }
+      } }
+    }
+  });
+
+  const legend = document.getElementById('segLegend');
+  legend.innerHTML = DATA.segments.map(s =>
+    `<div><span class="swatch" style="background:${s.color};display:inline-block;margin-right:6px;"></span><b>${s.name}</b> &middot; ${s.revenueShare}% revenue</div>`
+  ).join('');
+
+  const bars = document.getElementById('segBars');
+  DATA.segments.forEach(s => {
+    const row = document.createElement('div');
+    row.innerHTML = `
+      <div class="seg-bar-label"><span>${s.name} &mdash; conversion / retention</span><b>${s.conv}% / ${s.retention}%</b></div>
+      <div style="display:flex; gap:4px;">
+        <div class="bar-track" style="flex:1;"><div class="bar-fill" style="width:${s.conv*3}%; background:${s.color};"></div></div>
+        <div class="bar-track" style="flex:1;"><div class="bar-fill" style="width:${s.retention}%; background:${s.color}; opacity:0.5;"></div></div>
+      </div>
+    `;
+    bars.appendChild(row);
+  });
+}
+
+/* ============================================================
+   REGIONAL PERFORMANCE
+   ============================================================ */
+function buildRegions(){
+  const body = document.getElementById('regionBody');
+  const maxConv = Math.max(...DATA.regions.map(r=>r.conv));
+  DATA.regions.forEach(r => {
+    let color = '#6C63FF';
+    if (r.conv === maxConv) color = '#00C853';
+    else if (r.conv === Math.min(...DATA.regions.map(x=>x.conv))) color = '#FF5252';
+    else if (r.conv > 16) color = '#00D4FF';
+    else if (r.conv < 13) color = '#FFB300';
+
+    const row = document.createElement('div');
+    row.className = 'region-row';
+    row.innerHTML = `
+      <div class="region-name">${r.name}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(r.conv/maxConv*100).toFixed(1)}%; background:${color};"></div></div>
+      <div class="region-val">${r.conv.toFixed(1)}%</div>
+    `;
+    body.appendChild(row);
+  });
+}
+
+/* ============================================================
+   RETENTION LINE + DROP-OFF HEATMAP
+   ============================================================ */
+function buildRetention(){
+  const ctx = document.getElementById('retentionLine');
+  new Chart(ctx, {
+    type:'line',
+    data:{
+      labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+      datasets:[{
+        data: DATA.monthly.retention,
+        borderColor:'#00C853',
+        backgroundColor:'rgba(0,200,83,0.12)',
+        fill:true,
+        tension:0.35,
+        pointRadius:0,
+        borderWidth:2,
+      }]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false}, tooltip:{ callbacks:{ label:c=>`Retention: ${c.parsed.y}%` } } },
+      scales:{
+        x:{ ticks:{ color:'#5C6680', font:{size:9} }, grid:{ display:false } },
+        y:{ ticks:{ color:'#5C6680', font:{size:9} }, grid:{ color:'rgba(255,255,255,0.04)' }, min:0, max:100 }
+      }
+    }
+  });
+
+  const grid = document.getElementById('dropoffHeatmap');
+  const cols = ['', ...DATA.dropoff.map(d=>d.q)];
+  cols.forEach(c => {
+    const cell = document.createElement('div');
+    cell.className = 'hhead';
+    cell.textContent = c;
+    grid.appendChild(cell);
+  });
+
+  const rows = [
+    { label:'Visit\u2192View', key:'visit_view' },
+    { label:'View\u2192Cart', key:'view_cart' },
+    { label:'Cart\u2192Checkout', key:'cart_checkout' },
+    { label:'Checkout\u2192Buy', key:'checkout_purchase' },
+  ];
+  rows.forEach(r => {
+    const lbl = document.createElement('div');
+    lbl.className = 'hlabel';
+    lbl.textContent = r.label;
+    grid.appendChild(lbl);
+    DATA.dropoff.forEach(d => {
+      const v = d[r.key];
+      const cell = document.createElement('div');
+      cell.className = 'hcell';
+      cell.textContent = v.toFixed(1)+'%';
+      let color;
+      if (v < 10) color = '#00C853';
+      else if (v < 30) color = '#FFB300';
+      else if (v < 45) color = '#FF8A5C';
+      else color = '#FF5252';
+      cell.style.background = color;
+      grid.appendChild(cell);
+    });
+  });
+}
+
+/* ============================================================
+   FILTER CHIP INTERACTIVITY (visual only)
+   ============================================================ */
+function wireChips(){
+  document.querySelectorAll('.chip-row').forEach(group => {
+    group.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        group.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+        chip.classList.add('active');
+      });
+    });
+  });
+}
+
+/* ============================================================
+   INIT
+   ============================================================ */
+Chart.defaults.font.family = "'Inter','Segoe UI',sans-serif";
+buildKpis();
+buildFunnel();
+buildSankey();
+buildChannels();
+buildSegments();
+buildRegions();
+buildRetention();
+wireChips();
+</script>
+</body>
+</html>

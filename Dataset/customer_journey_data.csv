@@ -1,0 +1,1001 @@
+Customer_ID,Customer_Name,Customer_Segment,Age_Group,Region,Acquisition_Channel,Campaign_Name,Website_Visit_Date,Page_Views,Product_Viewed,Add_to_Cart,Checkout_Started,Purchase_Completed,Purchase_Value,Session_Duration_Seconds,Bounce_Status,Customer_Feedback_Score,Customer_Retention_Status,Funnel_Stage,Conversion_Status
+CUST93810,Divya Sharma,B2B,25-34,North India,Organic Search,Content Marketing,2024-10-06,2,Keyboard,Yes,Yes,Yes,51649.17,133,No,5,Retained,Purchase,Converted
+CUST68878,Komal Verma,SME,18-24,East India,Email Marketing,Seasonal Offer,2024-05-22,2,Gaming Console,Yes,Yes,Yes,53492.8,166,No,5,Churned,Purchase,Converted
+CUST70217,Gaurav Singh,SME,25-34,West India,Social Media,Facebook Festive,2024-07-04,5,SSD Drive,Yes,No,No,0.0,315,No,4,Not Applicable,Consideration,Not Converted
+CUST23238,Deepak Verma,B2C,45-54,North India,Paid Ads,Display Retargeting,2024-12-25,8,Router,Yes,No,No,0.0,30,No,3,Not Applicable,Consideration,Not Converted
+CUST42087,Amit Bose,B2C,55+,West India,Paid Ads,Display Retargeting,2024-01-29,3,Laptop,No,No,No,0.0,178,No,3,Not Applicable,Interest,Not Converted
+CUST84341,Madhuri Agarwal,B2C,25-34,East India,Email Marketing,Cart Abandonment,2024-05-15,2,SSD Drive,No,No,No,0.0,295,No,1,Not Applicable,Interest,Not Converted
+CUST86622,Shruti Pandey,B2B,25-34,Central India,Organic Search,Google Organic Push,2024-02-16,6,Fitness Band,Yes,No,No,0.0,301,No,2,Not Applicable,Consideration,Not Converted
+CUST60019,Vivek Bose,B2C,55+,East India,Organic Search,Content Marketing,2024-02-28,5,Speaker,No,No,No,0.0,129,No,3,Not Applicable,Interest,Not Converted
+CUST54587,Divya Nair,B2C,25-34,Central India,Social Media,LinkedIn B2B Drive,2024-09-13,6,Speaker,No,No,No,0.0,330,No,2,Not Applicable,Interest,Not Converted
+CUST89818,Sanjay Kumar,B2C,18-24,Central India,Referral,Partner Program,2024-11-02,3,Laptop,Yes,Yes,No,0.0,165,No,4,Not Applicable,Intent,Not Converted
+CUST41385,Ananya Shah,SME,55+,North India,Paid Ads,Google Ads Q1,2024-09-29,6,Tablet,No,No,No,0.0,239,No,2,Not Applicable,Interest,Not Converted
+CUST89507,Shruti Mehta,SME,35-44,West India,Email Marketing,Loyalty Rewards,2024-12-09,5,Monitor,No,No,No,0.0,288,No,2,Not Applicable,Interest,Not Converted
+CUST42493,Kiran Gupta,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-12-28,5,Headphones,Yes,Yes,Yes,30980.96,287,No,4,Churned,Purchase,Converted
+CUST84847,Ashish Chatterjee,B2C,25-34,South India,Organic Search,Content Marketing,2024-08-08,4,Keyboard,No,No,No,0.0,384,No,2,Not Applicable,Interest,Not Converted
+CUST98259,Shweta Desai,B2C,25-34,South India,Social Media,Instagram Reels Push,2024-04-08,2,Monitor,Yes,Yes,Yes,58303.93,430,No,5,Retained,Purchase,Converted
+CUST95477,Gaurav Saxena,B2C,18-24,East India,Organic Search,Google Organic Push,2024-09-05,4,Fitness Band,Yes,Yes,Yes,48288.95,270,No,4,Churned,Purchase,Converted
+CUST69638,Suresh Pillai,B2B,35-44,East India,Email Marketing,Loyalty Rewards,2024-03-20,2,Headphones,No,No,No,0.0,190,No,2,Not Applicable,Interest,Not Converted
+CUST17492,Ananya Tiwari,B2C,45-54,West India,Organic Search,Content Marketing,2024-02-11,7,Smartphone,No,No,No,0.0,205,No,2,Not Applicable,Interest,Not Converted
+CUST40828,Anjali Singh,SME,35-44,West India,Organic Search,SEO Blog Drive,2024-08-02,5,Printer,No,No,No,0.0,377,No,2,Not Applicable,Interest,Not Converted
+CUST41285,Aditya Rao,B2C,35-44,South India,Referral,Partner Program,2024-01-05,4,Printer,No,No,No,0.0,280,No,1,Not Applicable,Interest,Not Converted
+CUST37938,Nikhil Verma,B2C,25-34,North India,Organic Search,Google Organic Push,2024-03-21,4,Speaker,No,No,No,0.0,57,No,2,Not Applicable,Interest,Not Converted
+CUST11025,Pankaj Saxena,B2B,55+,North India,Social Media,LinkedIn B2B Drive,2024-02-29,7,SSD Drive,No,No,No,0.0,66,No,1,Not Applicable,Interest,Not Converted
+CUST89276,Pooja Srivastava,B2C,35-44,East India,Paid Ads,Display Retargeting,2024-01-27,2,Keyboard,No,No,No,0.0,404,No,1,Not Applicable,Interest,Not Converted
+CUST44335,Amit Iyer,B2C,35-44,West India,Organic Search,Content Marketing,2024-03-17,5,Fitness Band,Yes,No,No,0.0,336,No,3,Not Applicable,Consideration,Not Converted
+CUST15482,Nisha Mishra,SME,45-54,East India,Social Media,Instagram Reels Push,2024-12-15,3,Smartphone,No,No,No,0.0,87,No,3,Not Applicable,Interest,Not Converted
+CUST30257,Meera Bhatt,B2C,45-54,North India,Paid Ads,Meta Campaign Pro,2024-06-19,6,Keyboard,No,No,No,0.0,191,No,3,Not Applicable,Interest,Not Converted
+CUST42527,Ritika Joshi,B2B,18-24,East India,Social Media,Instagram Reels Push,2024-04-12,7,Monitor,No,No,No,0.0,273,No,1,Not Applicable,Interest,Not Converted
+CUST96511,Sanjay Rao,B2C,45-54,Central India,Organic Search,Content Marketing,2024-09-17,4,Fitness Band,No,No,No,0.0,93,No,3,Not Applicable,Interest,Not Converted
+CUST25118,Aditya Joshi,B2B,55+,North India,Email Marketing,Seasonal Offer,2024-06-09,4,Speaker,Yes,No,No,0.0,207,No,3,Not Applicable,Consideration,Not Converted
+CUST78146,Gaurav Khanna,B2B,35-44,West India,Paid Ads,Google Ads Q1,2024-12-06,8,Printer,Yes,No,No,0.0,340,No,3,Not Applicable,Consideration,Not Converted
+CUST49363,Nikhil Nair,B2B,25-34,West India,Paid Ads,Meta Campaign Pro,2024-08-03,5,Keyboard,No,No,No,0.0,384,No,2,Not Applicable,Interest,Not Converted
+CUST81819,Aarav Nair,B2C,25-34,West India,Email Marketing,Loyalty Rewards,2024-08-14,4,Headphones,Yes,No,No,0.0,198,No,4,Not Applicable,Consideration,Not Converted
+CUST32241,Pankaj Gupta,B2C,35-44,West India,Organic Search,SEO Blog Drive,2024-12-10,3,Gaming Console,Yes,Yes,Yes,40698.75,334,No,4,Churned,Purchase,Converted
+CUST35485,Madhuri Srivastava,B2C,25-34,North India,Email Marketing,Welcome Series,2024-08-05,3,Gaming Console,No,No,No,0.0,244,No,2,Not Applicable,Interest,Not Converted
+CUST16582,Ritu Shah,SME,18-24,North India,Paid Ads,Display Retargeting,2024-08-14,5,SSD Drive,No,No,No,0.0,66,No,2,Not Applicable,Interest,Not Converted
+CUST30861,Geeta Bhatt,B2C,25-34,North India,Email Marketing,Loyalty Rewards,2024-11-16,3,Monitor,Yes,Yes,Yes,19566.95,368,No,4,Retained,Purchase,Converted
+CUST40311,Deepak Srivastava,B2C,25-34,South India,Paid Ads,YouTube Ads,2024-07-31,1,Fitness Band,No,No,No,0.0,380,Yes,2,Not Applicable,Awareness,Not Converted
+CUST85456,Deepak Chatterjee,B2C,25-34,East India,Social Media,LinkedIn B2B Drive,2024-10-02,6,Speaker,No,No,No,0.0,203,No,3,Not Applicable,Interest,Not Converted
+CUST73993,Kiran Verma,B2C,18-24,South India,Email Marketing,Loyalty Rewards,2024-03-25,7,LED TV,Yes,No,No,0.0,282,No,3,Not Applicable,Consideration,Not Converted
+CUST13552,Neha Desai,B2C,45-54,North India,Organic Search,Google Organic Push,2024-04-18,4,Camera,No,No,No,0.0,275,No,2,Not Applicable,Interest,Not Converted
+CUST65255,Aditya Saxena,B2C,18-24,West India,Referral,Friend Invite Bonus,2024-04-24,5,Gaming Console,No,No,No,0.0,227,No,1,Not Applicable,Interest,Not Converted
+CUST12671,Sunita Kumar,B2C,25-34,North India,Referral,Friend Invite Bonus,2024-12-24,3,Camera,Yes,No,No,0.0,281,No,3,Not Applicable,Consideration,Not Converted
+CUST25012,Rekha Saxena,B2C,25-34,West India,Referral,Affiliate Network,2024-12-12,8,Keyboard,Yes,No,No,0.0,405,No,3,Not Applicable,Consideration,Not Converted
+CUST23356,Tarun Menon,B2C,35-44,East India,Social Media,Facebook Festive,2024-01-22,3,Keyboard,No,No,No,0.0,386,No,1,Not Applicable,Interest,Not Converted
+CUST94874,Lakshmi Sharma,SME,45-54,North India,Referral,Affiliate Network,2024-08-23,6,Keyboard,Yes,Yes,No,0.0,107,No,4,Not Applicable,Intent,Not Converted
+CUST70931,Shruti Saxena,B2B,25-34,East India,Social Media,Instagram Reels Push,2024-05-22,7,Headphones,No,No,No,0.0,131,No,2,Not Applicable,Interest,Not Converted
+CUST97580,Deepak Agarwal,B2C,45-54,North India,Organic Search,Google Organic Push,2024-06-23,3,Printer,No,No,No,0.0,257,No,3,Not Applicable,Interest,Not Converted
+CUST21221,Meera Iyer,B2C,35-44,North India,Paid Ads,YouTube Ads,2024-08-17,6,Smartphone,Yes,Yes,Yes,39774.45,325,No,4,Retained,Purchase,Converted
+CUST55056,Shruti Iyer,B2B,25-34,South India,Paid Ads,Meta Campaign Pro,2024-03-02,6,Camera,Yes,Yes,No,0.0,301,No,3,Not Applicable,Intent,Not Converted
+CUST87278,Shubham Malhotra,B2B,55+,East India,Organic Search,Google Organic Push,2024-04-01,3,SSD Drive,No,No,No,0.0,244,No,1,Not Applicable,Interest,Not Converted
+CUST17146,Ritu Nair,B2B,18-24,East India,Paid Ads,Google Ads Q1,2024-10-20,3,Monitor,No,No,No,0.0,219,No,3,Not Applicable,Interest,Not Converted
+CUST72616,Divya Saxena,B2C,25-34,West India,Email Marketing,Cart Abandonment,2024-03-17,7,Smartwatch,Yes,Yes,Yes,35834.36,303,No,5,Retained,Purchase,Converted
+CUST78494,Deepak Bose,SME,25-34,West India,Paid Ads,Google Ads Q1,2024-11-08,9,Smartphone,No,No,No,0.0,292,No,2,Not Applicable,Interest,Not Converted
+CUST30585,Meera Joshi,B2B,18-24,South India,Email Marketing,Loyalty Rewards,2024-05-29,1,Smartwatch,No,No,No,0.0,258,No,2,Not Applicable,Awareness,Not Converted
+CUST40595,Aditya Chauhan,B2B,35-44,East India,Organic Search,SEO Blog Drive,2024-10-05,3,Tablet,No,No,No,0.0,329,No,1,Not Applicable,Interest,Not Converted
+CUST50319,Vivek Iyer,SME,55+,South India,Paid Ads,Display Retargeting,2024-12-24,4,Smartwatch,No,No,No,0.0,176,No,2,Not Applicable,Interest,Not Converted
+CUST20543,Vivek Patel,SME,35-44,West India,Organic Search,SEO Blog Drive,2024-12-11,7,Printer,No,No,No,0.0,493,No,3,Not Applicable,Interest,Not Converted
+CUST85529,Rohan Menon,B2B,25-34,West India,Social Media,Instagram Reels Push,2024-10-26,4,Fitness Band,No,No,No,0.0,296,No,1,Not Applicable,Interest,Not Converted
+CUST55607,Rajesh Agarwal,B2C,18-24,North India,Paid Ads,YouTube Ads,2024-05-27,5,Keyboard,No,No,No,0.0,133,No,2,Not Applicable,Interest,Not Converted
+CUST52372,Divya Menon,B2C,25-34,Central India,Email Marketing,Loyalty Rewards,2024-07-30,1,Speaker,No,No,No,0.0,242,Yes,3,Not Applicable,Awareness,Not Converted
+CUST91973,Mohan Menon,B2C,25-34,North India,Organic Search,Content Marketing,2024-09-05,2,Router,No,No,No,0.0,278,No,2,Not Applicable,Interest,Not Converted
+CUST82384,Rajesh Gupta,B2C,45-54,North India,Referral,Affiliate Network,2024-03-19,4,SSD Drive,Yes,No,No,0.0,313,No,3,Not Applicable,Consideration,Not Converted
+CUST73242,Harsh Shah,B2C,18-24,North India,Email Marketing,Cart Abandonment,2024-02-05,3,Gaming Console,No,No,No,0.0,140,No,1,Not Applicable,Interest,Not Converted
+CUST10336,Suresh Iyer,B2C,35-44,Central India,Paid Ads,Meta Campaign Pro,2024-08-16,5,Camera,Yes,No,No,0.0,471,No,3,Not Applicable,Consideration,Not Converted
+CUST52176,Sanjay Srivastava,B2C,25-34,East India,Paid Ads,Display Retargeting,2024-08-30,6,Gaming Console,No,No,No,0.0,445,No,2,Not Applicable,Interest,Not Converted
+CUST29936,Simran Patel,B2C,55+,South India,Organic Search,Google Organic Push,2024-02-21,4,Monitor,Yes,Yes,No,0.0,190,No,4,Not Applicable,Intent,Not Converted
+CUST19807,Harsh Chauhan,SME,25-34,West India,Email Marketing,Seasonal Offer,2024-12-11,7,Keyboard,No,No,No,0.0,134,No,2,Not Applicable,Interest,Not Converted
+CUST80912,Rohan Reddy,B2C,35-44,Central India,Referral,Affiliate Network,2024-02-16,4,Smartphone,No,No,No,0.0,147,No,2,Not Applicable,Interest,Not Converted
+CUST23173,Mohan Joshi,B2B,45-54,North India,Social Media,LinkedIn B2B Drive,2024-07-02,4,Tablet,Yes,Yes,Yes,16288.77,316,No,4,Churned,Purchase,Converted
+CUST75230,Komal Kumar,B2C,35-44,South India,Email Marketing,Loyalty Rewards,2024-05-27,5,Tablet,Yes,No,No,0.0,442,No,4,Not Applicable,Consideration,Not Converted
+CUST49210,Yash Pillai,B2B,25-34,South India,Referral,Friend Invite Bonus,2024-02-24,3,Printer,Yes,Yes,Yes,3844.77,321,No,3,Churned,Purchase,Converted
+CUST16428,Vivek Iyer,B2C,45-54,South India,Social Media,Facebook Festive,2024-06-29,3,Headphones,No,No,No,0.0,179,No,2,Not Applicable,Interest,Not Converted
+CUST96400,Sonali Saxena,B2C,18-24,West India,Organic Search,Google Organic Push,2024-01-18,5,SSD Drive,Yes,No,No,0.0,174,No,2,Not Applicable,Consideration,Not Converted
+CUST80701,Swati Malhotra,B2C,25-34,North India,Social Media,LinkedIn B2B Drive,2024-05-31,6,Camera,No,No,No,0.0,363,No,2,Not Applicable,Interest,Not Converted
+CUST19869,Sneha Menon,SME,45-54,West India,Referral,Affiliate Network,2024-07-06,2,Keyboard,Yes,Yes,Yes,73205.3,203,No,5,Churned,Purchase,Converted
+CUST24201,Sonali Shah,B2C,35-44,Central India,Paid Ads,Meta Campaign Pro,2024-11-27,1,Fitness Band,No,No,No,0.0,182,Yes,2,Not Applicable,Awareness,Not Converted
+CUST95097,Rajesh Singh,B2C,55+,South India,Paid Ads,Google Ads Q1,2024-04-30,7,Tablet,No,No,No,0.0,82,No,2,Not Applicable,Interest,Not Converted
+CUST80804,Rajesh Tiwari,B2B,18-24,South India,Organic Search,Google Organic Push,2024-11-11,4,Smartwatch,Yes,Yes,Yes,90391.74,340,No,5,Retained,Purchase,Converted
+CUST99873,Swati Kapoor,SME,35-44,North India,Organic Search,SEO Blog Drive,2024-08-20,2,Headphones,No,No,No,0.0,291,No,3,Not Applicable,Interest,Not Converted
+CUST41925,Rahul Chauhan,B2B,18-24,East India,Organic Search,SEO Blog Drive,2024-04-29,3,Tablet,No,No,No,0.0,201,No,2,Not Applicable,Interest,Not Converted
+CUST46342,Sneha Kumar,B2C,45-54,North India,Social Media,Instagram Reels Push,2024-01-08,4,Gaming Console,Yes,Yes,Yes,3875.82,254,No,5,Retained,Purchase,Converted
+CUST57453,Nikhil Tiwari,B2C,25-34,Central India,Organic Search,Content Marketing,2024-09-23,3,Router,No,No,No,0.0,157,No,1,Not Applicable,Interest,Not Converted
+CUST72781,Anjali Pillai,B2B,25-34,Central India,Organic Search,SEO Blog Drive,2024-06-13,5,Smartphone,Yes,No,No,0.0,144,No,3,Not Applicable,Consideration,Not Converted
+CUST88301,Pallavi Nair,B2C,35-44,North India,Email Marketing,Cart Abandonment,2024-08-08,4,Headphones,Yes,No,No,0.0,222,No,3,Not Applicable,Consideration,Not Converted
+CUST22463,Varun Pillai,B2C,25-34,Central India,Email Marketing,Loyalty Rewards,2024-02-04,2,Smartphone,Yes,Yes,No,0.0,321,No,3,Not Applicable,Intent,Not Converted
+CUST83608,Ritu Agarwal,B2B,25-34,East India,Referral,Friend Invite Bonus,2024-01-27,9,Printer,Yes,Yes,Yes,11591.86,161,No,4,Churned,Purchase,Converted
+CUST55890,Ritu Mishra,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-11-07,8,Fitness Band,No,No,No,0.0,350,No,3,Not Applicable,Interest,Not Converted
+CUST54541,Manish Sharma,B2C,18-24,West India,Organic Search,Content Marketing,2024-11-20,10,Smartphone,No,No,No,0.0,220,No,1,Not Applicable,Interest,Not Converted
+CUST65028,Preeti Agarwal,B2C,25-34,South India,Referral,Affiliate Network,2024-02-13,7,Tablet,Yes,No,No,0.0,239,No,3,Not Applicable,Consideration,Not Converted
+CUST73656,Vivek Bose,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-05-25,5,Printer,No,No,No,0.0,206,No,2,Not Applicable,Interest,Not Converted
+CUST15952,Kiran Rao,SME,18-24,North India,Referral,Partner Program,2024-05-10,3,Smartphone,Yes,No,No,0.0,242,No,3,Not Applicable,Consideration,Not Converted
+CUST75570,Ritu Saxena,B2B,25-34,South India,Email Marketing,Loyalty Rewards,2024-01-10,4,Smartphone,No,No,No,0.0,359,No,2,Not Applicable,Interest,Not Converted
+CUST85156,Anjali Srivastava,B2B,25-34,South India,Referral,Partner Program,2024-11-12,4,SSD Drive,No,No,No,0.0,432,No,1,Not Applicable,Interest,Not Converted
+CUST87184,Anjali Malhotra,B2C,45-54,West India,Organic Search,SEO Blog Drive,2024-02-09,4,Smartphone,No,No,No,0.0,352,No,1,Not Applicable,Interest,Not Converted
+CUST55793,Manish Iyer,SME,35-44,North India,Organic Search,Google Organic Push,2024-04-11,2,Tablet,No,No,No,0.0,272,No,3,Not Applicable,Interest,Not Converted
+CUST74764,Preeti Menon,B2B,35-44,West India,Social Media,Facebook Festive,2024-11-21,12,Camera,No,No,No,0.0,253,No,2,Not Applicable,Interest,Not Converted
+CUST29786,Mohan Gupta,B2C,35-44,East India,Email Marketing,Seasonal Offer,2024-09-16,1,Monitor,No,No,No,0.0,501,Yes,1,Not Applicable,Awareness,Not Converted
+CUST21835,Sunita Reddy,B2C,25-34,West India,Social Media,Instagram Reels Push,2024-08-18,8,Printer,No,No,No,0.0,338,No,2,Not Applicable,Interest,Not Converted
+CUST72341,Nikhil Kumar,SME,25-34,East India,Social Media,Facebook Festive,2024-02-13,4,Tablet,Yes,No,No,0.0,392,No,3,Not Applicable,Consideration,Not Converted
+CUST57696,Swati Dubey,B2C,25-34,South India,Email Marketing,Seasonal Offer,2024-02-03,3,Speaker,No,No,No,0.0,268,No,1,Not Applicable,Interest,Not Converted
+CUST96057,Vivek Bhatt,B2C,18-24,West India,Social Media,LinkedIn B2B Drive,2024-12-01,6,Keyboard,Yes,No,No,0.0,291,No,3,Not Applicable,Consideration,Not Converted
+CUST53054,Rahul Khanna,B2B,55+,Central India,Social Media,Instagram Reels Push,2024-11-26,5,Speaker,No,No,No,0.0,245,No,2,Not Applicable,Interest,Not Converted
+CUST33627,Pooja Agarwal,SME,25-34,North India,Organic Search,SEO Blog Drive,2024-05-31,7,Smartphone,No,No,No,0.0,122,No,2,Not Applicable,Interest,Not Converted
+CUST96760,Lakshmi Pandey,B2B,18-24,South India,Organic Search,Content Marketing,2024-11-15,6,Tablet,No,No,No,0.0,180,No,1,Not Applicable,Interest,Not Converted
+CUST57749,Sonali Iyer,B2C,25-34,South India,Email Marketing,Loyalty Rewards,2024-04-29,5,Smartwatch,No,No,No,0.0,319,No,1,Not Applicable,Interest,Not Converted
+CUST98907,Ashish Bose,B2C,25-34,South India,Paid Ads,Meta Campaign Pro,2024-04-12,6,Tablet,No,No,No,0.0,71,No,1,Not Applicable,Interest,Not Converted
+CUST72991,Swati Kapoor,SME,35-44,West India,Organic Search,SEO Blog Drive,2024-03-23,3,LED TV,No,No,No,0.0,333,No,3,Not Applicable,Interest,Not Converted
+CUST69130,Manish Dubey,B2C,18-24,West India,Organic Search,SEO Blog Drive,2024-07-10,3,Camera,No,No,No,0.0,181,No,3,Not Applicable,Interest,Not Converted
+CUST95191,Lakshmi Chauhan,B2C,18-24,Central India,Paid Ads,Meta Campaign Pro,2024-12-27,4,Printer,Yes,Yes,Yes,43951.09,97,No,4,Retained,Purchase,Converted
+CUST47762,Meera Nair,B2C,25-34,West India,Email Marketing,Welcome Series,2024-02-26,7,Monitor,No,No,No,0.0,228,No,1,Not Applicable,Interest,Not Converted
+CUST77551,Ashish Shah,B2B,25-34,North India,Paid Ads,YouTube Ads,2024-04-05,5,Smartphone,No,No,No,0.0,122,No,2,Not Applicable,Interest,Not Converted
+CUST76535,Ritu Sharma,B2C,25-34,West India,Referral,Friend Invite Bonus,2024-01-09,4,Smartphone,Yes,No,No,0.0,458,No,3,Not Applicable,Consideration,Not Converted
+CUST86271,Geeta Menon,B2C,18-24,West India,Social Media,Instagram Reels Push,2024-12-16,4,SSD Drive,No,No,No,0.0,226,No,2,Not Applicable,Interest,Not Converted
+CUST69988,Rohan Nair,B2C,45-54,East India,Paid Ads,Display Retargeting,2024-09-20,4,Fitness Band,No,No,No,0.0,304,No,1,Not Applicable,Interest,Not Converted
+CUST94790,Sanjay Nair,B2C,45-54,East India,Paid Ads,Google Ads Q1,2024-07-07,4,Keyboard,No,No,No,0.0,330,No,3,Not Applicable,Interest,Not Converted
+CUST75038,Tarun Chatterjee,B2C,45-54,North India,Organic Search,Google Organic Push,2024-02-10,4,Fitness Band,Yes,Yes,Yes,20048.9,204,No,4,Retained,Purchase,Converted
+CUST65851,Amit Srivastava,B2C,25-34,West India,Social Media,Facebook Festive,2024-08-10,3,Gaming Console,No,No,No,0.0,397,No,2,Not Applicable,Interest,Not Converted
+CUST99051,Amit Sharma,B2C,35-44,East India,Organic Search,SEO Blog Drive,2024-04-30,6,Camera,Yes,No,No,0.0,380,No,2,Not Applicable,Consideration,Not Converted
+CUST30111,Sonali Bose,SME,25-34,East India,Paid Ads,Display Retargeting,2024-07-22,3,Smartwatch,Yes,Yes,No,0.0,179,No,3,Not Applicable,Intent,Not Converted
+CUST44311,Rekha Verma,B2B,25-34,West India,Email Marketing,Loyalty Rewards,2024-04-12,2,Fitness Band,Yes,Yes,Yes,119677.65,275,No,5,Churned,Purchase,Converted
+CUST51889,Pankaj Mishra,B2B,35-44,South India,Organic Search,SEO Blog Drive,2024-12-30,6,SSD Drive,No,No,No,0.0,345,No,1,Not Applicable,Interest,Not Converted
+CUST36342,Rahul Shah,B2B,18-24,West India,Paid Ads,Meta Campaign Pro,2024-11-09,7,Smartphone,Yes,No,No,0.0,125,No,3,Not Applicable,Consideration,Not Converted
+CUST78903,Rajesh Menon,B2C,35-44,North India,Paid Ads,Google Ads Q1,2024-08-18,4,Speaker,Yes,No,No,0.0,339,No,2,Not Applicable,Consideration,Not Converted
+CUST26912,Shruti Malhotra,SME,18-24,North India,Organic Search,SEO Blog Drive,2024-03-23,3,SSD Drive,Yes,No,No,0.0,106,No,3,Not Applicable,Consideration,Not Converted
+CUST47230,Neha Verma,B2C,55+,North India,Email Marketing,Welcome Series,2024-09-14,5,Printer,No,No,No,0.0,258,No,2,Not Applicable,Interest,Not Converted
+CUST89316,Lakshmi Saxena,SME,18-24,East India,Organic Search,Content Marketing,2024-10-22,3,Headphones,No,No,No,0.0,298,No,2,Not Applicable,Interest,Not Converted
+CUST93753,Priya Chatterjee,SME,35-44,West India,Paid Ads,Meta Campaign Pro,2024-12-16,4,Monitor,Yes,Yes,Yes,53150.11,352,No,4,Churned,Purchase,Converted
+CUST55268,Anjali Kumar,B2B,25-34,North India,Organic Search,SEO Blog Drive,2024-05-16,4,Tablet,Yes,Yes,Yes,52768.63,401,No,4,Churned,Purchase,Converted
+CUST30932,Varun Dubey,B2B,25-34,East India,Paid Ads,YouTube Ads,2024-09-12,7,Monitor,Yes,No,No,0.0,30,No,2,Not Applicable,Consideration,Not Converted
+CUST56254,Ananya Patel,B2C,35-44,East India,Email Marketing,Seasonal Offer,2024-10-01,1,Smartphone,No,No,No,0.0,300,Yes,3,Not Applicable,Awareness,Not Converted
+CUST57943,Shubham Rao,B2C,25-34,West India,Organic Search,Content Marketing,2024-05-27,1,Speaker,No,No,No,0.0,103,Yes,2,Not Applicable,Awareness,Not Converted
+CUST90090,Divya Kumar,SME,25-34,East India,Paid Ads,Display Retargeting,2024-03-14,2,Speaker,No,No,No,0.0,219,No,1,Not Applicable,Interest,Not Converted
+CUST15100,Rahul Srivastava,B2C,25-34,South India,Email Marketing,Cart Abandonment,2024-06-16,8,Camera,Yes,No,No,0.0,269,No,3,Not Applicable,Consideration,Not Converted
+CUST76809,Gaurav Chatterjee,B2B,25-34,East India,Paid Ads,Google Ads Q1,2024-08-01,5,Gaming Console,No,No,No,0.0,194,No,3,Not Applicable,Interest,Not Converted
+CUST92478,Priya Reddy,B2C,55+,East India,Social Media,Facebook Festive,2024-04-26,6,Printer,No,No,No,0.0,89,No,3,Not Applicable,Interest,Not Converted
+CUST59832,Sneha Saxena,B2B,18-24,Central India,Organic Search,SEO Blog Drive,2024-08-13,3,Tablet,Yes,Yes,Yes,46268.8,192,No,4,Churned,Purchase,Converted
+CUST18163,Madhuri Kumar,B2C,35-44,Central India,Paid Ads,YouTube Ads,2024-06-09,9,Monitor,No,No,No,0.0,254,No,3,Not Applicable,Interest,Not Converted
+CUST99226,Shweta Chauhan,B2B,35-44,North India,Organic Search,Content Marketing,2024-06-01,3,Smartwatch,No,No,No,0.0,394,No,2,Not Applicable,Interest,Not Converted
+CUST74094,Varun Chatterjee,B2C,55+,East India,Organic Search,SEO Blog Drive,2024-10-20,5,Keyboard,No,No,No,0.0,149,No,3,Not Applicable,Interest,Not Converted
+CUST29198,Suresh Patel,B2C,35-44,South India,Paid Ads,Display Retargeting,2024-09-02,3,Fitness Band,No,No,No,0.0,371,No,3,Not Applicable,Interest,Not Converted
+CUST45601,Rahul Singh,B2B,35-44,North India,Email Marketing,Cart Abandonment,2024-11-22,3,Smartphone,Yes,No,No,0.0,460,No,2,Not Applicable,Consideration,Not Converted
+CUST82135,Amit Pillai,B2B,45-54,South India,Email Marketing,Seasonal Offer,2024-06-13,3,Laptop,No,No,No,0.0,352,No,1,Not Applicable,Interest,Not Converted
+CUST85252,Kiran Kapoor,B2B,45-54,North India,Referral,Friend Invite Bonus,2024-03-31,8,Laptop,No,No,No,0.0,175,No,3,Not Applicable,Interest,Not Converted
+CUST47941,Rohan Sharma,B2C,35-44,Central India,Paid Ads,YouTube Ads,2024-11-24,5,Monitor,No,No,No,0.0,386,No,1,Not Applicable,Interest,Not Converted
+CUST76088,Preeti Verma,B2C,18-24,North India,Paid Ads,Display Retargeting,2024-04-05,1,Camera,No,No,No,0.0,212,No,3,Not Applicable,Awareness,Not Converted
+CUST63148,Shruti Malhotra,B2C,25-34,North India,Referral,Friend Invite Bonus,2024-06-14,8,Laptop,Yes,Yes,No,0.0,215,No,4,Not Applicable,Intent,Not Converted
+CUST49576,Komal Iyer,B2B,25-34,South India,Organic Search,Content Marketing,2024-03-01,4,Tablet,Yes,Yes,No,0.0,251,No,2,Not Applicable,Intent,Not Converted
+CUST48671,Swati Reddy,B2C,55+,South India,Paid Ads,Display Retargeting,2024-07-31,6,LED TV,No,No,No,0.0,142,No,2,Not Applicable,Interest,Not Converted
+CUST97044,Pooja Menon,B2C,35-44,East India,Organic Search,Google Organic Push,2024-09-27,6,Smartphone,No,No,No,0.0,465,No,3,Not Applicable,Interest,Not Converted
+CUST36497,Ashish Kapoor,B2C,25-34,West India,Organic Search,SEO Blog Drive,2024-10-25,4,LED TV,No,No,No,0.0,392,No,3,Not Applicable,Interest,Not Converted
+CUST69432,Rahul Malhotra,B2C,35-44,West India,Email Marketing,Seasonal Offer,2024-01-12,4,Fitness Band,Yes,Yes,Yes,36455.03,268,No,3,Churned,Purchase,Converted
+CUST71875,Rohan Nair,B2C,35-44,East India,Referral,Affiliate Network,2024-08-03,4,LED TV,Yes,No,No,0.0,181,No,4,Not Applicable,Consideration,Not Converted
+CUST59236,Neha Khanna,SME,45-54,North India,Social Media,Instagram Reels Push,2024-04-01,15,Keyboard,No,No,No,0.0,251,No,1,Not Applicable,Interest,Not Converted
+CUST12979,Nisha Bose,B2B,35-44,West India,Social Media,Instagram Reels Push,2024-08-23,3,Smartwatch,Yes,No,No,0.0,233,No,4,Not Applicable,Consideration,Not Converted
+CUST14222,Pankaj Pillai,B2B,55+,East India,Organic Search,SEO Blog Drive,2024-02-21,5,Monitor,No,No,No,0.0,193,No,2,Not Applicable,Interest,Not Converted
+CUST62725,Mohan Shah,B2C,35-44,East India,Organic Search,Google Organic Push,2024-04-29,7,SSD Drive,No,No,No,0.0,277,No,2,Not Applicable,Interest,Not Converted
+CUST98150,Varun Shah,B2C,18-24,West India,Organic Search,Google Organic Push,2024-05-20,1,Printer,No,No,No,0.0,155,No,2,Not Applicable,Awareness,Not Converted
+CUST55143,Shweta Khanna,B2C,25-34,West India,Paid Ads,Display Retargeting,2024-07-11,2,Speaker,No,No,No,0.0,202,No,3,Not Applicable,Interest,Not Converted
+CUST49418,Madhuri Kumar,SME,45-54,West India,Referral,Affiliate Network,2024-09-28,2,Headphones,Yes,Yes,Yes,49484.83,182,No,5,Retained,Purchase,Converted
+CUST59436,Sonali Reddy,B2B,45-54,North India,Social Media,Facebook Festive,2024-12-09,5,Monitor,Yes,No,No,0.0,341,No,3,Not Applicable,Consideration,Not Converted
+CUST12009,Pooja Dubey,B2C,35-44,West India,Email Marketing,Cart Abandonment,2024-12-22,5,Headphones,Yes,Yes,Yes,24852.38,156,No,4,Retained,Purchase,Converted
+CUST75179,Preeti Singh,SME,35-44,East India,Paid Ads,Meta Campaign Pro,2024-07-08,3,Laptop,No,No,No,0.0,343,No,1,Not Applicable,Interest,Not Converted
+CUST29126,Priya Verma,B2B,35-44,West India,Organic Search,SEO Blog Drive,2024-06-17,3,Printer,No,No,No,0.0,151,No,2,Not Applicable,Interest,Not Converted
+CUST43728,Shubham Saxena,B2C,35-44,West India,Paid Ads,Display Retargeting,2024-03-27,2,Speaker,No,No,No,0.0,310,No,3,Not Applicable,Interest,Not Converted
+CUST81058,Shweta Patel,B2C,45-54,North India,Social Media,Instagram Reels Push,2024-01-04,4,Fitness Band,No,No,No,0.0,307,No,1,Not Applicable,Interest,Not Converted
+CUST69770,Swati Patel,B2B,35-44,West India,Paid Ads,YouTube Ads,2024-01-09,1,Speaker,No,No,No,0.0,335,Yes,1,Not Applicable,Awareness,Not Converted
+CUST46010,Gaurav Nair,B2C,45-54,West India,Social Media,Instagram Reels Push,2024-02-24,8,Speaker,Yes,Yes,Yes,68755.19,250,No,4,Retained,Purchase,Converted
+CUST84055,Meera Srivastava,B2C,35-44,East India,Email Marketing,Welcome Series,2024-02-17,4,Keyboard,No,No,No,0.0,418,No,1,Not Applicable,Interest,Not Converted
+CUST11238,Tarun Joshi,B2C,45-54,West India,Paid Ads,Google Ads Q1,2024-09-27,8,Headphones,Yes,No,No,0.0,338,No,2,Not Applicable,Consideration,Not Converted
+CUST19744,Sonali Dubey,B2C,35-44,West India,Organic Search,Google Organic Push,2024-01-09,9,Printer,Yes,No,No,0.0,229,No,4,Not Applicable,Consideration,Not Converted
+CUST20084,Nisha Joshi,B2B,35-44,East India,Email Marketing,Seasonal Offer,2024-07-15,6,Tablet,No,No,No,0.0,293,No,2,Not Applicable,Interest,Not Converted
+CUST55332,Ananya Singh,B2C,45-54,South India,Social Media,Facebook Festive,2024-07-22,9,Camera,Yes,Yes,No,0.0,225,No,3,Not Applicable,Intent,Not Converted
+CUST56636,Ritu Rao,B2C,35-44,West India,Organic Search,Content Marketing,2024-05-31,6,SSD Drive,Yes,Yes,Yes,66170.95,371,No,4,Retained,Purchase,Converted
+CUST50405,Mohan Mishra,B2B,18-24,North India,Paid Ads,YouTube Ads,2024-02-22,1,Camera,No,No,No,0.0,270,Yes,2,Not Applicable,Awareness,Not Converted
+CUST52523,Deepak Sharma,B2C,25-34,North India,Social Media,Instagram Reels Push,2024-10-19,4,Router,No,No,No,0.0,327,No,2,Not Applicable,Interest,Not Converted
+CUST18292,Amit Pillai,B2C,25-34,East India,Paid Ads,Meta Campaign Pro,2024-11-16,4,Printer,Yes,Yes,Yes,46523.06,337,No,4,Churned,Purchase,Converted
+CUST53193,Mohan Agarwal,B2C,45-54,West India,Email Marketing,Seasonal Offer,2024-06-13,5,SSD Drive,Yes,Yes,No,0.0,334,No,4,Not Applicable,Intent,Not Converted
+CUST74357,Ashish Chauhan,B2C,25-34,East India,Paid Ads,Google Ads Q1,2024-10-15,2,Speaker,Yes,No,No,0.0,259,No,2,Not Applicable,Consideration,Not Converted
+CUST70505,Madhuri Mehta,B2C,25-34,West India,Social Media,LinkedIn B2B Drive,2024-12-10,4,Router,No,No,No,0.0,274,No,2,Not Applicable,Interest,Not Converted
+CUST59412,Vikram Bose,SME,25-34,South India,Paid Ads,YouTube Ads,2024-10-05,1,Camera,No,No,No,0.0,330,No,2,Not Applicable,Awareness,Not Converted
+CUST21138,Arjun Menon,B2C,35-44,North India,Email Marketing,Loyalty Rewards,2024-06-18,9,Keyboard,Yes,Yes,Yes,44640.27,155,No,4,Retained,Purchase,Converted
+CUST70694,Rekha Khanna,B2B,25-34,South India,Organic Search,SEO Blog Drive,2024-05-31,4,Smartphone,Yes,No,No,0.0,222,No,2,Not Applicable,Consideration,Not Converted
+CUST50880,Lakshmi Bose,B2B,25-34,South India,Organic Search,Content Marketing,2024-12-22,4,Smartphone,Yes,No,No,0.0,415,No,3,Not Applicable,Consideration,Not Converted
+CUST98754,Amit Dubey,SME,25-34,North India,Organic Search,Content Marketing,2024-08-06,9,Headphones,No,No,No,0.0,398,No,2,Not Applicable,Interest,Not Converted
+CUST34430,Yash Khanna,B2C,18-24,West India,Organic Search,Content Marketing,2024-08-07,4,SSD Drive,Yes,Yes,No,0.0,237,No,4,Not Applicable,Intent,Not Converted
+CUST80371,Kavya Mishra,B2C,25-34,North India,Social Media,Facebook Festive,2024-11-23,3,Keyboard,No,No,No,0.0,153,No,2,Not Applicable,Interest,Not Converted
+CUST55603,Manish Bhatt,B2C,18-24,West India,Social Media,Facebook Festive,2024-10-29,2,Tablet,No,No,No,0.0,212,No,2,Not Applicable,Interest,Not Converted
+CUST28528,Nikhil Rao,B2C,18-24,South India,Organic Search,Content Marketing,2024-10-02,6,Router,No,No,No,0.0,246,No,1,Not Applicable,Interest,Not Converted
+CUST31871,Simran Nair,B2C,25-34,South India,Organic Search,Google Organic Push,2024-01-05,4,Headphones,No,No,No,0.0,386,No,2,Not Applicable,Interest,Not Converted
+CUST99744,Simran Pillai,B2B,25-34,North India,Paid Ads,Meta Campaign Pro,2024-05-29,1,Headphones,No,No,No,0.0,249,Yes,1,Not Applicable,Awareness,Not Converted
+CUST69942,Ashish Iyer,B2B,25-34,West India,Paid Ads,Display Retargeting,2024-10-05,7,Camera,No,No,No,0.0,281,No,2,Not Applicable,Interest,Not Converted
+CUST38644,Shruti Singh,B2B,35-44,North India,Social Media,Instagram Reels Push,2024-08-18,3,Fitness Band,No,No,No,0.0,126,No,2,Not Applicable,Interest,Not Converted
+CUST25386,Rekha Chauhan,B2C,45-54,West India,Paid Ads,YouTube Ads,2024-03-25,5,Gaming Console,Yes,Yes,Yes,30442.28,238,No,4,Churned,Purchase,Converted
+CUST47923,Ashish Verma,SME,25-34,Central India,Social Media,Instagram Reels Push,2024-07-29,8,Smartwatch,No,No,No,0.0,392,No,1,Not Applicable,Interest,Not Converted
+CUST27392,Meera Kumar,B2B,45-54,East India,Email Marketing,Loyalty Rewards,2024-03-13,5,Smartwatch,Yes,Yes,Yes,55806.77,270,No,5,Churned,Purchase,Converted
+CUST58374,Preeti Chatterjee,B2C,18-24,East India,Email Marketing,Loyalty Rewards,2024-11-21,5,Camera,No,No,No,0.0,135,No,3,Not Applicable,Interest,Not Converted
+CUST62129,Pooja Pillai,SME,25-34,South India,Organic Search,Content Marketing,2024-10-22,2,Fitness Band,No,No,No,0.0,194,No,1,Not Applicable,Interest,Not Converted
+CUST23051,Yash Chauhan,SME,18-24,Central India,Organic Search,Google Organic Push,2024-01-01,15,Keyboard,Yes,No,No,0.0,302,No,2,Not Applicable,Consideration,Not Converted
+CUST95196,Nisha Joshi,SME,45-54,North India,Paid Ads,Google Ads Q1,2024-07-09,5,Router,Yes,Yes,Yes,53771.76,273,No,5,Retained,Purchase,Converted
+CUST72496,Vikram Kumar,B2B,25-34,South India,Organic Search,Google Organic Push,2024-03-02,12,Keyboard,No,No,No,0.0,414,No,2,Not Applicable,Interest,Not Converted
+CUST40008,Deepak Gupta,B2B,18-24,South India,Social Media,Instagram Reels Push,2024-07-14,6,Gaming Console,No,No,No,0.0,140,No,1,Not Applicable,Interest,Not Converted
+CUST83831,Aarav Reddy,B2B,25-34,West India,Email Marketing,Cart Abandonment,2024-07-29,5,Monitor,No,No,No,0.0,162,No,1,Not Applicable,Interest,Not Converted
+CUST23168,Rahul Menon,B2C,35-44,South India,Paid Ads,Meta Campaign Pro,2024-05-06,3,Smartphone,Yes,No,No,0.0,293,No,4,Not Applicable,Consideration,Not Converted
+CUST13515,Pankaj Pandey,B2C,25-34,West India,Email Marketing,Seasonal Offer,2024-11-26,1,LED TV,Yes,Yes,Yes,54141.79,197,No,3,Churned,Purchase,Converted
+CUST11581,Swati Dubey,B2C,25-34,East India,Paid Ads,Meta Campaign Pro,2024-08-29,9,Gaming Console,Yes,No,No,0.0,341,No,4,Not Applicable,Consideration,Not Converted
+CUST62163,Nikhil Nair,B2B,25-34,South India,Email Marketing,Welcome Series,2024-11-23,5,Printer,Yes,Yes,Yes,87630.2,280,No,5,Retained,Purchase,Converted
+CUST52827,Anjali Tiwari,B2B,45-54,West India,Organic Search,Content Marketing,2024-08-11,6,Fitness Band,Yes,Yes,No,0.0,353,No,2,Not Applicable,Intent,Not Converted
+CUST97304,Geeta Khanna,B2B,18-24,West India,Email Marketing,Cart Abandonment,2024-09-11,9,Speaker,Yes,No,No,0.0,277,No,3,Not Applicable,Consideration,Not Converted
+CUST58741,Rahul Iyer,B2B,25-34,East India,Social Media,Instagram Reels Push,2024-06-20,6,Smartwatch,No,No,No,0.0,253,No,2,Not Applicable,Interest,Not Converted
+CUST75031,Preeti Malhotra,B2C,25-34,West India,Paid Ads,Display Retargeting,2024-02-22,8,Router,No,No,No,0.0,535,No,1,Not Applicable,Interest,Not Converted
+CUST76692,Aarav Patel,SME,18-24,North India,Paid Ads,Meta Campaign Pro,2024-04-01,8,Fitness Band,Yes,No,No,0.0,185,No,2,Not Applicable,Consideration,Not Converted
+CUST42540,Rajesh Dubey,B2B,25-34,North India,Paid Ads,Google Ads Q1,2024-04-01,3,Speaker,No,No,No,0.0,138,No,3,Not Applicable,Interest,Not Converted
+CUST19034,Preeti Bhatt,B2C,45-54,South India,Paid Ads,Google Ads Q1,2024-07-07,3,Printer,No,No,No,0.0,255,No,2,Not Applicable,Interest,Not Converted
+CUST74665,Rekha Menon,B2C,45-54,East India,Organic Search,SEO Blog Drive,2024-07-28,1,Speaker,No,No,No,0.0,192,Yes,3,Not Applicable,Awareness,Not Converted
+CUST11257,Lakshmi Sharma,B2B,25-34,West India,Paid Ads,Meta Campaign Pro,2024-09-28,12,Keyboard,No,No,No,0.0,579,No,2,Not Applicable,Interest,Not Converted
+CUST22193,Rohan Dubey,B2C,45-54,South India,Social Media,LinkedIn B2B Drive,2024-02-13,5,Speaker,Yes,No,No,0.0,373,No,2,Not Applicable,Consideration,Not Converted
+CUST84425,Ananya Pillai,B2B,18-24,South India,Social Media,LinkedIn B2B Drive,2024-12-24,7,Camera,Yes,Yes,Yes,20692.82,228,No,4,Retained,Purchase,Converted
+CUST71086,Varun Pillai,B2C,25-34,East India,Paid Ads,YouTube Ads,2024-05-15,7,Smartphone,Yes,No,No,0.0,149,No,4,Not Applicable,Consideration,Not Converted
+CUST89076,Rohan Mehta,SME,25-34,North India,Organic Search,Google Organic Push,2024-07-21,4,Router,Yes,No,No,0.0,384,No,4,Not Applicable,Consideration,Not Converted
+CUST82869,Geeta Kapoor,B2C,25-34,East India,Organic Search,SEO Blog Drive,2024-02-01,7,Headphones,Yes,No,No,0.0,485,No,3,Not Applicable,Consideration,Not Converted
+CUST92614,Shweta Gupta,B2B,25-34,East India,Organic Search,SEO Blog Drive,2024-04-11,8,Monitor,No,No,No,0.0,431,No,3,Not Applicable,Interest,Not Converted
+CUST26059,Rohan Bose,B2C,55+,South India,Email Marketing,Loyalty Rewards,2024-01-16,4,Keyboard,Yes,Yes,Yes,19474.5,274,No,5,Retained,Purchase,Converted
+CUST91156,Sunita Shah,B2B,25-34,East India,Paid Ads,Google Ads Q1,2024-05-23,4,Keyboard,Yes,No,No,0.0,140,No,4,Not Applicable,Consideration,Not Converted
+CUST12559,Deepak Chauhan,B2B,25-34,East India,Paid Ads,Display Retargeting,2024-07-17,3,Laptop,Yes,Yes,No,0.0,253,No,4,Not Applicable,Intent,Not Converted
+CUST17679,Harsh Malhotra,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-12-02,3,Speaker,No,No,No,0.0,341,No,3,Not Applicable,Interest,Not Converted
+CUST38758,Ashish Bhatt,SME,25-34,Central India,Referral,Partner Program,2024-03-31,3,Camera,No,No,No,0.0,258,No,2,Not Applicable,Interest,Not Converted
+CUST87537,Priya Srivastava,B2B,55+,West India,Paid Ads,Meta Campaign Pro,2024-09-09,5,Tablet,No,No,No,0.0,242,No,1,Not Applicable,Interest,Not Converted
+CUST79002,Harsh Sharma,B2C,35-44,East India,Paid Ads,Meta Campaign Pro,2024-06-14,1,Tablet,No,No,No,0.0,352,Yes,3,Not Applicable,Awareness,Not Converted
+CUST24538,Pallavi Bhatt,B2C,18-24,West India,Email Marketing,Welcome Series,2024-06-21,3,Tablet,No,No,No,0.0,201,No,2,Not Applicable,Interest,Not Converted
+CUST73858,Shweta Agarwal,B2C,55+,West India,Referral,Friend Invite Bonus,2024-04-24,5,Fitness Band,Yes,Yes,No,0.0,125,No,2,Not Applicable,Intent,Not Converted
+CUST10235,Tarun Tiwari,B2C,55+,Central India,Organic Search,Content Marketing,2024-06-11,8,Printer,Yes,No,No,0.0,235,No,3,Not Applicable,Consideration,Not Converted
+CUST41194,Manish Agarwal,B2C,45-54,North India,Email Marketing,Seasonal Offer,2024-08-16,1,Headphones,No,No,No,0.0,240,Yes,1,Not Applicable,Awareness,Not Converted
+CUST43640,Arjun Iyer,B2C,25-34,West India,Referral,Friend Invite Bonus,2024-09-09,7,Camera,Yes,Yes,Yes,72784.18,189,No,4,Retained,Purchase,Converted
+CUST14379,Suresh Sharma,B2C,55+,North India,Organic Search,Google Organic Push,2024-03-23,6,Speaker,No,No,No,0.0,113,No,3,Not Applicable,Interest,Not Converted
+CUST54295,Vivek Reddy,SME,35-44,South India,Email Marketing,Loyalty Rewards,2024-03-21,1,Camera,No,No,No,0.0,371,Yes,2,Not Applicable,Awareness,Not Converted
+CUST80795,Aditya Khanna,B2C,25-34,North India,Paid Ads,YouTube Ads,2024-03-19,1,Laptop,No,No,No,0.0,413,Yes,1,Not Applicable,Awareness,Not Converted
+CUST96772,Yash Reddy,B2C,18-24,North India,Email Marketing,Welcome Series,2024-08-30,7,Smartwatch,No,No,No,0.0,56,No,1,Not Applicable,Interest,Not Converted
+CUST94130,Gaurav Rao,B2C,45-54,South India,Paid Ads,Display Retargeting,2024-08-13,4,Headphones,No,No,No,0.0,295,No,2,Not Applicable,Interest,Not Converted
+CUST29808,Shubham Srivastava,B2B,18-24,South India,Paid Ads,Meta Campaign Pro,2024-10-10,1,Keyboard,No,No,No,0.0,66,No,2,Not Applicable,Awareness,Not Converted
+CUST40886,Harsh Nair,B2C,45-54,West India,Paid Ads,Meta Campaign Pro,2024-03-02,9,Monitor,Yes,No,No,0.0,219,No,4,Not Applicable,Consideration,Not Converted
+CUST35260,Rahul Patel,B2C,55+,South India,Referral,Affiliate Network,2024-03-16,7,Smartwatch,Yes,No,No,0.0,210,No,3,Not Applicable,Consideration,Not Converted
+CUST82358,Varun Bhatt,B2C,25-34,East India,Social Media,Facebook Festive,2024-10-27,4,Keyboard,Yes,Yes,Yes,28801.57,236,No,5,Retained,Purchase,Converted
+CUST23845,Ashish Menon,B2C,25-34,West India,Paid Ads,YouTube Ads,2024-05-15,4,Monitor,No,No,No,0.0,216,No,2,Not Applicable,Interest,Not Converted
+CUST91034,Vivek Khanna,B2B,18-24,East India,Paid Ads,Meta Campaign Pro,2024-01-26,6,LED TV,Yes,Yes,Yes,55741.36,217,No,4,Churned,Purchase,Converted
+CUST99764,Arjun Bhatt,B2C,25-34,West India,Social Media,LinkedIn B2B Drive,2024-05-17,6,Printer,No,No,No,0.0,300,No,3,Not Applicable,Interest,Not Converted
+CUST73499,Shubham Malhotra,SME,45-54,West India,Organic Search,Google Organic Push,2024-12-29,4,Tablet,No,No,No,0.0,318,No,2,Not Applicable,Interest,Not Converted
+CUST84537,Priya Joshi,B2C,45-54,East India,Organic Search,Google Organic Push,2024-01-26,8,SSD Drive,Yes,Yes,Yes,19812.01,381,No,4,Retained,Purchase,Converted
+CUST68471,Kavya Bhatt,B2C,35-44,South India,Social Media,LinkedIn B2B Drive,2024-12-18,2,Laptop,No,No,No,0.0,233,No,1,Not Applicable,Interest,Not Converted
+CUST85007,Rekha Mehta,SME,35-44,West India,Organic Search,Google Organic Push,2024-09-19,1,Gaming Console,No,No,No,0.0,252,No,1,Not Applicable,Awareness,Not Converted
+CUST11109,Kiran Verma,B2B,55+,West India,Email Marketing,Seasonal Offer,2024-08-04,8,Fitness Band,Yes,Yes,Yes,81989.85,206,No,5,Retained,Purchase,Converted
+CUST23410,Aarav Malhotra,SME,55+,East India,Paid Ads,Display Retargeting,2024-06-01,5,Monitor,Yes,No,No,0.0,111,No,3,Not Applicable,Consideration,Not Converted
+CUST95389,Nisha Mehta,B2C,35-44,Central India,Social Media,Facebook Festive,2024-07-25,5,Router,Yes,Yes,Yes,16012.32,143,No,5,Retained,Purchase,Converted
+CUST14629,Komal Srivastava,SME,45-54,South India,Email Marketing,Loyalty Rewards,2024-12-09,4,Smartwatch,No,No,No,0.0,360,No,1,Not Applicable,Interest,Not Converted
+CUST22793,Harsh Kumar,B2B,35-44,West India,Social Media,Facebook Festive,2024-06-20,5,Headphones,No,No,No,0.0,123,No,2,Not Applicable,Interest,Not Converted
+CUST50250,Rajesh Chauhan,SME,25-34,West India,Paid Ads,Google Ads Q1,2024-08-28,1,Router,No,No,No,0.0,309,Yes,3,Not Applicable,Awareness,Not Converted
+CUST75598,Divya Bhatt,B2B,25-34,South India,Social Media,Instagram Reels Push,2024-03-11,15,Camera,No,No,No,0.0,262,No,2,Not Applicable,Interest,Not Converted
+CUST69974,Sneha Agarwal,SME,25-34,North India,Paid Ads,Meta Campaign Pro,2024-06-09,5,Laptop,No,No,No,0.0,316,No,2,Not Applicable,Interest,Not Converted
+CUST30766,Simran Chauhan,B2B,18-24,West India,Email Marketing,Loyalty Rewards,2024-08-07,9,Keyboard,Yes,Yes,No,0.0,332,No,4,Not Applicable,Intent,Not Converted
+CUST52233,Shubham Saxena,B2C,18-24,North India,Email Marketing,Cart Abandonment,2024-12-21,7,Smartwatch,Yes,Yes,No,0.0,278,No,3,Not Applicable,Intent,Not Converted
+CUST48119,Preeti Iyer,B2C,25-34,South India,Email Marketing,Cart Abandonment,2024-06-24,15,Monitor,Yes,Yes,No,0.0,430,No,4,Not Applicable,Intent,Not Converted
+CUST62873,Priya Shah,B2C,55+,North India,Organic Search,Content Marketing,2024-03-27,2,SSD Drive,No,No,No,0.0,339,No,1,Not Applicable,Interest,Not Converted
+CUST80088,Sunita Patel,B2B,18-24,North India,Social Media,Instagram Reels Push,2024-12-19,2,Monitor,No,No,No,0.0,244,No,2,Not Applicable,Interest,Not Converted
+CUST72180,Tarun Kumar,B2C,35-44,North India,Paid Ads,Google Ads Q1,2024-12-05,4,Printer,No,No,No,0.0,443,No,1,Not Applicable,Interest,Not Converted
+CUST90962,Divya Nair,B2C,18-24,North India,Organic Search,Google Organic Push,2024-09-24,10,Camera,No,No,No,0.0,315,No,1,Not Applicable,Interest,Not Converted
+CUST15164,Ritu Chatterjee,SME,35-44,South India,Organic Search,SEO Blog Drive,2024-12-09,2,Smartphone,No,No,No,0.0,279,No,1,Not Applicable,Interest,Not Converted
+CUST77070,Vikram Iyer,B2B,45-54,West India,Paid Ads,Display Retargeting,2024-05-15,4,Smartphone,No,No,No,0.0,214,No,3,Not Applicable,Interest,Not Converted
+CUST48085,Swati Chauhan,B2B,25-34,North India,Social Media,Instagram Reels Push,2024-01-05,7,Router,No,No,No,0.0,178,No,3,Not Applicable,Interest,Not Converted
+CUST45167,Akhil Gupta,B2C,25-34,North India,Paid Ads,YouTube Ads,2024-05-19,7,SSD Drive,No,No,No,0.0,454,No,3,Not Applicable,Interest,Not Converted
+CUST95045,Amit Singh,B2C,35-44,Central India,Social Media,Instagram Reels Push,2024-08-01,8,Monitor,No,No,No,0.0,280,No,2,Not Applicable,Interest,Not Converted
+CUST57002,Sunita Sharma,SME,45-54,West India,Social Media,LinkedIn B2B Drive,2024-09-06,2,Keyboard,No,No,No,0.0,208,No,1,Not Applicable,Interest,Not Converted
+CUST95848,Varun Sharma,B2B,35-44,East India,Paid Ads,Meta Campaign Pro,2024-12-08,7,Speaker,No,No,No,0.0,295,No,2,Not Applicable,Interest,Not Converted
+CUST42581,Harsh Mishra,B2B,35-44,North India,Social Media,Facebook Festive,2024-01-28,1,LED TV,No,No,No,0.0,263,Yes,3,Not Applicable,Awareness,Not Converted
+CUST74990,Amit Gupta,B2B,25-34,South India,Organic Search,Content Marketing,2024-04-24,5,Keyboard,Yes,Yes,Yes,76477.55,95,No,4,Retained,Purchase,Converted
+CUST75191,Geeta Desai,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-11-05,9,Router,Yes,No,No,0.0,335,No,2,Not Applicable,Consideration,Not Converted
+CUST98011,Preeti Agarwal,B2C,18-24,North India,Paid Ads,YouTube Ads,2024-12-02,4,Monitor,Yes,No,No,0.0,221,No,4,Not Applicable,Consideration,Not Converted
+CUST48270,Ritu Malhotra,B2C,18-24,Central India,Paid Ads,YouTube Ads,2024-02-24,3,Headphones,Yes,No,No,0.0,276,No,3,Not Applicable,Consideration,Not Converted
+CUST69905,Sanjay Srivastava,B2C,35-44,North India,Email Marketing,Welcome Series,2024-08-18,4,Printer,No,No,No,0.0,394,No,2,Not Applicable,Interest,Not Converted
+CUST16366,Ritu Dubey,B2C,35-44,Central India,Social Media,Instagram Reels Push,2024-12-20,5,SSD Drive,No,No,No,0.0,405,No,1,Not Applicable,Interest,Not Converted
+CUST96182,Vivek Reddy,SME,25-34,South India,Referral,Affiliate Network,2024-05-07,3,Camera,No,No,No,0.0,225,No,2,Not Applicable,Interest,Not Converted
+CUST77147,Nisha Saxena,B2B,45-54,West India,Referral,Affiliate Network,2024-04-21,3,Printer,No,No,No,0.0,274,No,2,Not Applicable,Interest,Not Converted
+CUST98129,Rahul Srivastava,B2B,55+,West India,Email Marketing,Seasonal Offer,2024-12-29,2,Camera,Yes,Yes,No,0.0,174,No,4,Not Applicable,Intent,Not Converted
+CUST79979,Suresh Pandey,SME,45-54,West India,Organic Search,SEO Blog Drive,2024-01-28,5,Headphones,Yes,No,No,0.0,127,No,4,Not Applicable,Consideration,Not Converted
+CUST99573,Aditya Kumar,SME,35-44,South India,Email Marketing,Welcome Series,2024-07-02,7,Smartphone,No,No,No,0.0,247,No,1,Not Applicable,Interest,Not Converted
+CUST94819,Ritu Rao,B2C,45-54,East India,Organic Search,Content Marketing,2024-01-25,8,Keyboard,Yes,No,No,0.0,155,No,3,Not Applicable,Consideration,Not Converted
+CUST82368,Ananya Sharma,B2B,25-34,East India,Social Media,LinkedIn B2B Drive,2024-04-25,8,SSD Drive,No,No,No,0.0,188,No,2,Not Applicable,Interest,Not Converted
+CUST35751,Rekha Iyer,SME,25-34,North India,Email Marketing,Cart Abandonment,2024-03-29,6,Smartphone,Yes,Yes,Yes,10715.63,369,No,5,Retained,Purchase,Converted
+CUST53327,Preeti Srivastava,SME,18-24,Central India,Email Marketing,Seasonal Offer,2024-09-08,6,Speaker,Yes,No,No,0.0,188,No,2,Not Applicable,Consideration,Not Converted
+CUST18936,Nikhil Joshi,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-12-05,3,Camera,Yes,No,No,0.0,379,No,3,Not Applicable,Consideration,Not Converted
+CUST72240,Ritu Saxena,B2B,35-44,North India,Paid Ads,Meta Campaign Pro,2024-11-24,5,Printer,Yes,Yes,No,0.0,167,No,2,Not Applicable,Intent,Not Converted
+CUST43631,Gaurav Iyer,B2C,45-54,East India,Paid Ads,YouTube Ads,2024-09-06,1,LED TV,Yes,Yes,Yes,47626.83,370,No,5,Retained,Purchase,Converted
+CUST92173,Vikram Mehta,B2B,35-44,East India,Paid Ads,Google Ads Q1,2024-04-15,5,SSD Drive,No,No,No,0.0,303,No,3,Not Applicable,Interest,Not Converted
+CUST19452,Geeta Khanna,B2C,25-34,South India,Organic Search,SEO Blog Drive,2024-04-01,6,Speaker,Yes,No,No,0.0,172,No,4,Not Applicable,Consideration,Not Converted
+CUST63429,Deepak Bose,B2B,25-34,North India,Email Marketing,Welcome Series,2024-11-24,6,Smartphone,No,No,No,0.0,146,No,1,Not Applicable,Interest,Not Converted
+CUST75907,Arjun Nair,B2B,25-34,North India,Social Media,LinkedIn B2B Drive,2024-07-14,4,Router,Yes,Yes,Yes,63777.98,198,No,5,Churned,Purchase,Converted
+CUST48663,Yash Kumar,B2C,45-54,Central India,Social Media,Facebook Festive,2024-07-10,9,Laptop,No,No,No,0.0,216,No,1,Not Applicable,Interest,Not Converted
+CUST88204,Anjali Kapoor,B2C,18-24,North India,Email Marketing,Seasonal Offer,2024-04-18,4,Router,No,No,No,0.0,197,No,1,Not Applicable,Interest,Not Converted
+CUST34116,Kiran Reddy,SME,25-34,North India,Social Media,Instagram Reels Push,2024-10-08,4,Speaker,Yes,No,No,0.0,274,No,3,Not Applicable,Consideration,Not Converted
+CUST53365,Manish Kumar,B2B,25-34,South India,Organic Search,SEO Blog Drive,2024-06-11,4,Camera,No,No,No,0.0,338,No,2,Not Applicable,Interest,Not Converted
+CUST86568,Sneha Tiwari,B2B,45-54,Central India,Organic Search,Google Organic Push,2024-05-06,6,SSD Drive,No,No,No,0.0,99,No,1,Not Applicable,Interest,Not Converted
+CUST53458,Harsh Bose,B2C,35-44,South India,Organic Search,Content Marketing,2024-11-06,2,Smartwatch,No,No,No,0.0,391,No,1,Not Applicable,Interest,Not Converted
+CUST80597,Sanjay Verma,B2B,35-44,West India,Social Media,Facebook Festive,2024-11-19,1,Printer,No,No,No,0.0,319,Yes,1,Not Applicable,Awareness,Not Converted
+CUST44159,Gaurav Pandey,SME,25-34,East India,Paid Ads,Meta Campaign Pro,2024-10-28,6,Smartwatch,Yes,Yes,Yes,23343.38,208,No,3,Retained,Purchase,Converted
+CUST90482,Sonali Joshi,B2B,18-24,North India,Paid Ads,Meta Campaign Pro,2024-09-04,8,Laptop,Yes,Yes,Yes,32158.67,258,No,5,Retained,Purchase,Converted
+CUST71561,Preeti Pandey,B2C,55+,South India,Email Marketing,Seasonal Offer,2024-05-14,5,Printer,Yes,No,No,0.0,212,No,3,Not Applicable,Consideration,Not Converted
+CUST95634,Vikram Malhotra,B2C,55+,North India,Paid Ads,Display Retargeting,2024-09-06,6,LED TV,No,No,No,0.0,161,No,1,Not Applicable,Interest,Not Converted
+CUST20104,Nikhil Desai,B2C,18-24,North India,Email Marketing,Welcome Series,2024-12-04,3,Gaming Console,Yes,Yes,No,0.0,209,No,3,Not Applicable,Intent,Not Converted
+CUST87436,Amit Desai,SME,18-24,North India,Paid Ads,Meta Campaign Pro,2024-03-09,5,Laptop,No,No,No,0.0,236,No,3,Not Applicable,Interest,Not Converted
+CUST77717,Anjali Reddy,SME,35-44,East India,Email Marketing,Seasonal Offer,2024-02-13,3,Printer,No,No,No,0.0,362,No,3,Not Applicable,Interest,Not Converted
+CUST32356,Kiran Saxena,B2C,18-24,West India,Social Media,Facebook Festive,2024-12-03,4,Tablet,No,No,No,0.0,165,No,2,Not Applicable,Interest,Not Converted
+CUST40122,Deepak Rao,B2C,18-24,West India,Social Media,Facebook Festive,2024-08-02,7,Printer,Yes,Yes,No,0.0,277,No,2,Not Applicable,Intent,Not Converted
+CUST79655,Nikhil Menon,B2C,25-34,North India,Email Marketing,Welcome Series,2024-12-13,5,Speaker,Yes,No,No,0.0,242,No,4,Not Applicable,Consideration,Not Converted
+CUST73192,Rekha Rao,B2C,45-54,Central India,Social Media,Facebook Festive,2024-02-20,4,Smartwatch,No,No,No,0.0,168,No,1,Not Applicable,Interest,Not Converted
+CUST20986,Suresh Reddy,SME,25-34,North India,Email Marketing,Welcome Series,2024-10-22,4,Speaker,Yes,No,No,0.0,243,No,3,Not Applicable,Consideration,Not Converted
+CUST30287,Shruti Desai,B2B,25-34,West India,Paid Ads,Display Retargeting,2024-12-14,4,Headphones,No,No,No,0.0,197,No,3,Not Applicable,Interest,Not Converted
+CUST73238,Kavya Mishra,B2B,25-34,Central India,Paid Ads,YouTube Ads,2024-03-11,7,Router,Yes,Yes,No,0.0,317,No,3,Not Applicable,Intent,Not Converted
+CUST54359,Ritu Reddy,B2B,35-44,North India,Referral,Partner Program,2024-02-16,7,Monitor,No,No,No,0.0,294,No,2,Not Applicable,Interest,Not Converted
+CUST18399,Aditya Shah,B2C,35-44,West India,Referral,Friend Invite Bonus,2024-11-10,5,Smartwatch,No,No,No,0.0,95,No,3,Not Applicable,Interest,Not Converted
+CUST93924,Simran Bose,B2C,45-54,Central India,Paid Ads,Meta Campaign Pro,2024-01-18,6,Speaker,No,No,No,0.0,133,No,1,Not Applicable,Interest,Not Converted
+CUST32214,Sonali Patel,B2C,35-44,Central India,Organic Search,Google Organic Push,2024-07-23,4,Keyboard,Yes,Yes,Yes,37147.62,429,No,5,Retained,Purchase,Converted
+CUST86406,Manish Mishra,SME,25-34,West India,Organic Search,Google Organic Push,2024-10-21,1,Tablet,No,No,No,0.0,215,Yes,1,Not Applicable,Awareness,Not Converted
+CUST19487,Nikhil Nair,B2C,18-24,West India,Organic Search,Content Marketing,2024-10-21,3,Monitor,No,No,No,0.0,93,No,3,Not Applicable,Interest,Not Converted
+CUST70142,Sonali Bose,SME,45-54,South India,Organic Search,Google Organic Push,2024-11-20,6,Headphones,No,No,No,0.0,199,No,1,Not Applicable,Interest,Not Converted
+CUST51383,Rajesh Mishra,B2C,18-24,East India,Organic Search,SEO Blog Drive,2024-07-23,5,Fitness Band,Yes,No,No,0.0,237,No,2,Not Applicable,Consideration,Not Converted
+CUST85197,Ritika Joshi,SME,35-44,Central India,Paid Ads,Meta Campaign Pro,2024-04-30,6,Fitness Band,Yes,Yes,No,0.0,394,No,4,Not Applicable,Intent,Not Converted
+CUST56665,Sneha Menon,B2C,55+,West India,Email Marketing,Welcome Series,2024-10-04,9,Fitness Band,Yes,No,No,0.0,30,No,4,Not Applicable,Consideration,Not Converted
+CUST46009,Simran Joshi,SME,45-54,South India,Organic Search,Content Marketing,2024-03-06,1,Gaming Console,No,No,No,0.0,272,Yes,3,Not Applicable,Awareness,Not Converted
+CUST14268,Nikhil Mishra,B2C,35-44,North India,Referral,Affiliate Network,2024-09-22,4,SSD Drive,Yes,No,No,0.0,273,No,3,Not Applicable,Consideration,Not Converted
+CUST44039,Kavya Kapoor,B2C,25-34,Central India,Paid Ads,Meta Campaign Pro,2024-09-12,4,Keyboard,No,No,No,0.0,305,No,2,Not Applicable,Interest,Not Converted
+CUST62506,Ritika Bose,B2C,18-24,West India,Organic Search,SEO Blog Drive,2024-05-18,6,Speaker,No,No,No,0.0,179,No,3,Not Applicable,Interest,Not Converted
+CUST29601,Harsh Chauhan,B2C,25-34,North India,Social Media,Facebook Festive,2024-09-21,5,Camera,No,No,No,0.0,311,No,2,Not Applicable,Interest,Not Converted
+CUST83680,Ashish Patel,B2C,35-44,North India,Social Media,LinkedIn B2B Drive,2024-11-18,2,SSD Drive,No,No,No,0.0,220,No,3,Not Applicable,Interest,Not Converted
+CUST43779,Manish Sharma,B2C,25-34,West India,Email Marketing,Cart Abandonment,2024-05-25,4,Router,Yes,No,No,0.0,369,No,3,Not Applicable,Consideration,Not Converted
+CUST20277,Deepak Reddy,B2C,35-44,North India,Organic Search,Google Organic Push,2024-08-03,5,Printer,Yes,No,No,0.0,397,No,3,Not Applicable,Consideration,Not Converted
+CUST95591,Suresh Srivastava,B2C,35-44,North India,Paid Ads,Display Retargeting,2024-10-27,4,Monitor,No,No,No,0.0,357,No,1,Not Applicable,Interest,Not Converted
+CUST13027,Rahul Iyer,B2C,25-34,West India,Email Marketing,Cart Abandonment,2024-03-26,4,Smartphone,Yes,No,No,0.0,253,No,3,Not Applicable,Consideration,Not Converted
+CUST20911,Arjun Verma,B2B,18-24,Central India,Paid Ads,Meta Campaign Pro,2024-05-06,6,Monitor,No,No,No,0.0,204,No,1,Not Applicable,Interest,Not Converted
+CUST32361,Priya Patel,B2B,45-54,South India,Paid Ads,Display Retargeting,2024-10-07,4,SSD Drive,No,No,No,0.0,175,No,2,Not Applicable,Interest,Not Converted
+CUST83922,Shruti Malhotra,B2B,35-44,Central India,Paid Ads,Meta Campaign Pro,2024-02-15,4,Camera,No,No,No,0.0,245,No,1,Not Applicable,Interest,Not Converted
+CUST11383,Aarav Malhotra,SME,45-54,South India,Paid Ads,Google Ads Q1,2024-12-18,8,Gaming Console,No,No,No,0.0,356,No,1,Not Applicable,Interest,Not Converted
+CUST40305,Aarav Kapoor,B2C,25-34,West India,Paid Ads,Meta Campaign Pro,2024-11-26,4,Keyboard,Yes,Yes,No,0.0,280,No,3,Not Applicable,Intent,Not Converted
+CUST90375,Tarun Khanna,B2C,35-44,West India,Organic Search,SEO Blog Drive,2024-02-05,2,Smartwatch,Yes,Yes,Yes,59288.99,214,No,4,Churned,Purchase,Converted
+CUST12900,Kavya Singh,B2C,18-24,South India,Organic Search,SEO Blog Drive,2024-03-18,1,Headphones,No,No,No,0.0,213,Yes,2,Not Applicable,Awareness,Not Converted
+CUST75325,Swati Bose,B2B,18-24,North India,Email Marketing,Cart Abandonment,2024-01-29,3,Keyboard,Yes,Yes,Yes,71720.99,266,No,3,Churned,Purchase,Converted
+CUST42631,Deepak Menon,SME,25-34,Central India,Organic Search,Content Marketing,2024-02-18,4,Headphones,No,No,No,0.0,110,No,2,Not Applicable,Interest,Not Converted
+CUST50908,Varun Joshi,B2B,18-24,Central India,Paid Ads,Display Retargeting,2024-09-03,5,Headphones,Yes,Yes,Yes,73023.62,216,No,3,Churned,Purchase,Converted
+CUST86637,Divya Rao,B2B,18-24,North India,Social Media,LinkedIn B2B Drive,2024-12-18,5,Camera,No,No,No,0.0,288,No,1,Not Applicable,Interest,Not Converted
+CUST75525,Neha Khanna,B2B,55+,Central India,Email Marketing,Welcome Series,2024-07-01,5,SSD Drive,Yes,Yes,Yes,24472.89,105,No,4,Churned,Purchase,Converted
+CUST35292,Priya Srivastava,B2C,35-44,North India,Organic Search,Content Marketing,2024-08-12,5,Speaker,No,No,No,0.0,254,No,1,Not Applicable,Interest,Not Converted
+CUST34461,Gaurav Mishra,B2C,25-34,East India,Email Marketing,Cart Abandonment,2024-02-05,5,Monitor,Yes,Yes,Yes,634.84,214,No,4,Retained,Purchase,Converted
+CUST57720,Rekha Reddy,B2C,35-44,West India,Paid Ads,YouTube Ads,2024-04-07,4,Monitor,No,No,No,0.0,229,No,1,Not Applicable,Interest,Not Converted
+CUST47110,Varun Pillai,B2B,18-24,West India,Organic Search,SEO Blog Drive,2024-04-01,7,Headphones,Yes,Yes,Yes,77816.26,144,No,5,Retained,Purchase,Converted
+CUST16433,Swati Shah,B2B,18-24,Central India,Organic Search,Google Organic Push,2024-02-10,4,Router,Yes,Yes,No,0.0,264,No,3,Not Applicable,Intent,Not Converted
+CUST17641,Sunita Verma,B2C,35-44,East India,Organic Search,SEO Blog Drive,2024-09-22,2,SSD Drive,Yes,Yes,Yes,32392.82,71,No,5,Retained,Purchase,Converted
+CUST23829,Rekha Desai,B2B,35-44,West India,Paid Ads,Google Ads Q1,2024-03-26,6,Speaker,Yes,Yes,Yes,119815.55,197,No,4,Retained,Purchase,Converted
+CUST51307,Ritu Agarwal,SME,25-34,West India,Social Media,LinkedIn B2B Drive,2024-11-07,3,Speaker,Yes,No,No,0.0,340,No,4,Not Applicable,Consideration,Not Converted
+CUST68654,Anjali Sharma,B2B,55+,West India,Paid Ads,Display Retargeting,2024-01-04,3,Headphones,Yes,Yes,No,0.0,176,No,4,Not Applicable,Intent,Not Converted
+CUST46170,Ritu Malhotra,B2B,55+,North India,Organic Search,Google Organic Push,2024-03-20,2,Camera,No,No,No,0.0,200,No,2,Not Applicable,Interest,Not Converted
+CUST84774,Anjali Tiwari,SME,35-44,West India,Social Media,Instagram Reels Push,2024-09-06,7,SSD Drive,No,No,No,0.0,393,No,3,Not Applicable,Interest,Not Converted
+CUST22499,Vivek Desai,B2C,35-44,West India,Organic Search,SEO Blog Drive,2024-06-20,3,Fitness Band,No,No,No,0.0,359,No,3,Not Applicable,Interest,Not Converted
+CUST95561,Vivek Dubey,B2C,35-44,South India,Paid Ads,Google Ads Q1,2024-06-12,5,Tablet,Yes,No,No,0.0,286,No,2,Not Applicable,Consideration,Not Converted
+CUST98294,Akhil Rao,SME,35-44,West India,Organic Search,Google Organic Push,2024-05-28,6,Tablet,Yes,Yes,Yes,6894.24,273,No,4,Churned,Purchase,Converted
+CUST27088,Shubham Kumar,B2C,25-34,South India,Paid Ads,Meta Campaign Pro,2024-05-04,1,Gaming Console,No,No,No,0.0,299,Yes,2,Not Applicable,Awareness,Not Converted
+CUST85499,Neha Singh,B2B,25-34,South India,Paid Ads,Google Ads Q1,2024-06-05,2,Camera,No,No,No,0.0,378,No,1,Not Applicable,Interest,Not Converted
+CUST15882,Kiran Mehta,B2B,18-24,West India,Organic Search,Content Marketing,2024-01-28,3,Printer,No,No,No,0.0,205,No,3,Not Applicable,Interest,Not Converted
+CUST47707,Aarav Agarwal,B2B,18-24,South India,Organic Search,SEO Blog Drive,2024-10-02,3,Speaker,No,No,No,0.0,205,No,2,Not Applicable,Interest,Not Converted
+CUST28526,Tarun Srivastava,B2B,25-34,Central India,Paid Ads,Display Retargeting,2024-03-28,1,Headphones,No,No,No,0.0,385,No,1,Not Applicable,Awareness,Not Converted
+CUST95820,Aarav Gupta,B2C,25-34,East India,Email Marketing,Welcome Series,2024-01-10,3,LED TV,No,No,No,0.0,286,No,3,Not Applicable,Interest,Not Converted
+CUST23055,Varun Chatterjee,SME,35-44,North India,Paid Ads,YouTube Ads,2024-10-14,8,Laptop,Yes,No,No,0.0,415,No,3,Not Applicable,Consideration,Not Converted
+CUST74216,Anjali Iyer,B2C,25-34,South India,Email Marketing,Cart Abandonment,2024-09-13,3,Laptop,No,No,No,0.0,421,No,3,Not Applicable,Interest,Not Converted
+CUST13862,Ritu Verma,B2C,25-34,South India,Organic Search,Content Marketing,2024-07-14,4,Router,No,No,No,0.0,135,No,2,Not Applicable,Interest,Not Converted
+CUST39809,Rajesh Shah,B2B,25-34,South India,Email Marketing,Loyalty Rewards,2024-10-04,2,Router,Yes,Yes,No,0.0,328,No,4,Not Applicable,Intent,Not Converted
+CUST78656,Rahul Pillai,SME,55+,North India,Referral,Partner Program,2024-06-11,1,Speaker,Yes,Yes,No,0.0,154,No,4,Not Applicable,Intent,Not Converted
+CUST51771,Rajesh Pillai,B2C,35-44,East India,Email Marketing,Seasonal Offer,2024-03-18,6,Smartphone,Yes,Yes,No,0.0,200,No,3,Not Applicable,Intent,Not Converted
+CUST88166,Kiran Shah,B2B,25-34,West India,Paid Ads,YouTube Ads,2024-12-30,5,Tablet,No,No,No,0.0,186,No,2,Not Applicable,Interest,Not Converted
+CUST28024,Amit Mehta,B2C,25-34,Central India,Referral,Friend Invite Bonus,2024-04-23,6,Headphones,No,No,No,0.0,476,No,3,Not Applicable,Interest,Not Converted
+CUST90879,Simran Srivastava,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-11-07,6,Keyboard,No,No,No,0.0,363,No,2,Not Applicable,Interest,Not Converted
+CUST84964,Vivek Kapoor,B2C,45-54,East India,Paid Ads,YouTube Ads,2024-08-21,7,Laptop,No,No,No,0.0,263,No,3,Not Applicable,Interest,Not Converted
+CUST15144,Ritu Rao,B2C,35-44,North India,Organic Search,Google Organic Push,2024-06-04,6,Smartwatch,No,No,No,0.0,444,No,2,Not Applicable,Interest,Not Converted
+CUST90364,Ananya Srivastava,B2C,18-24,East India,Paid Ads,Google Ads Q1,2024-04-02,6,LED TV,No,No,No,0.0,260,No,2,Not Applicable,Interest,Not Converted
+CUST33445,Preeti Tiwari,SME,45-54,East India,Organic Search,Google Organic Push,2024-12-20,5,SSD Drive,No,No,No,0.0,330,No,2,Not Applicable,Interest,Not Converted
+CUST26193,Neha Singh,B2B,35-44,North India,Email Marketing,Cart Abandonment,2024-07-12,5,Laptop,No,No,No,0.0,429,No,2,Not Applicable,Interest,Not Converted
+CUST29672,Amit Bhatt,B2C,35-44,North India,Paid Ads,YouTube Ads,2024-05-27,5,Smartphone,No,No,No,0.0,236,No,3,Not Applicable,Interest,Not Converted
+CUST10463,Sunita Menon,B2C,25-34,East India,Paid Ads,Google Ads Q1,2024-11-07,7,Headphones,Yes,No,No,0.0,175,No,3,Not Applicable,Consideration,Not Converted
+CUST10861,Meera Pandey,B2C,35-44,West India,Social Media,Instagram Reels Push,2024-04-04,2,Router,No,No,No,0.0,343,No,1,Not Applicable,Interest,Not Converted
+CUST14250,Pankaj Tiwari,SME,25-34,Central India,Organic Search,Google Organic Push,2024-04-01,2,Smartwatch,No,No,No,0.0,228,No,3,Not Applicable,Interest,Not Converted
+CUST33254,Preeti Iyer,B2B,55+,North India,Organic Search,Google Organic Push,2024-07-13,7,Gaming Console,Yes,Yes,Yes,12474.94,112,No,5,Retained,Purchase,Converted
+CUST79081,Rajesh Malhotra,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-09-04,6,Printer,No,No,No,0.0,353,No,2,Not Applicable,Interest,Not Converted
+CUST51482,Aditya Malhotra,B2B,35-44,Central India,Email Marketing,Loyalty Rewards,2024-09-23,6,Monitor,Yes,Yes,Yes,53450.01,302,No,5,Retained,Purchase,Converted
+CUST13143,Preeti Desai,B2B,35-44,North India,Email Marketing,Loyalty Rewards,2024-07-30,1,Camera,No,No,No,0.0,299,Yes,1,Not Applicable,Awareness,Not Converted
+CUST46913,Aditya Chauhan,B2C,25-34,West India,Social Media,Instagram Reels Push,2024-12-17,3,Keyboard,No,No,No,0.0,263,No,2,Not Applicable,Interest,Not Converted
+CUST13816,Kavya Mehta,B2C,25-34,West India,Social Media,Instagram Reels Push,2024-11-26,2,Tablet,No,No,No,0.0,368,No,2,Not Applicable,Interest,Not Converted
+CUST64257,Geeta Patel,SME,25-34,West India,Paid Ads,Google Ads Q1,2024-04-16,5,Camera,No,No,No,0.0,200,No,3,Not Applicable,Interest,Not Converted
+CUST56346,Vikram Kumar,B2C,18-24,Central India,Email Marketing,Cart Abandonment,2024-10-19,5,Tablet,No,No,No,0.0,290,No,2,Not Applicable,Interest,Not Converted
+CUST51222,Madhuri Patel,B2C,18-24,East India,Paid Ads,Display Retargeting,2024-04-20,4,Tablet,Yes,No,No,0.0,117,No,4,Not Applicable,Consideration,Not Converted
+CUST22137,Mohan Malhotra,B2C,25-34,West India,Organic Search,Google Organic Push,2024-09-25,3,Camera,Yes,No,No,0.0,374,No,3,Not Applicable,Consideration,Not Converted
+CUST27395,Pooja Iyer,B2C,25-34,East India,Organic Search,Google Organic Push,2024-01-23,5,Printer,No,No,No,0.0,70,No,2,Not Applicable,Interest,Not Converted
+CUST16047,Arjun Malhotra,B2B,35-44,North India,Email Marketing,Cart Abandonment,2024-06-13,3,Smartwatch,Yes,Yes,Yes,11059.14,361,No,3,Churned,Purchase,Converted
+CUST77378,Arjun Mehta,B2C,35-44,North India,Referral,Friend Invite Bonus,2024-10-20,3,Smartphone,Yes,No,No,0.0,379,No,3,Not Applicable,Consideration,Not Converted
+CUST16648,Rahul Sharma,B2C,35-44,North India,Organic Search,Google Organic Push,2024-07-19,2,Printer,No,No,No,0.0,195,No,2,Not Applicable,Interest,Not Converted
+CUST56612,Nisha Agarwal,SME,35-44,West India,Paid Ads,YouTube Ads,2024-10-17,2,Fitness Band,No,No,No,0.0,189,No,2,Not Applicable,Interest,Not Converted
+CUST22748,Preeti Nair,B2B,35-44,South India,Organic Search,SEO Blog Drive,2024-03-14,7,Printer,Yes,Yes,Yes,87289.04,205,No,4,Retained,Purchase,Converted
+CUST18567,Harsh Singh,B2C,25-34,North India,Social Media,Facebook Festive,2024-10-21,2,Smartphone,No,No,No,0.0,442,No,2,Not Applicable,Interest,Not Converted
+CUST24022,Varun Kapoor,B2B,45-54,West India,Paid Ads,YouTube Ads,2024-05-02,5,Speaker,Yes,Yes,Yes,26770.04,226,No,5,Retained,Purchase,Converted
+CUST54852,Gaurav Srivastava,B2C,35-44,North India,Referral,Affiliate Network,2024-09-06,2,Printer,Yes,No,No,0.0,201,No,4,Not Applicable,Consideration,Not Converted
+CUST33091,Nisha Rao,B2C,18-24,East India,Social Media,LinkedIn B2B Drive,2024-06-16,4,Router,Yes,Yes,Yes,28709.17,214,No,5,Churned,Purchase,Converted
+CUST69372,Gaurav Nair,B2C,35-44,North India,Email Marketing,Seasonal Offer,2024-06-02,5,LED TV,No,No,No,0.0,112,No,3,Not Applicable,Interest,Not Converted
+CUST66980,Madhuri Dubey,B2C,18-24,North India,Referral,Friend Invite Bonus,2024-03-06,7,Laptop,Yes,No,No,0.0,318,No,4,Not Applicable,Consideration,Not Converted
+CUST57086,Divya Bhatt,B2C,18-24,South India,Email Marketing,Seasonal Offer,2024-12-30,4,Keyboard,Yes,Yes,Yes,10281.2,247,No,5,Churned,Purchase,Converted
+CUST57223,Rajesh Kumar,B2C,45-54,North India,Organic Search,Content Marketing,2024-01-09,2,LED TV,No,No,No,0.0,30,No,1,Not Applicable,Interest,Not Converted
+CUST94180,Rajesh Bhatt,B2C,45-54,West India,Paid Ads,Meta Campaign Pro,2024-08-20,4,Speaker,No,No,No,0.0,367,No,2,Not Applicable,Interest,Not Converted
+CUST39588,Kavya Pillai,B2B,35-44,East India,Organic Search,Content Marketing,2024-05-17,4,Speaker,No,No,No,0.0,339,No,2,Not Applicable,Interest,Not Converted
+CUST58310,Divya Tiwari,B2C,35-44,North India,Email Marketing,Seasonal Offer,2024-08-26,4,Speaker,No,No,No,0.0,316,No,1,Not Applicable,Interest,Not Converted
+CUST71925,Yash Iyer,B2B,35-44,West India,Paid Ads,Display Retargeting,2024-11-09,1,Camera,No,No,No,0.0,429,Yes,3,Not Applicable,Awareness,Not Converted
+CUST85230,Akhil Agarwal,B2C,55+,East India,Organic Search,SEO Blog Drive,2024-12-21,8,SSD Drive,Yes,No,No,0.0,205,No,3,Not Applicable,Consideration,Not Converted
+CUST92483,Harsh Tiwari,B2C,18-24,Central India,Social Media,Facebook Festive,2024-01-14,3,Smartphone,Yes,Yes,No,0.0,208,No,3,Not Applicable,Intent,Not Converted
+CUST43679,Aarav Iyer,B2C,18-24,West India,Organic Search,Google Organic Push,2024-07-08,6,Smartwatch,No,No,No,0.0,311,No,1,Not Applicable,Interest,Not Converted
+CUST33699,Pallavi Bhatt,B2C,55+,Central India,Email Marketing,Cart Abandonment,2024-09-10,6,Keyboard,No,No,No,0.0,205,No,2,Not Applicable,Interest,Not Converted
+CUST37637,Ashish Iyer,SME,18-24,North India,Social Media,Instagram Reels Push,2024-03-26,4,Monitor,No,No,No,0.0,288,No,2,Not Applicable,Interest,Not Converted
+CUST79798,Kiran Rao,B2B,25-34,North India,Paid Ads,YouTube Ads,2024-01-07,3,Gaming Console,No,No,No,0.0,168,No,2,Not Applicable,Interest,Not Converted
+CUST15376,Arjun Dubey,B2C,25-34,East India,Email Marketing,Seasonal Offer,2024-06-20,3,Gaming Console,Yes,No,No,0.0,53,No,3,Not Applicable,Consideration,Not Converted
+CUST98511,Geeta Shah,B2B,35-44,North India,Paid Ads,Meta Campaign Pro,2024-06-09,5,Router,Yes,Yes,Yes,45217.15,270,No,5,Retained,Purchase,Converted
+CUST14461,Priya Reddy,B2C,55+,West India,Social Media,Facebook Festive,2024-11-22,2,Smartphone,Yes,No,No,0.0,140,No,3,Not Applicable,Consideration,Not Converted
+CUST94922,Ashish Chauhan,SME,45-54,West India,Organic Search,Google Organic Push,2024-12-04,8,Router,No,No,No,0.0,415,No,2,Not Applicable,Interest,Not Converted
+CUST97500,Rekha Menon,B2C,18-24,North India,Social Media,LinkedIn B2B Drive,2024-07-17,3,Laptop,Yes,No,No,0.0,206,No,2,Not Applicable,Consideration,Not Converted
+CUST19096,Simran Dubey,B2C,25-34,West India,Organic Search,Content Marketing,2024-08-08,3,Router,Yes,Yes,Yes,4376.02,415,No,5,Retained,Purchase,Converted
+CUST75234,Sneha Desai,B2B,55+,West India,Organic Search,Content Marketing,2024-06-17,8,Printer,Yes,No,No,0.0,248,No,4,Not Applicable,Consideration,Not Converted
+CUST72670,Shruti Rao,SME,45-54,East India,Paid Ads,Google Ads Q1,2024-07-15,9,Fitness Band,No,No,No,0.0,341,No,3,Not Applicable,Interest,Not Converted
+CUST53704,Sonali Nair,B2C,35-44,Central India,Organic Search,Content Marketing,2024-06-23,2,Monitor,No,No,No,0.0,402,No,1,Not Applicable,Interest,Not Converted
+CUST36623,Kavya Kapoor,B2C,25-34,North India,Email Marketing,Welcome Series,2024-11-18,5,Monitor,Yes,No,No,0.0,270,No,2,Not Applicable,Consideration,Not Converted
+CUST87718,Meera Chatterjee,B2C,45-54,West India,Paid Ads,YouTube Ads,2024-01-09,1,Laptop,No,No,No,0.0,210,Yes,2,Not Applicable,Awareness,Not Converted
+CUST63150,Divya Mehta,SME,35-44,South India,Email Marketing,Cart Abandonment,2024-10-23,3,Smartphone,Yes,Yes,No,0.0,71,No,2,Not Applicable,Intent,Not Converted
+CUST95037,Rahul Sharma,B2C,18-24,South India,Social Media,LinkedIn B2B Drive,2024-11-08,2,Printer,Yes,No,No,0.0,239,No,2,Not Applicable,Consideration,Not Converted
+CUST87984,Sunita Shah,B2C,25-34,South India,Social Media,Facebook Festive,2024-12-13,4,Smartphone,No,No,No,0.0,228,No,3,Not Applicable,Interest,Not Converted
+CUST37948,Shubham Patel,B2B,25-34,North India,Organic Search,Google Organic Push,2024-03-27,6,Speaker,Yes,Yes,Yes,12376.48,250,No,5,Churned,Purchase,Converted
+CUST59300,Rekha Joshi,B2C,25-34,North India,Organic Search,SEO Blog Drive,2024-12-27,5,LED TV,Yes,No,No,0.0,303,No,2,Not Applicable,Consideration,Not Converted
+CUST28754,Yash Verma,B2C,25-34,Central India,Email Marketing,Welcome Series,2024-11-01,2,Monitor,No,No,No,0.0,169,No,1,Not Applicable,Interest,Not Converted
+CUST49478,Manish Pillai,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-11-12,4,Gaming Console,No,No,No,0.0,167,No,2,Not Applicable,Interest,Not Converted
+CUST37277,Ritika Patel,B2C,45-54,West India,Referral,Friend Invite Bonus,2024-09-11,2,Router,No,No,No,0.0,255,No,1,Not Applicable,Interest,Not Converted
+CUST57735,Suresh Mehta,B2C,25-34,East India,Email Marketing,Welcome Series,2024-02-23,6,LED TV,Yes,Yes,Yes,25521.34,338,No,4,Retained,Purchase,Converted
+CUST64927,Sanjay Iyer,B2B,25-34,East India,Paid Ads,Google Ads Q1,2024-05-01,6,Fitness Band,Yes,No,No,0.0,305,No,2,Not Applicable,Consideration,Not Converted
+CUST86689,Simran Patel,SME,18-24,Central India,Paid Ads,YouTube Ads,2024-07-10,2,SSD Drive,Yes,Yes,Yes,23184.03,303,No,4,Retained,Purchase,Converted
+CUST71018,Preeti Pillai,B2C,25-34,East India,Email Marketing,Cart Abandonment,2024-10-22,10,Fitness Band,Yes,Yes,Yes,42330.43,300,No,4,Retained,Purchase,Converted
+CUST70655,Ritika Sharma,B2B,35-44,North India,Paid Ads,Meta Campaign Pro,2024-10-29,9,LED TV,No,No,No,0.0,613,No,1,Not Applicable,Interest,Not Converted
+CUST71689,Akhil Menon,B2C,25-34,South India,Social Media,Facebook Festive,2024-02-20,4,Headphones,Yes,No,No,0.0,283,No,3,Not Applicable,Consideration,Not Converted
+CUST63296,Pooja Kumar,B2C,25-34,Central India,Organic Search,Content Marketing,2024-06-05,2,Monitor,No,No,No,0.0,274,No,2,Not Applicable,Interest,Not Converted
+CUST28169,Madhuri Rao,B2C,45-54,West India,Email Marketing,Welcome Series,2024-11-17,1,LED TV,Yes,Yes,No,0.0,239,No,4,Not Applicable,Intent,Not Converted
+CUST90281,Gaurav Tiwari,B2B,45-54,North India,Social Media,Facebook Festive,2024-01-29,4,LED TV,No,No,No,0.0,293,No,2,Not Applicable,Interest,Not Converted
+CUST91151,Rohan Mishra,B2C,35-44,West India,Paid Ads,Meta Campaign Pro,2024-03-11,12,Headphones,No,No,No,0.0,275,No,2,Not Applicable,Interest,Not Converted
+CUST86037,Tarun Mehta,B2B,35-44,South India,Social Media,Facebook Festive,2024-12-14,4,Laptop,Yes,Yes,Yes,50886.82,432,No,5,Retained,Purchase,Converted
+CUST48307,Mohan Reddy,B2C,35-44,West India,Referral,Partner Program,2024-04-06,8,Monitor,Yes,Yes,Yes,80556.16,428,No,3,Retained,Purchase,Converted
+CUST24683,Tarun Kumar,B2C,45-54,West India,Email Marketing,Seasonal Offer,2024-08-01,9,Speaker,No,No,No,0.0,166,No,2,Not Applicable,Interest,Not Converted
+CUST12815,Suresh Mehta,B2C,45-54,North India,Referral,Affiliate Network,2024-06-20,4,Camera,No,No,No,0.0,275,No,3,Not Applicable,Interest,Not Converted
+CUST73720,Komal Khanna,B2B,45-54,South India,Paid Ads,Meta Campaign Pro,2024-06-05,2,Smartwatch,Yes,Yes,Yes,80601.88,304,No,5,Retained,Purchase,Converted
+CUST31075,Madhuri Kapoor,B2C,55+,East India,Email Marketing,Cart Abandonment,2024-03-23,3,Laptop,No,No,No,0.0,245,No,2,Not Applicable,Interest,Not Converted
+CUST67788,Aditya Mishra,B2C,35-44,North India,Paid Ads,Display Retargeting,2024-03-16,4,Speaker,No,No,No,0.0,256,No,1,Not Applicable,Interest,Not Converted
+CUST75459,Rekha Kumar,SME,55+,North India,Referral,Affiliate Network,2024-09-16,3,SSD Drive,Yes,No,No,0.0,192,No,4,Not Applicable,Consideration,Not Converted
+CUST85199,Pankaj Kumar,B2B,35-44,Central India,Paid Ads,Google Ads Q1,2024-09-02,8,Tablet,No,No,No,0.0,328,No,2,Not Applicable,Interest,Not Converted
+CUST38883,Mohan Mishra,B2C,18-24,West India,Email Marketing,Cart Abandonment,2024-05-22,2,Smartphone,Yes,Yes,No,0.0,221,No,2,Not Applicable,Intent,Not Converted
+CUST77081,Anjali Mehta,B2C,35-44,West India,Organic Search,Content Marketing,2024-07-03,4,SSD Drive,No,No,No,0.0,238,No,1,Not Applicable,Interest,Not Converted
+CUST56052,Nisha Bose,SME,18-24,West India,Paid Ads,YouTube Ads,2024-08-14,3,Gaming Console,No,No,No,0.0,261,No,3,Not Applicable,Interest,Not Converted
+CUST64289,Rahul Saxena,B2B,18-24,North India,Paid Ads,Display Retargeting,2024-02-03,8,Printer,No,No,No,0.0,274,No,3,Not Applicable,Interest,Not Converted
+CUST64331,Kavya Kapoor,B2C,35-44,Central India,Organic Search,Google Organic Push,2024-05-28,5,Laptop,No,No,No,0.0,368,No,2,Not Applicable,Interest,Not Converted
+CUST86704,Nisha Chatterjee,B2B,25-34,North India,Organic Search,Google Organic Push,2024-06-02,9,Fitness Band,No,No,No,0.0,376,No,1,Not Applicable,Interest,Not Converted
+CUST33510,Simran Dubey,B2B,25-34,North India,Organic Search,SEO Blog Drive,2024-11-02,6,Printer,Yes,Yes,Yes,58679.5,375,No,5,Churned,Purchase,Converted
+CUST58916,Nikhil Iyer,B2B,45-54,North India,Organic Search,Google Organic Push,2024-08-24,7,Tablet,Yes,Yes,Yes,54517.51,287,No,4,Churned,Purchase,Converted
+CUST20069,Nikhil Mehta,B2B,25-34,North India,Email Marketing,Seasonal Offer,2024-06-10,7,Router,No,No,No,0.0,266,No,1,Not Applicable,Interest,Not Converted
+CUST57516,Arjun Kapoor,B2B,45-54,North India,Paid Ads,Display Retargeting,2024-09-05,4,LED TV,No,No,No,0.0,302,No,1,Not Applicable,Interest,Not Converted
+CUST34696,Ritu Reddy,B2B,55+,East India,Email Marketing,Welcome Series,2024-08-01,4,Smartphone,Yes,Yes,Yes,24961.3,224,No,5,Retained,Purchase,Converted
+CUST67925,Vivek Malhotra,B2B,25-34,West India,Organic Search,SEO Blog Drive,2024-04-23,2,SSD Drive,Yes,Yes,Yes,17583.2,404,No,5,Retained,Purchase,Converted
+CUST73472,Shubham Pillai,B2C,18-24,East India,Paid Ads,Google Ads Q1,2024-08-28,2,Smartwatch,Yes,Yes,Yes,5270.77,263,No,3,Retained,Purchase,Converted
+CUST87018,Sanjay Joshi,B2B,18-24,North India,Email Marketing,Seasonal Offer,2024-10-23,3,Tablet,No,No,No,0.0,229,No,2,Not Applicable,Interest,Not Converted
+CUST18957,Arjun Saxena,B2B,18-24,North India,Organic Search,Google Organic Push,2024-03-28,8,Speaker,Yes,No,No,0.0,110,No,4,Not Applicable,Consideration,Not Converted
+CUST76085,Madhuri Chatterjee,B2C,35-44,South India,Referral,Partner Program,2024-06-30,12,Keyboard,Yes,Yes,Yes,65495.21,347,No,3,Churned,Purchase,Converted
+CUST47784,Ritu Iyer,B2C,25-34,North India,Organic Search,Content Marketing,2024-06-08,5,Fitness Band,No,No,No,0.0,307,No,2,Not Applicable,Interest,Not Converted
+CUST48088,Shruti Mehta,SME,45-54,East India,Referral,Friend Invite Bonus,2024-04-01,1,Router,No,No,No,0.0,337,Yes,2,Not Applicable,Awareness,Not Converted
+CUST21141,Divya Kumar,B2C,35-44,Central India,Email Marketing,Cart Abandonment,2024-02-03,4,Headphones,Yes,No,No,0.0,381,No,4,Not Applicable,Consideration,Not Converted
+CUST26090,Kiran Saxena,B2C,25-34,East India,Social Media,Facebook Festive,2024-05-19,6,Gaming Console,No,No,No,0.0,186,No,2,Not Applicable,Interest,Not Converted
+CUST63011,Simran Malhotra,B2C,35-44,North India,Organic Search,Google Organic Push,2024-04-28,5,Tablet,Yes,No,No,0.0,382,No,4,Not Applicable,Consideration,Not Converted
+CUST75291,Sonali Sharma,SME,25-34,West India,Organic Search,Content Marketing,2024-11-15,2,Smartphone,No,No,No,0.0,163,No,2,Not Applicable,Interest,Not Converted
+CUST48477,Pankaj Chatterjee,B2C,25-34,South India,Social Media,Facebook Festive,2024-01-10,9,Laptop,No,No,No,0.0,260,No,3,Not Applicable,Interest,Not Converted
+CUST25615,Deepak Bose,B2C,25-34,South India,Organic Search,Content Marketing,2024-12-03,7,Smartwatch,No,No,No,0.0,327,No,2,Not Applicable,Interest,Not Converted
+CUST60997,Simran Menon,B2C,35-44,West India,Email Marketing,Loyalty Rewards,2024-08-31,5,Tablet,Yes,Yes,Yes,81596.84,408,No,5,Retained,Purchase,Converted
+CUST47281,Varun Patel,B2C,18-24,East India,Paid Ads,Google Ads Q1,2024-11-16,3,Smartphone,No,No,No,0.0,285,No,1,Not Applicable,Interest,Not Converted
+CUST42011,Meera Shah,B2B,35-44,Central India,Organic Search,Google Organic Push,2024-02-28,3,Laptop,No,No,No,0.0,304,No,1,Not Applicable,Interest,Not Converted
+CUST96214,Shruti Tiwari,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-06-11,4,Keyboard,Yes,Yes,Yes,41353.71,305,No,5,Churned,Purchase,Converted
+CUST31840,Sunita Nair,B2C,25-34,South India,Social Media,Instagram Reels Push,2024-10-01,3,Smartwatch,Yes,No,No,0.0,383,No,3,Not Applicable,Consideration,Not Converted
+CUST39607,Sunita Iyer,SME,35-44,West India,Email Marketing,Seasonal Offer,2024-02-04,5,Speaker,Yes,Yes,No,0.0,256,No,4,Not Applicable,Intent,Not Converted
+CUST66742,Pankaj Kapoor,B2C,25-34,North India,Paid Ads,Meta Campaign Pro,2024-01-10,5,Speaker,No,No,No,0.0,208,No,2,Not Applicable,Interest,Not Converted
+CUST37912,Pankaj Saxena,B2B,25-34,Central India,Paid Ads,YouTube Ads,2024-10-16,6,Laptop,No,No,No,0.0,239,No,1,Not Applicable,Interest,Not Converted
+CUST99824,Shubham Nair,SME,25-34,East India,Social Media,Facebook Festive,2024-04-14,7,Smartwatch,No,No,No,0.0,315,No,2,Not Applicable,Interest,Not Converted
+CUST43612,Sonali Reddy,B2C,25-34,North India,Organic Search,Google Organic Push,2024-08-25,4,Keyboard,No,No,No,0.0,328,No,1,Not Applicable,Interest,Not Converted
+CUST13819,Aditya Chauhan,SME,35-44,North India,Social Media,Facebook Festive,2024-09-05,6,Laptop,No,No,No,0.0,269,No,1,Not Applicable,Interest,Not Converted
+CUST88852,Nisha Bhatt,B2C,55+,Central India,Email Marketing,Welcome Series,2024-07-22,9,SSD Drive,No,No,No,0.0,207,No,2,Not Applicable,Interest,Not Converted
+CUST25812,Pallavi Khanna,SME,55+,Central India,Organic Search,SEO Blog Drive,2024-05-01,5,Gaming Console,No,No,No,0.0,290,No,2,Not Applicable,Interest,Not Converted
+CUST86588,Geeta Rao,SME,35-44,Central India,Organic Search,SEO Blog Drive,2024-03-30,3,Smartwatch,No,No,No,0.0,306,No,2,Not Applicable,Interest,Not Converted
+CUST59113,Tarun Singh,B2C,25-34,West India,Referral,Partner Program,2024-07-04,4,Camera,No,No,No,0.0,403,No,1,Not Applicable,Interest,Not Converted
+CUST89405,Rohan Saxena,B2B,45-54,North India,Social Media,Facebook Festive,2024-05-02,3,Keyboard,Yes,No,No,0.0,151,No,2,Not Applicable,Consideration,Not Converted
+CUST40983,Mohan Rao,B2C,55+,Central India,Social Media,LinkedIn B2B Drive,2024-02-16,8,Gaming Console,Yes,Yes,No,0.0,297,No,4,Not Applicable,Intent,Not Converted
+CUST92752,Varun Pandey,SME,35-44,East India,Organic Search,SEO Blog Drive,2024-09-08,4,Keyboard,No,No,No,0.0,253,No,3,Not Applicable,Interest,Not Converted
+CUST23159,Amit Srivastava,B2C,18-24,South India,Email Marketing,Seasonal Offer,2024-08-20,6,Gaming Console,Yes,No,No,0.0,276,No,3,Not Applicable,Consideration,Not Converted
+CUST94030,Rahul Sharma,B2C,35-44,South India,Organic Search,SEO Blog Drive,2024-05-07,4,Gaming Console,No,No,No,0.0,327,No,2,Not Applicable,Interest,Not Converted
+CUST51864,Mohan Chatterjee,SME,18-24,North India,Email Marketing,Seasonal Offer,2024-05-24,2,Keyboard,Yes,Yes,Yes,63998.43,68,No,5,Retained,Purchase,Converted
+CUST13010,Ritu Desai,B2B,25-34,North India,Paid Ads,Display Retargeting,2024-12-25,7,Laptop,Yes,Yes,Yes,8663.33,117,No,3,Churned,Purchase,Converted
+CUST67037,Rekha Dubey,SME,45-54,South India,Organic Search,SEO Blog Drive,2024-04-07,9,Fitness Band,No,No,No,0.0,422,No,1,Not Applicable,Interest,Not Converted
+CUST74771,Deepak Kumar,B2C,25-34,North India,Social Media,Facebook Festive,2024-12-12,2,Tablet,No,No,No,0.0,323,No,1,Not Applicable,Interest,Not Converted
+CUST90960,Mohan Dubey,B2C,35-44,West India,Organic Search,Google Organic Push,2024-03-09,7,SSD Drive,Yes,Yes,Yes,36421.5,381,No,5,Retained,Purchase,Converted
+CUST83007,Ananya Patel,B2C,25-34,Central India,Referral,Affiliate Network,2024-11-02,6,Gaming Console,Yes,Yes,No,0.0,243,No,3,Not Applicable,Intent,Not Converted
+CUST83342,Rohan Tiwari,B2C,18-24,South India,Paid Ads,YouTube Ads,2024-03-08,2,SSD Drive,No,No,No,0.0,279,No,1,Not Applicable,Interest,Not Converted
+CUST25314,Varun Patel,SME,25-34,Central India,Organic Search,Google Organic Push,2024-08-08,3,LED TV,Yes,No,No,0.0,379,No,3,Not Applicable,Consideration,Not Converted
+CUST31624,Varun Iyer,SME,35-44,North India,Social Media,Facebook Festive,2024-11-21,6,Laptop,Yes,Yes,Yes,36440.12,251,No,4,Retained,Purchase,Converted
+CUST25207,Simran Patel,B2C,55+,West India,Paid Ads,Google Ads Q1,2024-03-16,2,Smartphone,Yes,Yes,No,0.0,199,No,3,Not Applicable,Intent,Not Converted
+CUST96918,Komal Mehta,B2B,55+,West India,Paid Ads,YouTube Ads,2024-02-09,3,Monitor,No,No,No,0.0,69,No,3,Not Applicable,Interest,Not Converted
+CUST13402,Suresh Khanna,SME,18-24,South India,Referral,Partner Program,2024-06-14,2,Smartphone,Yes,No,No,0.0,107,No,3,Not Applicable,Consideration,Not Converted
+CUST96246,Aarav Agarwal,SME,35-44,Central India,Paid Ads,Meta Campaign Pro,2024-04-18,7,Gaming Console,No,No,No,0.0,329,No,2,Not Applicable,Interest,Not Converted
+CUST17279,Geeta Gupta,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-07-23,2,Fitness Band,Yes,Yes,Yes,38788.76,370,No,4,Churned,Purchase,Converted
+CUST50645,Sonali Reddy,B2C,35-44,East India,Paid Ads,YouTube Ads,2024-08-16,7,Monitor,Yes,No,No,0.0,292,No,2,Not Applicable,Consideration,Not Converted
+CUST65382,Swati Reddy,B2C,35-44,North India,Paid Ads,YouTube Ads,2024-12-12,3,Router,No,No,No,0.0,430,No,2,Not Applicable,Interest,Not Converted
+CUST21006,Suresh Bose,B2C,45-54,South India,Organic Search,SEO Blog Drive,2024-12-16,8,Fitness Band,Yes,Yes,Yes,37179.93,212,No,5,Retained,Purchase,Converted
+CUST76932,Shruti Pillai,B2C,35-44,West India,Organic Search,Google Organic Push,2024-10-26,2,Speaker,Yes,No,No,0.0,124,No,4,Not Applicable,Consideration,Not Converted
+CUST15932,Neha Pillai,SME,25-34,West India,Paid Ads,YouTube Ads,2024-11-15,6,Camera,No,No,No,0.0,314,No,3,Not Applicable,Interest,Not Converted
+CUST34535,Pooja Joshi,B2C,55+,North India,Email Marketing,Loyalty Rewards,2024-09-30,1,Keyboard,No,No,No,0.0,237,Yes,2,Not Applicable,Awareness,Not Converted
+CUST96208,Geeta Reddy,B2B,25-34,East India,Email Marketing,Loyalty Rewards,2024-06-03,2,Tablet,Yes,Yes,Yes,67962.96,371,No,5,Retained,Purchase,Converted
+CUST95016,Sneha Desai,B2C,45-54,East India,Paid Ads,Google Ads Q1,2024-06-03,6,Tablet,No,No,No,0.0,314,No,1,Not Applicable,Interest,Not Converted
+CUST68361,Simran Chatterjee,B2C,25-34,North India,Organic Search,Google Organic Push,2024-01-27,3,Smartphone,No,No,No,0.0,282,No,2,Not Applicable,Interest,Not Converted
+CUST64484,Simran Iyer,B2B,35-44,Central India,Organic Search,Google Organic Push,2024-09-05,4,SSD Drive,No,No,No,0.0,223,No,2,Not Applicable,Interest,Not Converted
+CUST17956,Pallavi Sharma,B2C,25-34,North India,Social Media,LinkedIn B2B Drive,2024-08-30,2,Printer,No,No,No,0.0,115,No,2,Not Applicable,Interest,Not Converted
+CUST67177,Priya Joshi,B2C,25-34,South India,Organic Search,SEO Blog Drive,2024-10-27,8,Camera,No,No,No,0.0,367,No,2,Not Applicable,Interest,Not Converted
+CUST48455,Akhil Srivastava,B2C,25-34,Central India,Email Marketing,Seasonal Offer,2024-08-29,6,Fitness Band,Yes,Yes,No,0.0,153,No,2,Not Applicable,Intent,Not Converted
+CUST73293,Rahul Joshi,B2C,35-44,North India,Paid Ads,YouTube Ads,2024-06-04,3,Speaker,Yes,Yes,No,0.0,270,No,4,Not Applicable,Intent,Not Converted
+CUST75991,Rohan Chauhan,B2C,25-34,West India,Organic Search,SEO Blog Drive,2024-09-06,3,Camera,No,No,No,0.0,319,No,3,Not Applicable,Interest,Not Converted
+CUST83010,Ritika Pandey,B2C,35-44,West India,Email Marketing,Welcome Series,2024-08-12,6,Fitness Band,No,No,No,0.0,496,No,2,Not Applicable,Interest,Not Converted
+CUST23352,Ritu Patel,B2C,18-24,North India,Organic Search,Google Organic Push,2024-03-21,6,SSD Drive,No,No,No,0.0,189,No,2,Not Applicable,Interest,Not Converted
+CUST23014,Sneha Desai,B2C,45-54,North India,Organic Search,Google Organic Push,2024-01-04,3,Gaming Console,No,No,No,0.0,247,No,1,Not Applicable,Interest,Not Converted
+CUST64396,Swati Desai,B2B,18-24,East India,Paid Ads,Meta Campaign Pro,2024-03-11,6,Keyboard,No,No,No,0.0,253,No,3,Not Applicable,Interest,Not Converted
+CUST77653,Sonali Mishra,SME,25-34,East India,Email Marketing,Welcome Series,2024-02-13,3,Keyboard,No,No,No,0.0,292,No,3,Not Applicable,Interest,Not Converted
+CUST96530,Shweta Kumar,SME,18-24,West India,Email Marketing,Seasonal Offer,2024-08-02,4,Router,No,No,No,0.0,232,No,3,Not Applicable,Interest,Not Converted
+CUST51116,Manish Sharma,SME,45-54,West India,Organic Search,Google Organic Push,2024-08-16,5,LED TV,No,No,No,0.0,291,No,2,Not Applicable,Interest,Not Converted
+CUST95033,Anjali Menon,B2C,25-34,North India,Paid Ads,Meta Campaign Pro,2024-09-23,15,Smartwatch,Yes,No,No,0.0,139,No,3,Not Applicable,Consideration,Not Converted
+CUST54657,Shubham Desai,B2C,18-24,East India,Email Marketing,Cart Abandonment,2024-06-04,6,Speaker,Yes,Yes,Yes,30946.29,195,No,5,Retained,Purchase,Converted
+CUST49054,Ashish Iyer,B2C,25-34,North India,Email Marketing,Cart Abandonment,2024-06-28,3,Router,No,No,No,0.0,298,No,2,Not Applicable,Interest,Not Converted
+CUST98137,Rahul Srivastava,B2C,35-44,North India,Paid Ads,Meta Campaign Pro,2024-07-03,4,Tablet,No,No,No,0.0,331,No,1,Not Applicable,Interest,Not Converted
+CUST27047,Harsh Mehta,B2C,25-34,West India,Email Marketing,Loyalty Rewards,2024-05-15,5,Router,Yes,Yes,No,0.0,239,No,3,Not Applicable,Intent,Not Converted
+CUST64646,Amit Kumar,B2C,25-34,South India,Referral,Affiliate Network,2024-09-27,2,Headphones,Yes,Yes,Yes,37704.44,317,No,5,Retained,Purchase,Converted
+CUST58442,Ashish Nair,B2C,18-24,South India,Referral,Friend Invite Bonus,2024-05-30,4,Gaming Console,Yes,No,No,0.0,192,No,3,Not Applicable,Consideration,Not Converted
+CUST49998,Suresh Mehta,B2C,35-44,North India,Paid Ads,Google Ads Q1,2024-01-23,4,Printer,Yes,Yes,Yes,22947.84,414,No,3,Retained,Purchase,Converted
+CUST93422,Preeti Menon,B2C,25-34,East India,Paid Ads,YouTube Ads,2024-07-17,3,Keyboard,Yes,Yes,No,0.0,117,No,3,Not Applicable,Intent,Not Converted
+CUST46356,Shweta Gupta,SME,35-44,West India,Social Media,Facebook Festive,2024-06-07,5,Smartphone,No,No,No,0.0,542,No,2,Not Applicable,Interest,Not Converted
+CUST16930,Ashish Malhotra,B2C,25-34,Central India,Organic Search,Content Marketing,2024-04-02,9,Smartwatch,No,No,No,0.0,397,No,1,Not Applicable,Interest,Not Converted
+CUST85963,Mohan Gupta,SME,35-44,South India,Organic Search,SEO Blog Drive,2024-06-23,4,Keyboard,Yes,Yes,Yes,8982.49,444,No,4,Retained,Purchase,Converted
+CUST21747,Sneha Nair,SME,35-44,North India,Referral,Partner Program,2024-01-14,6,Smartwatch,Yes,Yes,Yes,25397.35,292,No,4,Churned,Purchase,Converted
+CUST25855,Ananya Mehta,B2C,35-44,North India,Paid Ads,YouTube Ads,2024-02-28,3,Camera,No,No,No,0.0,205,No,2,Not Applicable,Interest,Not Converted
+CUST40636,Priya Verma,B2B,35-44,North India,Social Media,Facebook Festive,2024-03-05,3,Keyboard,No,No,No,0.0,378,No,3,Not Applicable,Interest,Not Converted
+CUST75592,Pooja Chauhan,SME,25-34,Central India,Social Media,Facebook Festive,2024-08-04,9,Speaker,No,No,No,0.0,382,No,3,Not Applicable,Interest,Not Converted
+CUST47912,Shweta Joshi,B2C,55+,South India,Email Marketing,Loyalty Rewards,2024-06-28,7,Headphones,No,No,No,0.0,200,No,2,Not Applicable,Interest,Not Converted
+CUST15961,Amit Iyer,B2C,18-24,North India,Email Marketing,Cart Abandonment,2024-10-11,15,LED TV,Yes,No,No,0.0,272,No,3,Not Applicable,Consideration,Not Converted
+CUST54909,Yash Verma,SME,35-44,North India,Email Marketing,Seasonal Offer,2024-06-23,3,Printer,Yes,No,No,0.0,284,No,2,Not Applicable,Consideration,Not Converted
+CUST10268,Vivek Chatterjee,B2C,18-24,North India,Paid Ads,YouTube Ads,2024-07-20,5,Gaming Console,No,No,No,0.0,156,No,3,Not Applicable,Interest,Not Converted
+CUST98029,Mohan Khanna,B2C,55+,South India,Email Marketing,Loyalty Rewards,2024-03-31,7,Gaming Console,No,No,No,0.0,129,No,1,Not Applicable,Interest,Not Converted
+CUST70646,Swati Dubey,B2C,18-24,West India,Email Marketing,Seasonal Offer,2024-04-08,2,Printer,No,No,No,0.0,228,No,3,Not Applicable,Interest,Not Converted
+CUST57579,Rohan Verma,B2C,35-44,West India,Organic Search,Content Marketing,2024-07-21,2,Smartwatch,No,No,No,0.0,238,No,2,Not Applicable,Interest,Not Converted
+CUST82323,Sanjay Khanna,B2B,35-44,West India,Organic Search,Content Marketing,2024-03-06,6,Tablet,Yes,Yes,Yes,63842.67,324,No,5,Churned,Purchase,Converted
+CUST98832,Gaurav Reddy,B2C,35-44,South India,Referral,Affiliate Network,2024-12-10,9,Laptop,No,No,No,0.0,240,No,2,Not Applicable,Interest,Not Converted
+CUST63330,Ritika Singh,B2B,25-34,South India,Email Marketing,Cart Abandonment,2024-01-25,3,Keyboard,Yes,Yes,Yes,32994.58,402,No,5,Retained,Purchase,Converted
+CUST65550,Vikram Dubey,B2C,18-24,South India,Email Marketing,Welcome Series,2024-01-15,4,Gaming Console,Yes,No,No,0.0,118,No,4,Not Applicable,Consideration,Not Converted
+CUST42821,Meera Singh,B2C,55+,East India,Social Media,Facebook Festive,2024-05-01,9,Gaming Console,No,No,No,0.0,170,No,2,Not Applicable,Interest,Not Converted
+CUST26361,Neha Patel,SME,25-34,Central India,Email Marketing,Cart Abandonment,2024-02-01,8,Monitor,Yes,No,No,0.0,291,No,3,Not Applicable,Consideration,Not Converted
+CUST23346,Sonali Patel,B2B,25-34,South India,Organic Search,Google Organic Push,2024-04-29,7,Gaming Console,No,No,No,0.0,369,No,3,Not Applicable,Interest,Not Converted
+CUST91292,Sunita Singh,B2C,55+,East India,Paid Ads,Display Retargeting,2024-10-27,2,Smartphone,Yes,No,No,0.0,204,No,3,Not Applicable,Consideration,Not Converted
+CUST35377,Ashish Kumar,B2B,25-34,South India,Email Marketing,Loyalty Rewards,2024-04-05,3,Gaming Console,Yes,Yes,Yes,49623.32,222,No,5,Retained,Purchase,Converted
+CUST29087,Sneha Chatterjee,B2C,25-34,South India,Organic Search,Content Marketing,2024-12-02,5,Laptop,Yes,No,No,0.0,201,No,3,Not Applicable,Consideration,Not Converted
+CUST17157,Shruti Mishra,B2C,25-34,Central India,Social Media,LinkedIn B2B Drive,2024-04-06,5,SSD Drive,No,No,No,0.0,130,No,3,Not Applicable,Interest,Not Converted
+CUST84199,Lakshmi Reddy,B2C,25-34,North India,Social Media,Instagram Reels Push,2024-09-10,3,Laptop,No,No,No,0.0,305,No,2,Not Applicable,Interest,Not Converted
+CUST71149,Sunita Mehta,B2C,35-44,Central India,Paid Ads,YouTube Ads,2024-04-15,4,Fitness Band,No,No,No,0.0,282,No,1,Not Applicable,Interest,Not Converted
+CUST25098,Sneha Nair,B2C,35-44,Central India,Paid Ads,Google Ads Q1,2024-04-11,2,Tablet,Yes,Yes,Yes,44602.27,342,No,4,Retained,Purchase,Converted
+CUST33078,Aditya Dubey,B2C,45-54,North India,Email Marketing,Welcome Series,2024-06-22,8,Smartwatch,Yes,Yes,Yes,10858.82,99,No,5,Retained,Purchase,Converted
+CUST18569,Divya Kumar,SME,18-24,North India,Paid Ads,Display Retargeting,2024-06-11,5,Router,Yes,Yes,Yes,15179.91,187,No,4,Churned,Purchase,Converted
+CUST52949,Meera Patel,B2B,25-34,North India,Paid Ads,YouTube Ads,2024-04-17,6,Gaming Console,No,No,No,0.0,256,No,2,Not Applicable,Interest,Not Converted
+CUST94550,Shubham Malhotra,B2C,25-34,North India,Email Marketing,Loyalty Rewards,2024-09-10,4,Printer,Yes,No,No,0.0,244,No,3,Not Applicable,Consideration,Not Converted
+CUST14797,Pooja Shah,SME,25-34,North India,Organic Search,Google Organic Push,2024-07-12,5,LED TV,No,No,No,0.0,273,No,3,Not Applicable,Interest,Not Converted
+CUST48672,Mohan Malhotra,B2C,35-44,South India,Email Marketing,Loyalty Rewards,2024-08-18,4,Keyboard,Yes,Yes,Yes,2814.1,355,No,4,Retained,Purchase,Converted
+CUST19946,Manish Pandey,B2C,45-54,West India,Email Marketing,Seasonal Offer,2024-04-26,2,Smartphone,Yes,No,No,0.0,191,No,3,Not Applicable,Consideration,Not Converted
+CUST99592,Ritika Mehta,B2B,55+,Central India,Email Marketing,Seasonal Offer,2024-01-05,6,Smartwatch,No,No,No,0.0,290,No,3,Not Applicable,Interest,Not Converted
+CUST62928,Anjali Saxena,B2B,35-44,South India,Paid Ads,Meta Campaign Pro,2024-07-22,3,SSD Drive,No,No,No,0.0,181,No,3,Not Applicable,Interest,Not Converted
+CUST71438,Akhil Saxena,B2C,45-54,South India,Organic Search,Content Marketing,2024-08-01,3,Monitor,No,No,No,0.0,277,No,1,Not Applicable,Interest,Not Converted
+CUST28212,Ashish Bhatt,B2C,55+,North India,Social Media,LinkedIn B2B Drive,2024-06-22,3,Keyboard,No,No,No,0.0,100,No,2,Not Applicable,Interest,Not Converted
+CUST52739,Komal Sharma,B2B,18-24,North India,Referral,Friend Invite Bonus,2024-10-17,5,Printer,No,No,No,0.0,282,No,2,Not Applicable,Interest,Not Converted
+CUST61234,Deepak Mehta,SME,18-24,South India,Paid Ads,Display Retargeting,2024-10-18,9,Router,No,No,No,0.0,238,No,2,Not Applicable,Interest,Not Converted
+CUST14202,Tarun Reddy,B2C,25-34,North India,Referral,Friend Invite Bonus,2024-04-15,3,Router,Yes,Yes,Yes,1448.46,299,No,4,Churned,Purchase,Converted
+CUST61262,Amit Singh,B2C,25-34,West India,Paid Ads,Meta Campaign Pro,2024-03-07,7,Smartwatch,No,No,No,0.0,247,No,2,Not Applicable,Interest,Not Converted
+CUST50673,Komal Mehta,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-08-16,1,Keyboard,No,No,No,0.0,190,Yes,1,Not Applicable,Awareness,Not Converted
+CUST53108,Ashish Pandey,B2C,25-34,North India,Organic Search,Content Marketing,2024-08-21,3,Fitness Band,No,No,No,0.0,236,No,3,Not Applicable,Interest,Not Converted
+CUST32954,Rajesh Shah,B2C,35-44,South India,Paid Ads,Meta Campaign Pro,2024-12-23,5,Keyboard,No,No,No,0.0,452,No,1,Not Applicable,Interest,Not Converted
+CUST30700,Ritika Pandey,B2B,25-34,Central India,Email Marketing,Cart Abandonment,2024-09-09,4,Gaming Console,Yes,No,No,0.0,315,No,4,Not Applicable,Consideration,Not Converted
+CUST52731,Rajesh Bose,B2C,25-34,North India,Organic Search,Content Marketing,2024-12-21,5,Monitor,Yes,No,No,0.0,295,No,4,Not Applicable,Consideration,Not Converted
+CUST61992,Rohan Sharma,B2C,35-44,North India,Email Marketing,Loyalty Rewards,2024-09-05,4,Smartphone,Yes,Yes,No,0.0,437,No,4,Not Applicable,Intent,Not Converted
+CUST32359,Priya Reddy,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-12-09,6,Router,Yes,Yes,Yes,60439.01,412,No,5,Retained,Purchase,Converted
+CUST67941,Tarun Patel,SME,45-54,West India,Email Marketing,Welcome Series,2024-07-18,6,Monitor,Yes,Yes,No,0.0,282,No,3,Not Applicable,Intent,Not Converted
+CUST41265,Sanjay Gupta,B2C,18-24,North India,Social Media,Facebook Festive,2024-12-08,1,LED TV,No,No,No,0.0,42,Yes,3,Not Applicable,Awareness,Not Converted
+CUST97046,Amit Iyer,B2C,25-34,North India,Paid Ads,Meta Campaign Pro,2024-11-15,3,Speaker,No,No,No,0.0,212,No,1,Not Applicable,Interest,Not Converted
+CUST52384,Kavya Sharma,B2C,25-34,South India,Paid Ads,Google Ads Q1,2024-12-02,7,Router,No,No,No,0.0,305,No,1,Not Applicable,Interest,Not Converted
+CUST38647,Rajesh Nair,B2B,25-34,Central India,Email Marketing,Cart Abandonment,2024-05-08,9,Printer,Yes,No,No,0.0,107,No,4,Not Applicable,Consideration,Not Converted
+CUST27423,Lakshmi Joshi,B2B,45-54,South India,Social Media,LinkedIn B2B Drive,2024-02-04,3,Printer,No,No,No,0.0,393,No,2,Not Applicable,Interest,Not Converted
+CUST76981,Yash Iyer,B2C,35-44,Central India,Organic Search,Content Marketing,2024-03-04,3,SSD Drive,No,No,No,0.0,311,No,1,Not Applicable,Interest,Not Converted
+CUST75369,Suresh Mehta,B2C,25-34,North India,Referral,Affiliate Network,2024-08-15,6,Camera,Yes,Yes,No,0.0,314,No,2,Not Applicable,Intent,Not Converted
+CUST64380,Shweta Saxena,B2C,18-24,East India,Paid Ads,Meta Campaign Pro,2024-04-15,5,LED TV,No,No,No,0.0,341,No,2,Not Applicable,Interest,Not Converted
+CUST39156,Vivek Bhatt,B2C,25-34,South India,Organic Search,Google Organic Push,2024-02-05,9,Laptop,No,No,No,0.0,262,No,1,Not Applicable,Interest,Not Converted
+CUST36767,Rahul Gupta,B2C,35-44,East India,Organic Search,Content Marketing,2024-02-10,4,Monitor,Yes,No,No,0.0,312,No,2,Not Applicable,Consideration,Not Converted
+CUST47401,Ashish Bose,SME,25-34,East India,Paid Ads,Display Retargeting,2024-07-22,4,Monitor,No,No,No,0.0,334,No,2,Not Applicable,Interest,Not Converted
+CUST66810,Shubham Kumar,SME,45-54,North India,Paid Ads,Google Ads Q1,2024-06-02,5,Tablet,No,No,No,0.0,300,No,2,Not Applicable,Interest,Not Converted
+CUST47122,Deepak Kapoor,B2B,18-24,North India,Paid Ads,Meta Campaign Pro,2024-04-07,1,Fitness Band,No,No,No,0.0,274,Yes,2,Not Applicable,Awareness,Not Converted
+CUST74415,Anjali Dubey,B2C,25-34,West India,Paid Ads,Display Retargeting,2024-11-24,12,Smartphone,No,No,No,0.0,485,No,2,Not Applicable,Interest,Not Converted
+CUST84135,Amit Mehta,B2B,55+,East India,Email Marketing,Seasonal Offer,2024-09-17,6,Router,No,No,No,0.0,238,No,2,Not Applicable,Interest,Not Converted
+CUST95315,Deepak Dubey,B2C,25-34,South India,Referral,Friend Invite Bonus,2024-11-19,6,Laptop,No,No,No,0.0,229,No,2,Not Applicable,Interest,Not Converted
+CUST99268,Sneha Verma,B2C,35-44,West India,Organic Search,SEO Blog Drive,2024-02-17,5,LED TV,Yes,No,No,0.0,243,No,4,Not Applicable,Consideration,Not Converted
+CUST20531,Pallavi Dubey,B2C,25-34,East India,Organic Search,Google Organic Push,2024-09-13,9,Router,No,No,No,0.0,140,No,3,Not Applicable,Interest,Not Converted
+CUST21648,Arjun Desai,B2B,45-54,East India,Organic Search,SEO Blog Drive,2024-07-22,6,Laptop,No,No,No,0.0,183,No,3,Not Applicable,Interest,Not Converted
+CUST10206,Arjun Gupta,B2B,25-34,South India,Organic Search,Google Organic Push,2024-03-28,2,Tablet,No,No,No,0.0,294,No,3,Not Applicable,Interest,Not Converted
+CUST69069,Ashish Saxena,B2C,25-34,West India,Social Media,Instagram Reels Push,2024-05-12,12,Fitness Band,No,No,No,0.0,332,No,2,Not Applicable,Interest,Not Converted
+CUST91844,Arjun Bhatt,B2B,18-24,North India,Organic Search,SEO Blog Drive,2024-06-24,1,Headphones,No,No,No,0.0,194,Yes,1,Not Applicable,Awareness,Not Converted
+CUST10947,Pankaj Tiwari,B2B,18-24,North India,Social Media,LinkedIn B2B Drive,2024-11-04,4,Gaming Console,Yes,Yes,No,0.0,180,No,3,Not Applicable,Intent,Not Converted
+CUST54112,Swati Khanna,SME,55+,East India,Referral,Affiliate Network,2024-07-23,4,Laptop,No,No,No,0.0,288,No,1,Not Applicable,Interest,Not Converted
+CUST62665,Akhil Saxena,SME,18-24,West India,Social Media,LinkedIn B2B Drive,2024-12-24,6,Headphones,No,No,No,0.0,114,No,2,Not Applicable,Interest,Not Converted
+CUST96360,Harsh Malhotra,B2C,25-34,Central India,Referral,Friend Invite Bonus,2024-01-09,5,Fitness Band,Yes,No,No,0.0,227,No,3,Not Applicable,Consideration,Not Converted
+CUST62450,Geeta Reddy,B2B,25-34,Central India,Referral,Friend Invite Bonus,2024-12-03,7,LED TV,Yes,Yes,Yes,53698.11,367,No,5,Churned,Purchase,Converted
+CUST76143,Rohan Kumar,B2C,18-24,East India,Referral,Friend Invite Bonus,2024-03-27,8,Smartphone,Yes,No,No,0.0,211,No,4,Not Applicable,Consideration,Not Converted
+CUST21722,Arjun Pillai,SME,18-24,Central India,Paid Ads,YouTube Ads,2024-05-23,3,Smartwatch,No,No,No,0.0,254,No,3,Not Applicable,Interest,Not Converted
+CUST97897,Divya Khanna,B2C,35-44,West India,Organic Search,Content Marketing,2024-06-19,7,LED TV,No,No,No,0.0,345,No,2,Not Applicable,Interest,Not Converted
+CUST60023,Shweta Desai,B2B,55+,South India,Organic Search,Google Organic Push,2024-02-29,3,Smartphone,Yes,No,No,0.0,188,No,4,Not Applicable,Consideration,Not Converted
+CUST25218,Ashish Mishra,B2C,25-34,South India,Email Marketing,Seasonal Offer,2024-02-01,5,Headphones,No,No,No,0.0,358,No,2,Not Applicable,Interest,Not Converted
+CUST99037,Rahul Malhotra,B2B,35-44,North India,Organic Search,Google Organic Push,2024-06-10,2,Smartwatch,No,No,No,0.0,297,No,2,Not Applicable,Interest,Not Converted
+CUST69740,Sneha Reddy,B2C,35-44,East India,Social Media,Instagram Reels Push,2024-11-02,3,Speaker,No,No,No,0.0,572,No,2,Not Applicable,Interest,Not Converted
+CUST72689,Yash Saxena,B2C,25-34,Central India,Organic Search,Google Organic Push,2024-03-19,7,Headphones,No,No,No,0.0,503,No,3,Not Applicable,Interest,Not Converted
+CUST39500,Tarun Iyer,B2C,45-54,North India,Paid Ads,YouTube Ads,2024-06-02,12,Router,No,No,No,0.0,270,No,2,Not Applicable,Interest,Not Converted
+CUST65369,Sonali Chatterjee,SME,35-44,South India,Paid Ads,Display Retargeting,2024-05-24,6,Headphones,No,No,No,0.0,329,No,2,Not Applicable,Interest,Not Converted
+CUST22755,Rahul Agarwal,B2B,35-44,East India,Social Media,Facebook Festive,2024-06-04,4,Tablet,No,No,No,0.0,193,No,3,Not Applicable,Interest,Not Converted
+CUST37494,Pooja Chauhan,B2B,35-44,North India,Email Marketing,Welcome Series,2024-12-13,6,Fitness Band,Yes,No,No,0.0,354,No,3,Not Applicable,Consideration,Not Converted
+CUST32049,Ananya Singh,B2C,25-34,Central India,Organic Search,Content Marketing,2024-11-28,3,Keyboard,No,No,No,0.0,206,No,1,Not Applicable,Interest,Not Converted
+CUST41569,Anjali Chatterjee,B2C,35-44,North India,Email Marketing,Welcome Series,2024-08-25,7,Router,Yes,No,No,0.0,230,No,3,Not Applicable,Consideration,Not Converted
+CUST11520,Divya Singh,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-10-27,5,Printer,No,No,No,0.0,260,No,2,Not Applicable,Interest,Not Converted
+CUST60326,Harsh Desai,B2B,25-34,North India,Paid Ads,Meta Campaign Pro,2024-07-26,7,Laptop,Yes,No,No,0.0,234,No,4,Not Applicable,Consideration,Not Converted
+CUST79479,Simran Gupta,B2C,35-44,West India,Social Media,Instagram Reels Push,2024-04-16,9,LED TV,Yes,No,No,0.0,306,No,3,Not Applicable,Consideration,Not Converted
+CUST51195,Divya Patel,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-02-13,10,Speaker,Yes,No,No,0.0,265,No,2,Not Applicable,Consideration,Not Converted
+CUST96266,Aarav Shah,B2C,55+,West India,Social Media,Facebook Festive,2024-09-30,4,Printer,No,No,No,0.0,140,No,3,Not Applicable,Interest,Not Converted
+CUST89452,Gaurav Malhotra,B2C,18-24,East India,Organic Search,SEO Blog Drive,2024-03-13,3,Fitness Band,Yes,Yes,Yes,29242.3,359,No,4,Churned,Purchase,Converted
+CUST65314,Vikram Kapoor,B2C,25-34,Central India,Paid Ads,Google Ads Q1,2024-05-10,5,SSD Drive,Yes,Yes,No,0.0,258,No,3,Not Applicable,Intent,Not Converted
+CUST58777,Ashish Khanna,B2B,25-34,North India,Social Media,LinkedIn B2B Drive,2024-08-10,4,Printer,Yes,Yes,Yes,58517.46,410,No,4,Retained,Purchase,Converted
+CUST21662,Swati Dubey,B2C,25-34,East India,Organic Search,SEO Blog Drive,2024-02-20,4,Headphones,Yes,Yes,No,0.0,344,No,3,Not Applicable,Intent,Not Converted
+CUST74175,Arjun Malhotra,B2C,35-44,South India,Organic Search,SEO Blog Drive,2024-01-25,2,Gaming Console,Yes,Yes,No,0.0,466,No,4,Not Applicable,Intent,Not Converted
+CUST79688,Ritu Reddy,SME,25-34,West India,Organic Search,Content Marketing,2024-09-19,6,Router,Yes,Yes,No,0.0,421,No,4,Not Applicable,Intent,Not Converted
+CUST42651,Sonali Reddy,B2C,25-34,South India,Paid Ads,YouTube Ads,2024-09-14,3,Keyboard,No,No,No,0.0,325,No,2,Not Applicable,Interest,Not Converted
+CUST39984,Nisha Desai,SME,55+,South India,Paid Ads,Google Ads Q1,2024-11-20,1,SSD Drive,No,No,No,0.0,276,Yes,1,Not Applicable,Awareness,Not Converted
+CUST47467,Ritu Dubey,B2C,45-54,Central India,Paid Ads,Meta Campaign Pro,2024-09-02,4,Router,No,No,No,0.0,326,No,3,Not Applicable,Interest,Not Converted
+CUST26343,Anjali Sharma,B2B,45-54,West India,Email Marketing,Seasonal Offer,2024-05-05,15,Router,No,No,No,0.0,343,No,2,Not Applicable,Interest,Not Converted
+CUST89848,Rohan Reddy,B2C,18-24,Central India,Social Media,Instagram Reels Push,2024-03-30,1,Fitness Band,No,No,No,0.0,74,Yes,2,Not Applicable,Awareness,Not Converted
+CUST16672,Shruti Chatterjee,B2C,25-34,North India,Social Media,Instagram Reels Push,2024-10-03,7,Fitness Band,Yes,Yes,Yes,13306.97,265,No,4,Retained,Purchase,Converted
+CUST94275,Nikhil Saxena,SME,55+,Central India,Social Media,Instagram Reels Push,2024-07-01,1,Monitor,No,No,No,0.0,109,Yes,2,Not Applicable,Awareness,Not Converted
+CUST10675,Manish Pandey,B2B,25-34,North India,Paid Ads,Meta Campaign Pro,2024-02-13,4,LED TV,Yes,Yes,Yes,14241.83,236,No,4,Retained,Purchase,Converted
+CUST66143,Kavya Kapoor,SME,18-24,South India,Social Media,Instagram Reels Push,2024-03-12,4,Keyboard,Yes,No,No,0.0,166,No,3,Not Applicable,Consideration,Not Converted
+CUST24505,Sanjay Nair,B2C,25-34,West India,Social Media,Instagram Reels Push,2024-12-07,2,Monitor,No,No,No,0.0,323,No,2,Not Applicable,Interest,Not Converted
+CUST74955,Sonali Srivastava,B2C,35-44,East India,Paid Ads,YouTube Ads,2024-03-08,2,Smartphone,No,No,No,0.0,304,No,1,Not Applicable,Interest,Not Converted
+CUST55104,Nikhil Sharma,B2B,25-34,West India,Paid Ads,Google Ads Q1,2024-08-10,4,Smartwatch,No,No,No,0.0,279,No,1,Not Applicable,Interest,Not Converted
+CUST77009,Kavya Shah,B2C,18-24,North India,Email Marketing,Loyalty Rewards,2024-04-11,4,Gaming Console,No,No,No,0.0,154,No,2,Not Applicable,Interest,Not Converted
+CUST75841,Sunita Joshi,B2C,45-54,West India,Organic Search,SEO Blog Drive,2024-03-08,4,Smartwatch,No,No,No,0.0,346,No,2,Not Applicable,Interest,Not Converted
+CUST21919,Ananya Rao,B2C,25-34,West India,Organic Search,Google Organic Push,2024-08-06,4,Speaker,No,No,No,0.0,231,No,1,Not Applicable,Interest,Not Converted
+CUST24425,Ritika Mishra,B2C,25-34,South India,Paid Ads,Google Ads Q1,2024-04-03,1,Laptop,Yes,Yes,Yes,40805.88,208,No,4,Retained,Purchase,Converted
+CUST24618,Arjun Khanna,B2C,35-44,East India,Paid Ads,Display Retargeting,2024-10-28,4,Camera,Yes,Yes,No,0.0,344,No,2,Not Applicable,Intent,Not Converted
+CUST23941,Rahul Desai,B2B,18-24,West India,Social Media,Facebook Festive,2024-04-07,2,Monitor,No,No,No,0.0,292,No,2,Not Applicable,Interest,Not Converted
+CUST72154,Shubham Mehta,B2C,18-24,North India,Paid Ads,Display Retargeting,2024-10-13,10,LED TV,No,No,No,0.0,251,No,2,Not Applicable,Interest,Not Converted
+CUST25391,Shruti Gupta,B2C,25-34,Central India,Social Media,Instagram Reels Push,2024-11-02,3,Tablet,Yes,No,No,0.0,514,No,2,Not Applicable,Consideration,Not Converted
+CUST62100,Simran Khanna,B2C,25-34,North India,Paid Ads,YouTube Ads,2024-10-14,6,Keyboard,No,No,No,0.0,371,No,1,Not Applicable,Interest,Not Converted
+CUST10471,Amit Tiwari,B2C,35-44,East India,Social Media,LinkedIn B2B Drive,2024-09-14,6,Speaker,Yes,No,No,0.0,285,No,2,Not Applicable,Consideration,Not Converted
+CUST39350,Rohan Kapoor,B2C,18-24,North India,Social Media,Instagram Reels Push,2024-05-18,7,Laptop,No,No,No,0.0,265,No,1,Not Applicable,Interest,Not Converted
+CUST37521,Gaurav Singh,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-12-27,7,Smartwatch,No,No,No,0.0,163,No,2,Not Applicable,Interest,Not Converted
+CUST17505,Yash Saxena,B2C,25-34,West India,Organic Search,Google Organic Push,2024-01-09,5,Fitness Band,No,No,No,0.0,347,No,3,Not Applicable,Interest,Not Converted
+CUST23951,Akhil Iyer,B2B,55+,North India,Email Marketing,Cart Abandonment,2024-08-14,3,Smartwatch,Yes,No,No,0.0,244,No,3,Not Applicable,Consideration,Not Converted
+CUST66872,Swati Kumar,SME,18-24,North India,Organic Search,SEO Blog Drive,2024-04-06,5,SSD Drive,Yes,Yes,Yes,67822.84,152,No,5,Churned,Purchase,Converted
+CUST34621,Vikram Kumar,B2C,25-34,Central India,Referral,Partner Program,2024-09-26,2,Gaming Console,No,No,No,0.0,200,No,1,Not Applicable,Interest,Not Converted
+CUST11776,Shubham Saxena,B2B,18-24,North India,Organic Search,SEO Blog Drive,2024-11-17,5,Gaming Console,No,No,No,0.0,166,No,3,Not Applicable,Interest,Not Converted
+CUST23938,Gaurav Iyer,SME,45-54,North India,Organic Search,Content Marketing,2024-08-15,7,Smartwatch,Yes,Yes,Yes,53212.16,227,No,5,Retained,Purchase,Converted
+CUST48894,Arjun Malhotra,SME,25-34,North India,Organic Search,SEO Blog Drive,2024-08-06,4,Camera,No,No,No,0.0,239,No,1,Not Applicable,Interest,Not Converted
+CUST99707,Deepak Khanna,SME,45-54,North India,Organic Search,SEO Blog Drive,2024-04-24,2,Smartwatch,Yes,No,No,0.0,411,No,4,Not Applicable,Consideration,Not Converted
+CUST15681,Vivek Kumar,B2C,35-44,West India,Email Marketing,Cart Abandonment,2024-12-07,5,Printer,No,No,No,0.0,476,No,2,Not Applicable,Interest,Not Converted
+CUST23621,Ritika Dubey,B2C,25-34,North India,Social Media,Instagram Reels Push,2024-01-02,7,Tablet,No,No,No,0.0,307,No,2,Not Applicable,Interest,Not Converted
+CUST72709,Vikram Singh,B2B,55+,North India,Organic Search,SEO Blog Drive,2024-04-03,6,Camera,Yes,Yes,Yes,35888.54,231,No,5,Retained,Purchase,Converted
+CUST95715,Meera Rao,B2C,25-34,West India,Paid Ads,Meta Campaign Pro,2024-07-15,2,SSD Drive,No,No,No,0.0,144,No,2,Not Applicable,Interest,Not Converted
+CUST21436,Meera Mishra,B2C,55+,North India,Paid Ads,Meta Campaign Pro,2024-02-26,1,Camera,No,No,No,0.0,149,Yes,3,Not Applicable,Awareness,Not Converted
+CUST28264,Suresh Bose,B2C,45-54,Central India,Social Media,Instagram Reels Push,2024-04-17,7,Laptop,No,No,No,0.0,363,No,1,Not Applicable,Interest,Not Converted
+CUST13453,Tarun Pillai,B2C,35-44,West India,Organic Search,Content Marketing,2024-03-21,1,Camera,No,No,No,0.0,422,Yes,1,Not Applicable,Awareness,Not Converted
+CUST11635,Ashish Saxena,SME,18-24,North India,Email Marketing,Seasonal Offer,2024-08-28,4,Camera,Yes,No,No,0.0,245,No,2,Not Applicable,Consideration,Not Converted
+CUST94207,Rohan Reddy,B2B,25-34,North India,Social Media,Facebook Festive,2024-08-20,5,Fitness Band,Yes,Yes,Yes,20248.98,278,No,5,Retained,Purchase,Converted
+CUST22050,Pallavi Rao,SME,18-24,North India,Email Marketing,Cart Abandonment,2024-07-19,2,SSD Drive,No,No,No,0.0,186,No,2,Not Applicable,Interest,Not Converted
+CUST72575,Varun Desai,B2B,45-54,North India,Social Media,Facebook Festive,2024-08-05,2,Smartphone,Yes,Yes,No,0.0,237,No,3,Not Applicable,Intent,Not Converted
+CUST41395,Suresh Joshi,B2C,18-24,West India,Email Marketing,Seasonal Offer,2024-04-06,5,Router,No,No,No,0.0,211,No,2,Not Applicable,Interest,Not Converted
+CUST15881,Ashish Chauhan,B2C,18-24,North India,Paid Ads,Display Retargeting,2024-05-24,9,Speaker,Yes,No,No,0.0,240,No,3,Not Applicable,Consideration,Not Converted
+CUST26976,Tarun Khanna,B2C,25-34,West India,Organic Search,SEO Blog Drive,2024-01-13,5,Keyboard,No,No,No,0.0,293,No,1,Not Applicable,Interest,Not Converted
+CUST99440,Preeti Gupta,SME,18-24,West India,Social Media,Facebook Festive,2024-11-30,2,SSD Drive,Yes,No,No,0.0,195,No,3,Not Applicable,Consideration,Not Converted
+CUST89788,Shweta Malhotra,SME,25-34,East India,Paid Ads,Display Retargeting,2024-11-15,7,Keyboard,Yes,No,No,0.0,245,No,4,Not Applicable,Consideration,Not Converted
+CUST89544,Vikram Kumar,B2B,55+,North India,Organic Search,Google Organic Push,2024-10-07,7,Gaming Console,No,No,No,0.0,152,No,1,Not Applicable,Interest,Not Converted
+CUST22335,Preeti Agarwal,B2C,25-34,North India,Paid Ads,Display Retargeting,2024-02-15,1,SSD Drive,Yes,Yes,Yes,52259.82,243,No,3,Retained,Purchase,Converted
+CUST15189,Swati Bhatt,B2C,25-34,West India,Email Marketing,Loyalty Rewards,2024-07-06,4,Printer,No,No,No,0.0,232,No,2,Not Applicable,Interest,Not Converted
+CUST99417,Rajesh Malhotra,B2C,45-54,Central India,Organic Search,Content Marketing,2024-01-30,6,Headphones,No,No,No,0.0,211,No,1,Not Applicable,Interest,Not Converted
+CUST59259,Amit Tiwari,B2C,18-24,South India,Paid Ads,Google Ads Q1,2024-06-27,4,Router,No,No,No,0.0,194,No,3,Not Applicable,Interest,Not Converted
+CUST24302,Neha Joshi,B2B,45-54,Central India,Social Media,Instagram Reels Push,2024-07-24,3,Camera,Yes,No,No,0.0,294,No,2,Not Applicable,Consideration,Not Converted
+CUST69582,Rohan Kapoor,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-11-03,6,Laptop,No,No,No,0.0,428,No,2,Not Applicable,Interest,Not Converted
+CUST66375,Harsh Mehta,B2C,45-54,Central India,Email Marketing,Seasonal Offer,2024-05-09,5,Smartphone,Yes,Yes,Yes,45961.59,169,No,4,Churned,Purchase,Converted
+CUST34127,Ananya Gupta,SME,25-34,Central India,Organic Search,SEO Blog Drive,2024-06-27,9,Monitor,No,No,No,0.0,305,No,2,Not Applicable,Interest,Not Converted
+CUST31061,Tarun Pillai,B2C,35-44,South India,Organic Search,Content Marketing,2024-04-11,1,Router,No,No,No,0.0,408,Yes,3,Not Applicable,Awareness,Not Converted
+CUST51486,Aarav Kumar,SME,55+,South India,Paid Ads,YouTube Ads,2024-05-14,4,Laptop,No,No,No,0.0,281,No,3,Not Applicable,Interest,Not Converted
+CUST26478,Yash Bose,B2B,35-44,North India,Email Marketing,Cart Abandonment,2024-08-03,6,Gaming Console,Yes,Yes,Yes,81009.18,450,No,3,Churned,Purchase,Converted
+CUST12122,Nisha Pandey,B2C,45-54,North India,Paid Ads,YouTube Ads,2024-07-30,4,Camera,No,No,No,0.0,238,No,2,Not Applicable,Interest,Not Converted
+CUST54017,Divya Dubey,B2C,25-34,North India,Email Marketing,Loyalty Rewards,2024-07-14,3,Router,No,No,No,0.0,202,No,2,Not Applicable,Interest,Not Converted
+CUST23005,Neha Chauhan,SME,18-24,North India,Referral,Partner Program,2024-09-11,6,Printer,No,No,No,0.0,232,No,1,Not Applicable,Interest,Not Converted
+CUST68209,Nikhil Tiwari,SME,35-44,East India,Organic Search,Google Organic Push,2024-10-09,4,Headphones,No,No,No,0.0,405,No,3,Not Applicable,Interest,Not Converted
+CUST70810,Rajesh Dubey,SME,35-44,West India,Organic Search,Google Organic Push,2024-04-24,4,Smartwatch,No,No,No,0.0,279,No,1,Not Applicable,Interest,Not Converted
+CUST64357,Sonali Shah,B2C,45-54,North India,Organic Search,Google Organic Push,2024-09-22,7,Printer,Yes,Yes,Yes,26042.16,174,No,5,Retained,Purchase,Converted
+CUST16760,Ashish Pillai,B2C,35-44,Central India,Organic Search,Google Organic Push,2024-09-21,2,Headphones,Yes,No,No,0.0,272,No,3,Not Applicable,Consideration,Not Converted
+CUST92764,Ashish Chauhan,B2C,35-44,Central India,Social Media,Instagram Reels Push,2024-06-14,3,Smartphone,Yes,Yes,No,0.0,396,No,3,Not Applicable,Intent,Not Converted
+CUST20324,Ashish Rao,B2C,35-44,Central India,Email Marketing,Seasonal Offer,2024-04-05,3,LED TV,Yes,Yes,No,0.0,433,No,4,Not Applicable,Intent,Not Converted
+CUST59559,Rekha Verma,B2B,25-34,Central India,Email Marketing,Welcome Series,2024-02-26,4,Printer,Yes,Yes,Yes,14407.42,439,No,5,Retained,Purchase,Converted
+CUST23195,Simran Chauhan,B2C,18-24,Central India,Organic Search,Content Marketing,2024-08-02,4,Camera,No,No,No,0.0,276,No,2,Not Applicable,Interest,Not Converted
+CUST31116,Kavya Nair,B2C,18-24,West India,Email Marketing,Welcome Series,2024-03-01,10,Camera,Yes,No,No,0.0,168,No,3,Not Applicable,Consideration,Not Converted
+CUST25937,Sanjay Reddy,B2C,18-24,West India,Organic Search,Google Organic Push,2024-02-28,8,Laptop,Yes,Yes,No,0.0,197,No,4,Not Applicable,Intent,Not Converted
+CUST45073,Ritika Chatterjee,B2C,18-24,West India,Email Marketing,Loyalty Rewards,2024-09-10,4,Keyboard,No,No,No,0.0,209,No,3,Not Applicable,Interest,Not Converted
+CUST46842,Anjali Singh,B2B,35-44,South India,Social Media,Facebook Festive,2024-09-06,4,Monitor,No,No,No,0.0,382,No,2,Not Applicable,Interest,Not Converted
+CUST51779,Sunita Singh,B2B,25-34,West India,Paid Ads,Google Ads Q1,2024-08-18,2,Laptop,No,No,No,0.0,273,No,2,Not Applicable,Interest,Not Converted
+CUST94554,Pallavi Mishra,B2C,18-24,East India,Paid Ads,Meta Campaign Pro,2024-07-02,3,Headphones,No,No,No,0.0,285,No,2,Not Applicable,Interest,Not Converted
+CUST51215,Divya Sharma,B2C,18-24,South India,Paid Ads,Display Retargeting,2024-04-29,5,Keyboard,Yes,Yes,Yes,37830.6,172,No,5,Churned,Purchase,Converted
+CUST85228,Shweta Pillai,B2B,25-34,East India,Organic Search,SEO Blog Drive,2024-09-09,4,Smartwatch,Yes,Yes,Yes,23487.05,47,No,4,Retained,Purchase,Converted
+CUST47360,Priya Desai,B2B,35-44,North India,Paid Ads,Meta Campaign Pro,2024-07-25,1,Speaker,Yes,No,No,0.0,353,No,4,Not Applicable,Consideration,Not Converted
+CUST49452,Ritika Agarwal,B2B,25-34,West India,Paid Ads,Google Ads Q1,2024-07-20,3,Monitor,No,No,No,0.0,293,No,2,Not Applicable,Interest,Not Converted
+CUST25913,Swati Reddy,B2C,25-34,East India,Organic Search,Google Organic Push,2024-12-18,6,Headphones,Yes,Yes,No,0.0,133,No,4,Not Applicable,Intent,Not Converted
+CUST16880,Aditya Pandey,B2B,18-24,Central India,Organic Search,Google Organic Push,2024-12-18,5,Gaming Console,Yes,No,No,0.0,326,No,4,Not Applicable,Consideration,Not Converted
+CUST86474,Preeti Singh,B2C,45-54,East India,Social Media,LinkedIn B2B Drive,2024-11-22,4,Smartphone,No,No,No,0.0,266,No,2,Not Applicable,Interest,Not Converted
+CUST46771,Varun Menon,B2B,25-34,North India,Organic Search,SEO Blog Drive,2024-06-29,5,Fitness Band,Yes,No,No,0.0,384,No,4,Not Applicable,Consideration,Not Converted
+CUST20225,Vikram Chatterjee,B2C,18-24,North India,Social Media,Instagram Reels Push,2024-09-06,2,Headphones,No,No,No,0.0,216,No,2,Not Applicable,Interest,Not Converted
+CUST50871,Madhuri Bose,B2B,45-54,North India,Organic Search,Google Organic Push,2024-07-16,10,Fitness Band,No,No,No,0.0,150,No,1,Not Applicable,Interest,Not Converted
+CUST62455,Sanjay Gupta,B2C,18-24,South India,Social Media,Facebook Festive,2024-02-22,2,LED TV,Yes,Yes,Yes,31293.3,201,No,4,Retained,Purchase,Converted
+CUST25509,Ritu Gupta,B2C,25-34,South India,Paid Ads,Display Retargeting,2024-01-28,4,Camera,Yes,No,No,0.0,383,No,3,Not Applicable,Consideration,Not Converted
+CUST65389,Sanjay Nair,B2C,18-24,North India,Email Marketing,Loyalty Rewards,2024-02-25,5,Router,Yes,Yes,Yes,53339.93,161,No,4,Retained,Purchase,Converted
+CUST91293,Tarun Srivastava,B2C,25-34,North India,Social Media,Facebook Festive,2024-05-17,4,Tablet,No,No,No,0.0,242,No,2,Not Applicable,Interest,Not Converted
+CUST47747,Madhuri Reddy,B2C,18-24,North India,Social Media,Facebook Festive,2024-09-01,6,Fitness Band,No,No,No,0.0,214,No,1,Not Applicable,Interest,Not Converted
+CUST34555,Lakshmi Pandey,B2C,55+,West India,Paid Ads,Google Ads Q1,2024-03-31,10,LED TV,Yes,No,No,0.0,260,No,4,Not Applicable,Consideration,Not Converted
+CUST87857,Manish Chatterjee,B2B,25-34,North India,Organic Search,SEO Blog Drive,2024-10-17,5,Smartwatch,No,No,No,0.0,217,No,1,Not Applicable,Interest,Not Converted
+CUST22308,Arjun Nair,SME,25-34,South India,Paid Ads,Display Retargeting,2024-12-05,4,Camera,No,No,No,0.0,265,No,3,Not Applicable,Interest,Not Converted
+CUST49470,Madhuri Agarwal,SME,35-44,East India,Social Media,Facebook Festive,2024-09-04,2,Router,No,No,No,0.0,270,No,2,Not Applicable,Interest,Not Converted
+CUST38869,Pankaj Kumar,B2C,18-24,West India,Email Marketing,Loyalty Rewards,2024-07-03,3,Smartphone,Yes,No,No,0.0,177,No,3,Not Applicable,Consideration,Not Converted
+CUST45903,Yash Khanna,B2C,45-54,Central India,Social Media,Instagram Reels Push,2024-05-15,8,Camera,No,No,No,0.0,186,No,3,Not Applicable,Interest,Not Converted
+CUST50543,Sanjay Patel,B2B,35-44,East India,Organic Search,Google Organic Push,2024-10-17,9,Gaming Console,Yes,Yes,Yes,64971.8,381,No,3,Churned,Purchase,Converted
+CUST78575,Suresh Reddy,B2B,18-24,South India,Organic Search,Google Organic Push,2024-01-08,4,Headphones,Yes,Yes,Yes,30302.56,112,No,3,Retained,Purchase,Converted
+CUST55903,Suresh Chauhan,SME,35-44,East India,Organic Search,SEO Blog Drive,2024-12-31,3,SSD Drive,Yes,No,No,0.0,377,No,2,Not Applicable,Consideration,Not Converted
+CUST38686,Rohan Chatterjee,SME,25-34,West India,Paid Ads,YouTube Ads,2024-02-20,8,LED TV,Yes,Yes,Yes,73853.48,219,No,5,Retained,Purchase,Converted
+CUST27785,Rajesh Kapoor,B2C,25-34,South India,Referral,Friend Invite Bonus,2024-10-06,2,Gaming Console,No,No,No,0.0,388,No,2,Not Applicable,Interest,Not Converted
+CUST28167,Pallavi Bose,B2B,25-34,West India,Paid Ads,Display Retargeting,2024-08-06,4,Keyboard,No,No,No,0.0,293,No,3,Not Applicable,Interest,Not Converted
+CUST21590,Shubham Kumar,B2B,25-34,North India,Paid Ads,Meta Campaign Pro,2024-11-13,5,Printer,No,No,No,0.0,263,No,1,Not Applicable,Interest,Not Converted
+CUST61466,Rahul Rao,B2B,25-34,East India,Paid Ads,Google Ads Q1,2024-02-13,1,Fitness Band,Yes,Yes,No,0.0,139,No,4,Not Applicable,Intent,Not Converted
+CUST25917,Geeta Tiwari,B2B,35-44,North India,Organic Search,SEO Blog Drive,2024-10-14,6,Monitor,Yes,No,No,0.0,243,No,3,Not Applicable,Consideration,Not Converted
+CUST30286,Nisha Desai,B2C,55+,North India,Paid Ads,Meta Campaign Pro,2024-02-28,1,Tablet,No,No,No,0.0,222,Yes,1,Not Applicable,Awareness,Not Converted
+CUST72094,Priya Saxena,B2C,25-34,Central India,Organic Search,Google Organic Push,2024-04-04,7,Fitness Band,No,No,No,0.0,304,No,1,Not Applicable,Interest,Not Converted
+CUST90315,Sonali Bose,SME,35-44,South India,Email Marketing,Cart Abandonment,2024-03-13,7,Router,Yes,Yes,No,0.0,348,No,3,Not Applicable,Intent,Not Converted
+CUST23109,Komal Chatterjee,B2C,25-34,South India,Social Media,LinkedIn B2B Drive,2024-08-01,7,Tablet,Yes,Yes,Yes,1919.58,379,No,4,Churned,Purchase,Converted
+CUST96139,Sunita Bose,B2C,45-54,Central India,Paid Ads,YouTube Ads,2024-05-21,1,Tablet,No,No,No,0.0,326,Yes,2,Not Applicable,Awareness,Not Converted
+CUST78820,Deepak Malhotra,B2C,35-44,South India,Email Marketing,Seasonal Offer,2024-08-23,6,Gaming Console,Yes,No,No,0.0,209,No,3,Not Applicable,Consideration,Not Converted
+CUST61633,Vikram Dubey,SME,25-34,Central India,Email Marketing,Cart Abandonment,2024-10-21,6,Speaker,No,No,No,0.0,224,No,2,Not Applicable,Interest,Not Converted
+CUST86116,Manish Tiwari,B2B,25-34,North India,Social Media,Instagram Reels Push,2024-04-28,2,Smartphone,No,No,No,0.0,266,No,2,Not Applicable,Interest,Not Converted
+CUST52422,Shubham Shah,SME,45-54,West India,Organic Search,SEO Blog Drive,2024-07-15,6,Keyboard,No,No,No,0.0,323,No,1,Not Applicable,Interest,Not Converted
+CUST19552,Mohan Menon,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-12-23,4,Tablet,No,No,No,0.0,341,No,2,Not Applicable,Interest,Not Converted
+CUST36179,Sanjay Verma,B2C,35-44,North India,Email Marketing,Loyalty Rewards,2024-09-27,6,Headphones,Yes,Yes,No,0.0,333,No,2,Not Applicable,Intent,Not Converted
+CUST10686,Swati Menon,B2C,35-44,North India,Organic Search,Content Marketing,2024-11-24,4,Headphones,No,No,No,0.0,326,No,2,Not Applicable,Interest,Not Converted
+CUST72093,Nikhil Mishra,B2C,45-54,East India,Social Media,LinkedIn B2B Drive,2024-08-06,5,Fitness Band,Yes,Yes,No,0.0,246,No,3,Not Applicable,Intent,Not Converted
+CUST88838,Gaurav Agarwal,B2C,45-54,South India,Social Media,LinkedIn B2B Drive,2024-12-26,4,Fitness Band,No,No,No,0.0,303,No,3,Not Applicable,Interest,Not Converted
+CUST19801,Gaurav Tiwari,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-10-06,6,Smartphone,No,No,No,0.0,532,No,2,Not Applicable,Interest,Not Converted
+CUST14230,Lakshmi Pillai,B2C,25-34,East India,Organic Search,Content Marketing,2024-06-17,8,Router,No,No,No,0.0,167,No,1,Not Applicable,Interest,Not Converted
+CUST74691,Vikram Chauhan,SME,45-54,West India,Social Media,Instagram Reels Push,2024-06-26,12,Keyboard,No,No,No,0.0,231,No,2,Not Applicable,Interest,Not Converted
+CUST26969,Ritika Iyer,B2C,18-24,West India,Email Marketing,Loyalty Rewards,2024-09-01,3,Fitness Band,No,No,No,0.0,190,No,1,Not Applicable,Interest,Not Converted
+CUST17255,Priya Menon,B2B,25-34,West India,Paid Ads,Google Ads Q1,2024-10-09,4,Keyboard,No,No,No,0.0,240,No,2,Not Applicable,Interest,Not Converted
+CUST28057,Divya Bose,B2C,35-44,Central India,Paid Ads,Display Retargeting,2024-08-11,8,Headphones,Yes,No,No,0.0,201,No,2,Not Applicable,Consideration,Not Converted
+CUST80283,Ashish Patel,SME,18-24,West India,Social Media,Instagram Reels Push,2024-01-30,2,Tablet,Yes,Yes,Yes,96346.67,248,No,4,Churned,Purchase,Converted
+CUST96060,Vikram Gupta,B2C,35-44,South India,Email Marketing,Seasonal Offer,2024-04-22,4,Smartwatch,No,No,No,0.0,309,No,3,Not Applicable,Interest,Not Converted
+CUST48362,Shweta Shah,B2C,25-34,West India,Paid Ads,Google Ads Q1,2024-06-26,8,SSD Drive,No,No,No,0.0,236,No,3,Not Applicable,Interest,Not Converted
+CUST78287,Kiran Nair,B2B,25-34,South India,Social Media,Instagram Reels Push,2024-01-19,10,SSD Drive,No,No,No,0.0,278,No,3,Not Applicable,Interest,Not Converted
+CUST24973,Priya Chatterjee,SME,25-34,West India,Paid Ads,Google Ads Q1,2024-01-31,3,Printer,No,No,No,0.0,368,No,2,Not Applicable,Interest,Not Converted
+CUST39418,Pooja Rao,B2C,25-34,North India,Paid Ads,Display Retargeting,2024-01-14,8,Gaming Console,No,No,No,0.0,286,No,3,Not Applicable,Interest,Not Converted
+CUST44410,Shubham Tiwari,B2C,18-24,West India,Email Marketing,Loyalty Rewards,2024-01-30,6,Speaker,Yes,No,No,0.0,146,No,4,Not Applicable,Consideration,Not Converted
+CUST70752,Shruti Tiwari,B2B,35-44,North India,Referral,Friend Invite Bonus,2024-05-01,2,Laptop,Yes,No,No,0.0,117,No,3,Not Applicable,Consideration,Not Converted
+CUST42759,Rekha Kapoor,B2C,35-44,North India,Organic Search,Google Organic Push,2024-12-03,3,Router,No,No,No,0.0,266,No,2,Not Applicable,Interest,Not Converted
+CUST52072,Aditya Bhatt,B2C,25-34,South India,Paid Ads,Display Retargeting,2024-09-02,5,Speaker,Yes,Yes,No,0.0,243,No,3,Not Applicable,Intent,Not Converted
+CUST89996,Ritu Agarwal,SME,25-34,North India,Social Media,LinkedIn B2B Drive,2024-09-10,2,Router,Yes,No,No,0.0,235,No,3,Not Applicable,Consideration,Not Converted
+CUST34150,Sonali Malhotra,SME,35-44,North India,Email Marketing,Welcome Series,2024-12-31,15,Smartwatch,Yes,No,No,0.0,244,No,4,Not Applicable,Consideration,Not Converted
+CUST80836,Madhuri Patel,B2B,25-34,North India,Paid Ads,Google Ads Q1,2024-05-01,3,Printer,Yes,No,No,0.0,155,No,4,Not Applicable,Consideration,Not Converted
+CUST28753,Priya Agarwal,B2B,25-34,Central India,Social Media,LinkedIn B2B Drive,2024-08-28,9,Smartwatch,No,No,No,0.0,344,No,1,Not Applicable,Interest,Not Converted
+CUST15847,Suresh Dubey,B2C,35-44,North India,Organic Search,Google Organic Push,2024-09-18,6,SSD Drive,No,No,No,0.0,223,No,1,Not Applicable,Interest,Not Converted
+CUST86373,Rohan Khanna,B2B,25-34,Central India,Organic Search,SEO Blog Drive,2024-04-24,5,Printer,No,No,No,0.0,231,No,2,Not Applicable,Interest,Not Converted
+CUST80643,Akhil Singh,SME,25-34,North India,Paid Ads,YouTube Ads,2024-06-11,3,Fitness Band,No,No,No,0.0,347,No,3,Not Applicable,Interest,Not Converted
+CUST57443,Kiran Bose,B2C,55+,West India,Paid Ads,YouTube Ads,2024-07-04,1,Speaker,No,No,No,0.0,166,Yes,3,Not Applicable,Awareness,Not Converted
+CUST95633,Harsh Reddy,B2C,45-54,North India,Social Media,Instagram Reels Push,2024-10-02,3,LED TV,No,No,No,0.0,217,No,1,Not Applicable,Interest,Not Converted
+CUST47602,Lakshmi Agarwal,B2C,25-34,West India,Organic Search,Google Organic Push,2024-11-19,7,Headphones,No,No,No,0.0,248,No,3,Not Applicable,Interest,Not Converted
+CUST12033,Amit Singh,B2C,35-44,West India,Paid Ads,Google Ads Q1,2024-03-05,7,Fitness Band,No,No,No,0.0,188,No,1,Not Applicable,Interest,Not Converted
+CUST79377,Deepak Pandey,B2C,18-24,West India,Organic Search,Google Organic Push,2024-03-01,3,Fitness Band,No,No,No,0.0,30,No,2,Not Applicable,Interest,Not Converted
+CUST90822,Arjun Iyer,B2C,35-44,South India,Paid Ads,YouTube Ads,2024-11-18,4,Fitness Band,No,No,No,0.0,318,No,2,Not Applicable,Interest,Not Converted
+CUST87274,Nikhil Gupta,B2C,18-24,West India,Email Marketing,Loyalty Rewards,2024-07-13,3,Tablet,Yes,No,No,0.0,96,No,4,Not Applicable,Consideration,Not Converted
+CUST22700,Kiran Nair,B2C,18-24,West India,Paid Ads,YouTube Ads,2024-05-26,3,Camera,No,No,No,0.0,230,No,3,Not Applicable,Interest,Not Converted
+CUST37614,Shruti Malhotra,B2C,45-54,South India,Paid Ads,Meta Campaign Pro,2024-03-01,3,Monitor,No,No,No,0.0,252,No,3,Not Applicable,Interest,Not Converted
+CUST47811,Aditya Reddy,B2B,55+,West India,Organic Search,SEO Blog Drive,2024-10-09,7,Gaming Console,Yes,Yes,Yes,107123.38,155,No,4,Churned,Purchase,Converted
+CUST58436,Pooja Nair,SME,35-44,West India,Paid Ads,YouTube Ads,2024-05-31,8,SSD Drive,No,No,No,0.0,293,No,3,Not Applicable,Interest,Not Converted
+CUST68249,Shruti Chatterjee,B2C,45-54,Central India,Email Marketing,Welcome Series,2024-06-30,6,SSD Drive,No,No,No,0.0,248,No,2,Not Applicable,Interest,Not Converted
+CUST46190,Preeti Desai,B2B,35-44,North India,Email Marketing,Welcome Series,2024-08-09,2,SSD Drive,No,No,No,0.0,214,No,2,Not Applicable,Interest,Not Converted
+CUST83160,Pankaj Saxena,SME,18-24,West India,Organic Search,SEO Blog Drive,2024-10-27,4,Headphones,No,No,No,0.0,205,No,3,Not Applicable,Interest,Not Converted
+CUST75106,Suresh Kumar,B2C,45-54,Central India,Social Media,Facebook Festive,2024-04-19,1,Smartphone,No,No,No,0.0,311,Yes,2,Not Applicable,Awareness,Not Converted
+CUST33345,Rohan Pillai,B2B,35-44,West India,Organic Search,Google Organic Push,2024-09-04,5,Tablet,No,No,No,0.0,429,No,2,Not Applicable,Interest,Not Converted
+CUST74254,Yash Rao,B2B,35-44,South India,Organic Search,Google Organic Push,2024-08-02,9,Camera,Yes,Yes,Yes,90928.61,123,No,5,Retained,Purchase,Converted
+CUST62178,Madhuri Kumar,B2B,25-34,East India,Paid Ads,YouTube Ads,2024-12-17,3,Smartwatch,Yes,Yes,No,0.0,170,No,3,Not Applicable,Intent,Not Converted
+CUST98472,Varun Pillai,B2C,25-34,South India,Social Media,LinkedIn B2B Drive,2024-09-05,6,Camera,No,No,No,0.0,341,No,1,Not Applicable,Interest,Not Converted
+CUST68672,Rajesh Shah,B2B,18-24,North India,Email Marketing,Seasonal Offer,2024-03-07,5,Laptop,No,No,No,0.0,281,No,3,Not Applicable,Interest,Not Converted
+CUST53684,Manish Menon,B2B,18-24,North India,Organic Search,Content Marketing,2024-04-11,12,Fitness Band,No,No,No,0.0,219,No,3,Not Applicable,Interest,Not Converted
+CUST40059,Suresh Chauhan,B2C,25-34,South India,Paid Ads,Meta Campaign Pro,2024-01-07,1,Laptop,No,No,No,0.0,104,No,1,Not Applicable,Awareness,Not Converted
+CUST47105,Nisha Sharma,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-07-12,5,Tablet,No,No,No,0.0,308,No,3,Not Applicable,Interest,Not Converted
+CUST21130,Vikram Gupta,B2C,35-44,West India,Organic Search,Content Marketing,2024-10-04,5,Tablet,Yes,No,No,0.0,151,No,4,Not Applicable,Consideration,Not Converted
+CUST52431,Shruti Malhotra,B2B,25-34,South India,Organic Search,Content Marketing,2024-10-22,4,Smartwatch,Yes,Yes,Yes,27761.6,389,No,4,Churned,Purchase,Converted
+CUST76400,Meera Rao,B2C,25-34,South India,Paid Ads,Google Ads Q1,2024-08-19,3,Laptop,No,No,No,0.0,285,No,2,Not Applicable,Interest,Not Converted
+CUST94255,Nisha Agarwal,B2C,35-44,North India,Paid Ads,Meta Campaign Pro,2024-09-07,5,Smartphone,Yes,No,No,0.0,413,No,3,Not Applicable,Consideration,Not Converted
+CUST84270,Shubham Shah,B2C,25-34,South India,Email Marketing,Cart Abandonment,2024-01-19,3,Printer,No,No,No,0.0,327,No,1,Not Applicable,Interest,Not Converted
+CUST83716,Simran Kapoor,B2C,55+,North India,Paid Ads,YouTube Ads,2024-09-20,5,SSD Drive,No,No,No,0.0,160,No,1,Not Applicable,Interest,Not Converted
+CUST23768,Shruti Srivastava,B2C,18-24,North India,Paid Ads,Google Ads Q1,2024-03-26,2,Fitness Band,No,No,No,0.0,284,No,1,Not Applicable,Interest,Not Converted
+CUST78758,Simran Kumar,B2B,35-44,South India,Organic Search,Google Organic Push,2024-05-30,6,LED TV,No,No,No,0.0,337,No,2,Not Applicable,Interest,Not Converted
+CUST90622,Swati Tiwari,B2B,18-24,West India,Organic Search,Content Marketing,2024-12-31,4,Printer,Yes,Yes,No,0.0,315,No,4,Not Applicable,Intent,Not Converted
+CUST27739,Amit Malhotra,B2B,25-34,South India,Organic Search,Google Organic Push,2024-02-04,15,Laptop,Yes,Yes,Yes,51916.58,207,No,4,Retained,Purchase,Converted
+CUST71432,Vivek Joshi,B2C,35-44,East India,Paid Ads,Google Ads Q1,2024-04-08,3,Fitness Band,No,No,No,0.0,153,No,2,Not Applicable,Interest,Not Converted
+CUST62857,Aditya Kapoor,B2C,35-44,North India,Organic Search,Content Marketing,2024-04-20,3,Smartwatch,No,No,No,0.0,388,No,1,Not Applicable,Interest,Not Converted
+CUST78461,Komal Desai,B2B,25-34,East India,Email Marketing,Seasonal Offer,2024-11-11,5,Monitor,Yes,Yes,Yes,15856.24,395,No,3,Retained,Purchase,Converted
+CUST10032,Varun Gupta,SME,18-24,West India,Paid Ads,YouTube Ads,2024-06-16,3,Gaming Console,Yes,No,No,0.0,166,No,3,Not Applicable,Consideration,Not Converted
+CUST60532,Madhuri Chatterjee,B2C,45-54,South India,Organic Search,Content Marketing,2024-04-19,9,Router,No,No,No,0.0,218,No,2,Not Applicable,Interest,Not Converted
+CUST74237,Tarun Chauhan,B2C,18-24,Central India,Email Marketing,Cart Abandonment,2024-01-13,7,Fitness Band,Yes,No,No,0.0,73,No,3,Not Applicable,Consideration,Not Converted
+CUST38020,Sunita Kapoor,SME,55+,North India,Paid Ads,Google Ads Q1,2024-04-10,4,Speaker,Yes,No,No,0.0,127,No,4,Not Applicable,Consideration,Not Converted
+CUST75902,Aarav Reddy,B2C,35-44,West India,Paid Ads,Display Retargeting,2024-05-20,5,Printer,No,No,No,0.0,520,No,3,Not Applicable,Interest,Not Converted
+CUST71709,Vivek Desai,B2C,18-24,West India,Email Marketing,Welcome Series,2024-01-20,4,Printer,No,No,No,0.0,278,No,3,Not Applicable,Interest,Not Converted
+CUST27255,Neha Pillai,SME,18-24,South India,Email Marketing,Seasonal Offer,2024-02-19,7,Smartwatch,No,No,No,0.0,308,No,1,Not Applicable,Interest,Not Converted
+CUST90478,Geeta Sharma,B2C,35-44,Central India,Social Media,Instagram Reels Push,2024-10-27,6,Camera,No,No,No,0.0,412,No,3,Not Applicable,Interest,Not Converted
+CUST97771,Ananya Gupta,B2C,35-44,North India,Organic Search,SEO Blog Drive,2024-08-15,1,Printer,No,No,No,0.0,269,Yes,2,Not Applicable,Awareness,Not Converted
+CUST32671,Yash Iyer,SME,55+,South India,Paid Ads,Google Ads Q1,2024-06-23,4,Fitness Band,No,No,No,0.0,128,No,1,Not Applicable,Interest,Not Converted
+CUST21870,Kavya Iyer,B2C,25-34,West India,Organic Search,SEO Blog Drive,2024-01-06,3,Camera,No,No,No,0.0,231,No,3,Not Applicable,Interest,Not Converted
+CUST42339,Nisha Saxena,B2B,55+,East India,Email Marketing,Cart Abandonment,2024-06-07,1,SSD Drive,No,No,No,0.0,183,Yes,2,Not Applicable,Awareness,Not Converted
+CUST34673,Ritika Pandey,B2C,55+,North India,Paid Ads,Google Ads Q1,2024-09-07,4,Camera,Yes,No,No,0.0,288,No,3,Not Applicable,Consideration,Not Converted
+CUST92709,Sonali Saxena,B2C,55+,West India,Organic Search,Content Marketing,2024-04-17,15,Keyboard,Yes,No,No,0.0,213,No,3,Not Applicable,Consideration,Not Converted
+CUST76029,Ritu Saxena,B2B,25-34,West India,Organic Search,SEO Blog Drive,2024-08-27,3,LED TV,Yes,No,No,0.0,212,No,2,Not Applicable,Consideration,Not Converted
+CUST28325,Preeti Tiwari,B2C,35-44,West India,Social Media,LinkedIn B2B Drive,2024-12-25,2,Camera,No,No,No,0.0,423,No,2,Not Applicable,Interest,Not Converted
+CUST94919,Arjun Joshi,SME,25-34,South India,Organic Search,SEO Blog Drive,2024-08-12,6,Monitor,No,No,No,0.0,279,No,2,Not Applicable,Interest,Not Converted
+CUST62341,Harsh Saxena,B2C,35-44,West India,Paid Ads,YouTube Ads,2024-06-02,1,LED TV,No,No,No,0.0,414,No,2,Not Applicable,Awareness,Not Converted
+CUST45305,Ashish Rao,B2B,18-24,North India,Paid Ads,Meta Campaign Pro,2024-10-17,6,Tablet,No,No,No,0.0,159,No,3,Not Applicable,Interest,Not Converted
+CUST17051,Neha Nair,B2B,18-24,South India,Paid Ads,YouTube Ads,2024-01-01,5,Headphones,No,No,No,0.0,200,No,1,Not Applicable,Interest,Not Converted
+CUST36649,Shruti Gupta,B2B,18-24,West India,Social Media,Instagram Reels Push,2024-09-01,2,Smartphone,No,No,No,0.0,238,No,2,Not Applicable,Interest,Not Converted
+CUST37851,Harsh Khanna,B2C,25-34,North India,Social Media,LinkedIn B2B Drive,2024-03-06,3,LED TV,Yes,No,No,0.0,417,No,3,Not Applicable,Consideration,Not Converted
+CUST65652,Vivek Rao,B2C,25-34,West India,Referral,Partner Program,2024-04-23,7,Tablet,No,No,No,0.0,168,No,2,Not Applicable,Interest,Not Converted
+CUST54544,Nikhil Saxena,B2C,35-44,South India,Organic Search,SEO Blog Drive,2024-03-11,4,Laptop,Yes,Yes,Yes,43909.13,230,No,4,Churned,Purchase,Converted
+CUST14564,Aditya Pillai,B2C,25-34,West India,Organic Search,SEO Blog Drive,2024-06-26,5,Smartphone,No,No,No,0.0,310,No,2,Not Applicable,Interest,Not Converted
+CUST11602,Amit Agarwal,B2C,25-34,West India,Organic Search,Content Marketing,2024-12-09,4,Gaming Console,Yes,Yes,No,0.0,405,No,4,Not Applicable,Intent,Not Converted
+CUST75806,Swati Menon,B2C,25-34,West India,Paid Ads,Meta Campaign Pro,2024-08-05,5,Keyboard,No,No,No,0.0,391,No,1,Not Applicable,Interest,Not Converted
+CUST10911,Lakshmi Dubey,B2B,25-34,West India,Email Marketing,Loyalty Rewards,2024-08-10,1,Smartwatch,No,No,No,0.0,347,Yes,1,Not Applicable,Awareness,Not Converted
+CUST88555,Sonali Mishra,B2C,25-34,South India,Social Media,Facebook Festive,2024-05-16,2,Camera,No,No,No,0.0,196,No,2,Not Applicable,Interest,Not Converted
+CUST49017,Yash Patel,B2B,25-34,North India,Email Marketing,Cart Abandonment,2024-03-30,2,Smartphone,Yes,Yes,Yes,76009.66,214,No,5,Churned,Purchase,Converted
+CUST78623,Ashish Bose,B2C,25-34,North India,Email Marketing,Welcome Series,2024-07-14,4,SSD Drive,Yes,No,No,0.0,362,No,3,Not Applicable,Consideration,Not Converted
+CUST65381,Anjali Sharma,B2C,35-44,West India,Email Marketing,Welcome Series,2024-08-09,9,Gaming Console,Yes,Yes,Yes,43908.26,359,No,5,Retained,Purchase,Converted
+CUST71986,Pooja Menon,SME,25-34,West India,Organic Search,Content Marketing,2024-12-09,1,Keyboard,No,No,No,0.0,217,No,1,Not Applicable,Awareness,Not Converted
+CUST63370,Pooja Sharma,B2B,35-44,North India,Paid Ads,Display Retargeting,2024-02-19,3,Laptop,No,No,No,0.0,336,No,2,Not Applicable,Interest,Not Converted
+CUST89864,Preeti Tiwari,B2C,35-44,West India,Paid Ads,Google Ads Q1,2024-06-24,3,Camera,No,No,No,0.0,456,No,1,Not Applicable,Interest,Not Converted
+CUST75401,Pooja Kapoor,B2B,35-44,North India,Organic Search,Content Marketing,2024-02-10,5,Speaker,No,No,No,0.0,466,No,2,Not Applicable,Interest,Not Converted
+CUST49850,Suresh Menon,B2C,35-44,North India,Email Marketing,Cart Abandonment,2024-11-15,4,Keyboard,Yes,No,No,0.0,399,No,4,Not Applicable,Consideration,Not Converted
+CUST47209,Ritu Iyer,B2C,25-34,Central India,Organic Search,Content Marketing,2024-03-04,2,Headphones,Yes,Yes,Yes,45501.47,304,No,5,Retained,Purchase,Converted
+CUST56140,Shubham Mehta,B2C,35-44,South India,Paid Ads,Google Ads Q1,2024-12-06,7,Router,No,No,No,0.0,30,No,2,Not Applicable,Interest,Not Converted
+CUST80205,Gaurav Rao,B2C,25-34,East India,Organic Search,Google Organic Push,2024-03-21,8,Tablet,Yes,Yes,No,0.0,286,No,4,Not Applicable,Intent,Not Converted
+CUST22887,Deepak Tiwari,B2B,55+,South India,Email Marketing,Cart Abandonment,2024-03-11,5,Speaker,No,No,No,0.0,98,No,2,Not Applicable,Interest,Not Converted
+CUST63578,Priya Agarwal,B2B,18-24,West India,Email Marketing,Seasonal Offer,2024-01-12,6,LED TV,No,No,No,0.0,142,No,1,Not Applicable,Interest,Not Converted
+CUST31152,Preeti Mishra,B2B,25-34,South India,Email Marketing,Cart Abandonment,2024-06-14,2,Smartphone,No,No,No,0.0,348,No,1,Not Applicable,Interest,Not Converted
+CUST70447,Preeti Shah,B2B,25-34,North India,Organic Search,Google Organic Push,2024-09-13,5,Gaming Console,No,No,No,0.0,169,No,1,Not Applicable,Interest,Not Converted
+CUST70583,Akhil Gupta,B2C,18-24,West India,Social Media,LinkedIn B2B Drive,2024-07-16,1,Keyboard,No,No,No,0.0,354,No,2,Not Applicable,Awareness,Not Converted
+CUST89557,Shweta Kapoor,B2B,25-34,East India,Organic Search,Google Organic Push,2024-01-21,4,SSD Drive,No,No,No,0.0,203,No,3,Not Applicable,Interest,Not Converted
+CUST23582,Sneha Bhatt,B2C,45-54,East India,Organic Search,SEO Blog Drive,2024-07-06,4,Camera,Yes,Yes,Yes,13402.17,188,No,4,Churned,Purchase,Converted
+CUST70062,Madhuri Chatterjee,B2B,35-44,South India,Email Marketing,Seasonal Offer,2024-08-18,6,Printer,Yes,Yes,Yes,50429.83,530,No,5,Churned,Purchase,Converted
+CUST50194,Madhuri Joshi,B2B,25-34,West India,Email Marketing,Cart Abandonment,2024-12-21,2,Printer,Yes,Yes,Yes,5547.55,307,No,4,Retained,Purchase,Converted
+CUST86576,Aarav Verma,B2C,25-34,East India,Paid Ads,YouTube Ads,2024-11-12,8,Camera,No,No,No,0.0,178,No,2,Not Applicable,Interest,Not Converted
+CUST59542,Simran Desai,B2C,25-34,North India,Social Media,Instagram Reels Push,2024-12-08,9,Camera,Yes,Yes,Yes,36527.24,215,No,5,Retained,Purchase,Converted
+CUST35813,Manish Chatterjee,B2C,45-54,Central India,Social Media,Facebook Festive,2024-04-26,6,Camera,No,No,No,0.0,226,No,2,Not Applicable,Interest,Not Converted
+CUST18807,Ritika Kapoor,SME,45-54,West India,Organic Search,SEO Blog Drive,2024-08-16,5,Headphones,Yes,No,No,0.0,284,No,2,Not Applicable,Consideration,Not Converted
+CUST95302,Meera Shah,B2B,25-34,North India,Email Marketing,Seasonal Offer,2024-02-16,6,SSD Drive,No,No,No,0.0,466,No,2,Not Applicable,Interest,Not Converted
+CUST17977,Pooja Shah,B2C,35-44,South India,Organic Search,SEO Blog Drive,2024-06-12,6,Smartphone,Yes,Yes,Yes,14089.97,401,No,4,Retained,Purchase,Converted
+CUST73862,Nisha Tiwari,B2C,25-34,Central India,Email Marketing,Loyalty Rewards,2024-11-25,2,Gaming Console,No,No,No,0.0,285,No,1,Not Applicable,Interest,Not Converted
+CUST63368,Vivek Verma,B2C,18-24,West India,Paid Ads,Display Retargeting,2024-05-15,7,Headphones,Yes,No,No,0.0,30,No,3,Not Applicable,Consideration,Not Converted
+CUST92040,Mohan Singh,SME,55+,South India,Paid Ads,YouTube Ads,2024-09-10,2,Smartphone,No,No,No,0.0,185,No,3,Not Applicable,Interest,Not Converted
+CUST54883,Yash Khanna,B2C,25-34,East India,Social Media,Instagram Reels Push,2024-06-06,4,Camera,No,No,No,0.0,237,No,2,Not Applicable,Interest,Not Converted
+CUST99751,Nisha Dubey,B2B,35-44,North India,Organic Search,Google Organic Push,2024-03-28,7,Printer,No,No,No,0.0,250,No,2,Not Applicable,Interest,Not Converted
+CUST88017,Rajesh Menon,B2B,25-34,North India,Referral,Friend Invite Bonus,2024-07-08,2,Camera,No,No,No,0.0,378,No,3,Not Applicable,Interest,Not Converted
+CUST51333,Mohan Nair,B2C,25-34,South India,Social Media,LinkedIn B2B Drive,2024-01-29,9,Camera,No,No,No,0.0,342,No,1,Not Applicable,Interest,Not Converted
+CUST36504,Pooja Khanna,B2B,25-34,South India,Paid Ads,YouTube Ads,2024-06-15,5,SSD Drive,Yes,Yes,Yes,81616.8,356,No,3,Retained,Purchase,Converted
+CUST52661,Akhil Chatterjee,SME,35-44,Central India,Referral,Affiliate Network,2024-07-18,5,LED TV,No,No,No,0.0,310,No,2,Not Applicable,Interest,Not Converted
+CUST17774,Arjun Patel,B2B,25-34,South India,Referral,Partner Program,2024-08-29,2,SSD Drive,Yes,No,No,0.0,558,No,3,Not Applicable,Consideration,Not Converted
+CUST29893,Sneha Tiwari,B2C,25-34,North India,Organic Search,Content Marketing,2024-10-06,6,Smartwatch,No,No,No,0.0,335,No,1,Not Applicable,Interest,Not Converted
+CUST18913,Tarun Srivastava,B2B,55+,South India,Social Media,Facebook Festive,2024-04-19,2,Monitor,Yes,Yes,Yes,92338.08,102,No,4,Retained,Purchase,Converted
+CUST13032,Rahul Singh,B2B,25-34,East India,Social Media,Facebook Festive,2024-01-31,8,Speaker,No,No,No,0.0,30,No,3,Not Applicable,Interest,Not Converted
+CUST52869,Gaurav Chatterjee,B2C,25-34,North India,Organic Search,SEO Blog Drive,2024-10-12,6,Speaker,Yes,No,No,0.0,147,No,4,Not Applicable,Consideration,Not Converted
+CUST85225,Preeti Reddy,B2B,25-34,North India,Email Marketing,Seasonal Offer,2024-08-26,4,LED TV,No,No,No,0.0,324,No,1,Not Applicable,Interest,Not Converted
+CUST85395,Lakshmi Bose,B2C,35-44,East India,Paid Ads,Google Ads Q1,2024-07-24,5,Laptop,No,No,No,0.0,389,No,2,Not Applicable,Interest,Not Converted
+CUST11119,Kiran Agarwal,B2C,25-34,North India,Email Marketing,Seasonal Offer,2024-09-29,4,Router,Yes,No,No,0.0,456,No,3,Not Applicable,Consideration,Not Converted
+CUST85609,Sneha Mehta,B2B,25-34,North India,Organic Search,Content Marketing,2024-01-21,6,Speaker,Yes,Yes,No,0.0,182,No,4,Not Applicable,Intent,Not Converted
+CUST96267,Pooja Mehta,B2C,25-34,North India,Referral,Partner Program,2024-06-30,1,LED TV,Yes,No,No,0.0,201,No,3,Not Applicable,Consideration,Not Converted
+CUST37339,Deepak Patel,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-02-17,9,Speaker,No,No,No,0.0,348,No,2,Not Applicable,Interest,Not Converted
+CUST25951,Amit Menon,B2C,55+,West India,Paid Ads,Display Retargeting,2024-07-31,2,Smartphone,No,No,No,0.0,165,No,1,Not Applicable,Interest,Not Converted
+CUST69893,Priya Sharma,B2C,25-34,Central India,Organic Search,Google Organic Push,2024-06-07,7,Keyboard,No,No,No,0.0,331,No,2,Not Applicable,Interest,Not Converted
+CUST40062,Tarun Gupta,B2B,45-54,East India,Organic Search,Google Organic Push,2024-11-27,8,Laptop,Yes,Yes,Yes,9741.23,338,No,5,Retained,Purchase,Converted
+CUST37502,Geeta Khanna,B2C,35-44,East India,Paid Ads,Meta Campaign Pro,2024-09-22,9,SSD Drive,No,No,No,0.0,448,No,2,Not Applicable,Interest,Not Converted
+CUST57850,Divya Chauhan,B2C,25-34,South India,Email Marketing,Seasonal Offer,2024-11-14,3,Gaming Console,Yes,Yes,Yes,49192.29,335,No,4,Churned,Purchase,Converted
+CUST78839,Amit Joshi,B2C,25-34,North India,Paid Ads,Google Ads Q1,2024-02-27,9,Monitor,No,No,No,0.0,352,No,3,Not Applicable,Interest,Not Converted
+CUST80349,Mohan Kumar,SME,45-54,North India,Paid Ads,Display Retargeting,2024-03-06,3,Speaker,No,No,No,0.0,150,No,2,Not Applicable,Interest,Not Converted
+CUST84873,Sanjay Kumar,B2C,18-24,Central India,Organic Search,SEO Blog Drive,2024-02-18,6,Smartwatch,No,No,No,0.0,133,No,1,Not Applicable,Interest,Not Converted
+CUST39651,Aditya Joshi,B2B,25-34,West India,Paid Ads,Display Retargeting,2024-03-08,3,Camera,No,No,No,0.0,77,No,1,Not Applicable,Interest,Not Converted
+CUST60466,Yash Patel,B2B,55+,North India,Email Marketing,Cart Abandonment,2024-03-23,4,Laptop,Yes,Yes,Yes,53886.14,121,No,5,Retained,Purchase,Converted
+CUST69258,Pooja Bose,B2B,35-44,North India,Organic Search,Content Marketing,2024-06-21,3,LED TV,Yes,Yes,No,0.0,326,No,2,Not Applicable,Intent,Not Converted
+CUST54875,Shubham Malhotra,B2C,45-54,South India,Organic Search,Content Marketing,2024-03-05,2,Monitor,No,No,No,0.0,160,No,1,Not Applicable,Interest,Not Converted
+CUST48759,Rahul Bhatt,B2C,25-34,West India,Referral,Affiliate Network,2024-04-03,4,LED TV,No,No,No,0.0,337,No,1,Not Applicable,Interest,Not Converted
+CUST12191,Sanjay Iyer,B2B,25-34,East India,Paid Ads,Google Ads Q1,2024-09-29,4,Headphones,No,No,No,0.0,448,No,3,Not Applicable,Interest,Not Converted
+CUST31856,Swati Joshi,B2C,18-24,West India,Email Marketing,Cart Abandonment,2024-10-03,9,Printer,Yes,Yes,Yes,81454.58,150,No,4,Retained,Purchase,Converted
+CUST72461,Preeti Agarwal,B2C,55+,North India,Organic Search,Content Marketing,2024-12-08,3,LED TV,No,No,No,0.0,240,No,2,Not Applicable,Interest,Not Converted
+CUST18757,Ananya Menon,B2C,18-24,East India,Social Media,Instagram Reels Push,2024-07-19,6,Router,No,No,No,0.0,163,No,2,Not Applicable,Interest,Not Converted
+CUST39662,Ritika Kumar,SME,18-24,West India,Referral,Partner Program,2024-04-15,4,Router,Yes,Yes,Yes,57017.97,179,No,4,Churned,Purchase,Converted
+CUST88439,Harsh Shah,B2B,25-34,North India,Email Marketing,Loyalty Rewards,2024-03-19,1,Gaming Console,Yes,Yes,No,0.0,125,No,2,Not Applicable,Intent,Not Converted
+CUST71148,Shruti Tiwari,B2C,35-44,East India,Paid Ads,Display Retargeting,2024-04-25,4,Smartphone,No,No,No,0.0,464,No,2,Not Applicable,Interest,Not Converted
+CUST88518,Swati Shah,SME,35-44,East India,Referral,Friend Invite Bonus,2024-01-30,5,Fitness Band,No,No,No,0.0,406,No,3,Not Applicable,Interest,Not Converted
+CUST93920,Nikhil Agarwal,B2C,45-54,Central India,Organic Search,SEO Blog Drive,2024-12-31,6,Headphones,No,No,No,0.0,136,No,1,Not Applicable,Interest,Not Converted
+CUST66854,Pankaj Verma,B2C,45-54,West India,Paid Ads,YouTube Ads,2024-11-06,4,LED TV,No,No,No,0.0,301,No,3,Not Applicable,Interest,Not Converted
+CUST94237,Arjun Tiwari,B2C,55+,North India,Email Marketing,Loyalty Rewards,2024-07-20,6,Laptop,Yes,No,No,0.0,208,No,4,Not Applicable,Consideration,Not Converted
+CUST85149,Pallavi Patel,SME,45-54,West India,Social Media,Facebook Festive,2024-01-14,3,Tablet,Yes,No,No,0.0,426,No,4,Not Applicable,Consideration,Not Converted
+CUST69850,Aditya Mishra,SME,25-34,Central India,Organic Search,Google Organic Push,2024-01-25,3,SSD Drive,No,No,No,0.0,401,No,1,Not Applicable,Interest,Not Converted
+CUST31049,Pooja Kapoor,B2B,35-44,South India,Paid Ads,Display Retargeting,2024-03-29,7,Fitness Band,Yes,Yes,Yes,76840.51,402,No,4,Churned,Purchase,Converted
+CUST21853,Yash Rao,B2C,25-34,North India,Paid Ads,Display Retargeting,2024-12-28,4,Camera,No,No,No,0.0,257,No,3,Not Applicable,Interest,Not Converted
+CUST30868,Amit Agarwal,B2C,25-34,South India,Paid Ads,Display Retargeting,2024-10-13,5,Keyboard,No,No,No,0.0,312,No,2,Not Applicable,Interest,Not Converted
+CUST96925,Anjali Bhatt,B2C,35-44,West India,Paid Ads,YouTube Ads,2024-02-23,7,SSD Drive,No,No,No,0.0,332,No,3,Not Applicable,Interest,Not Converted
+CUST48523,Sunita Tiwari,SME,25-34,North India,Social Media,Instagram Reels Push,2024-10-07,2,Smartwatch,Yes,Yes,No,0.0,313,No,3,Not Applicable,Intent,Not Converted
+CUST38307,Sneha Sharma,B2C,55+,East India,Paid Ads,YouTube Ads,2024-07-31,5,Printer,Yes,Yes,Yes,19941.45,340,No,5,Churned,Purchase,Converted
+CUST60738,Geeta Verma,B2B,55+,East India,Organic Search,Google Organic Push,2024-07-05,8,LED TV,Yes,Yes,Yes,48800.06,142,No,5,Churned,Purchase,Converted
+CUST85885,Rahul Singh,SME,45-54,West India,Paid Ads,Display Retargeting,2024-02-23,6,Printer,Yes,Yes,No,0.0,413,No,4,Not Applicable,Intent,Not Converted
+CUST39355,Preeti Verma,B2B,18-24,West India,Paid Ads,YouTube Ads,2024-02-03,9,Tablet,Yes,Yes,Yes,107735.35,96,No,3,Retained,Purchase,Converted
+CUST46187,Ashish Verma,SME,35-44,West India,Paid Ads,Meta Campaign Pro,2024-07-21,3,Monitor,Yes,No,No,0.0,334,No,3,Not Applicable,Consideration,Not Converted
+CUST40482,Ashish Chauhan,SME,55+,North India,Paid Ads,Display Retargeting,2024-01-04,10,Laptop,No,No,No,0.0,177,No,3,Not Applicable,Interest,Not Converted
+CUST90458,Vikram Malhotra,B2C,18-24,North India,Referral,Partner Program,2024-04-02,1,LED TV,No,No,No,0.0,238,Yes,1,Not Applicable,Awareness,Not Converted
+CUST21679,Arjun Rao,B2B,55+,South India,Paid Ads,YouTube Ads,2024-03-11,7,Tablet,Yes,Yes,Yes,83728.81,155,No,4,Retained,Purchase,Converted
+CUST94833,Yash Gupta,B2C,35-44,West India,Organic Search,Content Marketing,2024-02-01,12,Laptop,No,No,No,0.0,310,No,1,Not Applicable,Interest,Not Converted
+CUST10226,Pallavi Sharma,B2C,25-34,North India,Social Media,Facebook Festive,2024-07-10,7,Tablet,Yes,No,No,0.0,303,No,3,Not Applicable,Consideration,Not Converted
+CUST99545,Sneha Reddy,B2C,18-24,South India,Social Media,Instagram Reels Push,2024-09-16,2,Fitness Band,No,No,No,0.0,256,No,2,Not Applicable,Interest,Not Converted
+CUST80462,Divya Chauhan,SME,55+,North India,Email Marketing,Cart Abandonment,2024-02-21,4,Printer,Yes,No,No,0.0,159,No,3,Not Applicable,Consideration,Not Converted
+CUST60966,Mohan Singh,B2B,18-24,North India,Organic Search,Google Organic Push,2024-04-06,6,Laptop,Yes,No,No,0.0,279,No,4,Not Applicable,Consideration,Not Converted
+CUST96462,Madhuri Menon,SME,18-24,West India,Email Marketing,Seasonal Offer,2024-09-26,5,SSD Drive,Yes,Yes,Yes,23019.13,175,No,4,Churned,Purchase,Converted
+CUST65878,Anjali Pillai,B2C,25-34,South India,Paid Ads,YouTube Ads,2024-11-08,4,Monitor,No,No,No,0.0,369,No,3,Not Applicable,Interest,Not Converted
+CUST99660,Tarun Patel,B2C,18-24,Central India,Paid Ads,Meta Campaign Pro,2024-11-24,3,Laptop,No,No,No,0.0,269,No,1,Not Applicable,Interest,Not Converted
+CUST80485,Ananya Saxena,SME,45-54,West India,Paid Ads,Meta Campaign Pro,2024-09-17,4,SSD Drive,Yes,Yes,Yes,21399.77,282,No,4,Retained,Purchase,Converted
+CUST36687,Simran Mehta,B2B,35-44,North India,Paid Ads,Google Ads Q1,2024-05-28,1,Headphones,No,No,No,0.0,277,No,2,Not Applicable,Awareness,Not Converted
+CUST39933,Swati Dubey,SME,18-24,North India,Organic Search,Content Marketing,2024-05-12,7,Keyboard,No,No,No,0.0,250,No,2,Not Applicable,Interest,Not Converted
+CUST92076,Nisha Mehta,SME,35-44,Central India,Paid Ads,Google Ads Q1,2024-07-31,7,Keyboard,Yes,No,No,0.0,361,No,3,Not Applicable,Consideration,Not Converted
+CUST92121,Tarun Rao,B2C,35-44,North India,Email Marketing,Welcome Series,2024-11-22,2,Tablet,No,No,No,0.0,195,No,2,Not Applicable,Interest,Not Converted
+CUST34033,Gaurav Agarwal,B2C,35-44,Central India,Email Marketing,Loyalty Rewards,2024-05-25,5,Smartwatch,No,No,No,0.0,296,No,2,Not Applicable,Interest,Not Converted
+CUST36493,Neha Kapoor,SME,25-34,West India,Organic Search,Google Organic Push,2024-02-25,2,Laptop,No,No,No,0.0,437,No,1,Not Applicable,Interest,Not Converted
+CUST18834,Meera Pillai,B2B,25-34,North India,Email Marketing,Welcome Series,2024-12-05,8,Gaming Console,No,No,No,0.0,292,No,1,Not Applicable,Interest,Not Converted
+CUST11862,Sneha Agarwal,SME,25-34,North India,Paid Ads,Google Ads Q1,2024-07-19,4,Smartwatch,No,No,No,0.0,121,No,1,Not Applicable,Interest,Not Converted
+CUST92210,Sanjay Agarwal,B2B,25-34,East India,Organic Search,SEO Blog Drive,2024-11-04,4,Speaker,Yes,Yes,Yes,8595.38,381,No,3,Churned,Purchase,Converted
+CUST52160,Swati Patel,B2C,18-24,North India,Paid Ads,Google Ads Q1,2024-07-17,6,Smartphone,No,No,No,0.0,245,No,3,Not Applicable,Interest,Not Converted
+CUST14613,Ashish Kapoor,B2C,35-44,Central India,Referral,Affiliate Network,2024-07-16,3,Printer,Yes,No,No,0.0,319,No,3,Not Applicable,Consideration,Not Converted
+CUST93453,Preeti Chatterjee,SME,18-24,West India,Paid Ads,Meta Campaign Pro,2024-05-26,5,Tablet,No,No,No,0.0,295,No,2,Not Applicable,Interest,Not Converted
+CUST43713,Amit Mishra,B2B,25-34,South India,Organic Search,Google Organic Push,2024-12-29,7,Fitness Band,Yes,Yes,No,0.0,136,No,3,Not Applicable,Intent,Not Converted
+CUST64752,Preeti Iyer,B2C,55+,South India,Paid Ads,YouTube Ads,2024-03-09,6,Headphones,Yes,No,No,0.0,333,No,3,Not Applicable,Consideration,Not Converted
+CUST96419,Sunita Mishra,SME,35-44,East India,Paid Ads,Display Retargeting,2024-04-19,4,Monitor,Yes,No,No,0.0,246,No,4,Not Applicable,Consideration,Not Converted
+CUST91735,Rajesh Patel,B2C,25-34,East India,Email Marketing,Loyalty Rewards,2024-04-02,9,Laptop,No,No,No,0.0,448,No,2,Not Applicable,Interest,Not Converted
+CUST97424,Kavya Verma,SME,35-44,East India,Email Marketing,Cart Abandonment,2024-03-18,4,Monitor,Yes,No,No,0.0,319,No,3,Not Applicable,Consideration,Not Converted
+CUST90258,Pallavi Iyer,B2B,18-24,North India,Organic Search,SEO Blog Drive,2024-01-05,8,Fitness Band,Yes,No,No,0.0,125,No,3,Not Applicable,Consideration,Not Converted
+CUST56752,Sanjay Iyer,B2C,25-34,East India,Paid Ads,Display Retargeting,2024-10-25,8,Monitor,No,No,No,0.0,252,No,1,Not Applicable,Interest,Not Converted
+CUST83647,Amit Pandey,SME,18-24,North India,Social Media,LinkedIn B2B Drive,2024-03-22,5,Router,No,No,No,0.0,151,No,3,Not Applicable,Interest,Not Converted
+CUST42688,Divya Khanna,SME,45-54,North India,Organic Search,Google Organic Push,2024-08-30,4,Tablet,No,No,No,0.0,30,No,2,Not Applicable,Interest,Not Converted
+CUST67794,Komal Tiwari,B2C,45-54,Central India,Referral,Affiliate Network,2024-06-25,7,Smartphone,No,No,No,0.0,120,No,1,Not Applicable,Interest,Not Converted
+CUST27687,Sunita Nair,B2B,45-54,North India,Referral,Affiliate Network,2024-04-10,9,Camera,Yes,No,No,0.0,279,No,4,Not Applicable,Consideration,Not Converted
+CUST74847,Priya Reddy,SME,25-34,North India,Social Media,Instagram Reels Push,2024-09-19,3,Speaker,No,No,No,0.0,187,No,1,Not Applicable,Interest,Not Converted
+CUST51755,Amit Patel,B2B,35-44,North India,Referral,Friend Invite Bonus,2024-01-21,3,Gaming Console,Yes,No,No,0.0,296,No,4,Not Applicable,Consideration,Not Converted
+CUST91811,Aarav Iyer,B2B,25-34,North India,Paid Ads,YouTube Ads,2024-01-19,6,Smartwatch,No,No,No,0.0,296,No,2,Not Applicable,Interest,Not Converted
+CUST77185,Shruti Pillai,B2B,18-24,South India,Organic Search,SEO Blog Drive,2024-09-07,3,Smartphone,No,No,No,0.0,236,No,2,Not Applicable,Interest,Not Converted
+CUST51761,Nikhil Pandey,B2C,45-54,East India,Organic Search,SEO Blog Drive,2024-03-31,4,Tablet,No,No,No,0.0,241,No,1,Not Applicable,Interest,Not Converted
+CUST21453,Vikram Sharma,B2B,35-44,South India,Social Media,Instagram Reels Push,2024-03-20,5,Fitness Band,No,No,No,0.0,243,No,2,Not Applicable,Interest,Not Converted
+CUST90290,Divya Patel,B2B,25-34,West India,Organic Search,SEO Blog Drive,2024-02-16,1,Gaming Console,Yes,No,No,0.0,211,No,3,Not Applicable,Consideration,Not Converted
+CUST91979,Pallavi Mehta,B2C,25-34,Central India,Email Marketing,Cart Abandonment,2024-08-28,3,Router,No,No,No,0.0,341,No,2,Not Applicable,Interest,Not Converted
+CUST20427,Kavya Mehta,B2C,45-54,West India,Organic Search,SEO Blog Drive,2024-12-25,6,Headphones,Yes,Yes,No,0.0,184,No,2,Not Applicable,Intent,Not Converted
+CUST93269,Komal Nair,B2B,25-34,South India,Paid Ads,Display Retargeting,2024-05-03,5,Router,No,No,No,0.0,243,No,1,Not Applicable,Interest,Not Converted
+CUST18076,Vikram Chatterjee,B2C,35-44,West India,Social Media,Instagram Reels Push,2024-12-11,6,SSD Drive,No,No,No,0.0,229,No,3,Not Applicable,Interest,Not Converted
+CUST98408,Neha Agarwal,B2B,45-54,South India,Email Marketing,Welcome Series,2024-10-18,3,Fitness Band,Yes,Yes,No,0.0,207,No,3,Not Applicable,Intent,Not Converted
+CUST81554,Geeta Mehta,B2C,18-24,West India,Paid Ads,YouTube Ads,2024-06-15,8,Fitness Band,No,No,No,0.0,255,No,2,Not Applicable,Interest,Not Converted
+CUST70868,Mohan Kumar,B2C,35-44,South India,Organic Search,SEO Blog Drive,2024-06-11,4,Fitness Band,No,No,No,0.0,295,No,3,Not Applicable,Interest,Not Converted
+CUST96739,Kavya Kumar,B2B,25-34,North India,Paid Ads,Meta Campaign Pro,2024-05-18,3,Laptop,No,No,No,0.0,284,No,1,Not Applicable,Interest,Not Converted
+CUST82001,Ritika Shah,B2C,35-44,South India,Paid Ads,Meta Campaign Pro,2024-09-06,9,Laptop,No,No,No,0.0,520,No,2,Not Applicable,Interest,Not Converted
+CUST89667,Suresh Kumar,B2C,55+,East India,Paid Ads,Google Ads Q1,2024-06-06,5,Camera,No,No,No,0.0,306,No,2,Not Applicable,Interest,Not Converted
+CUST66229,Sunita Singh,B2B,25-34,South India,Paid Ads,Meta Campaign Pro,2024-07-08,5,Monitor,Yes,Yes,Yes,21321.3,242,No,5,Retained,Purchase,Converted
+CUST72414,Ritika Kapoor,B2C,45-54,West India,Social Media,LinkedIn B2B Drive,2024-11-19,5,LED TV,Yes,No,No,0.0,318,No,2,Not Applicable,Consideration,Not Converted
+CUST42649,Simran Tiwari,B2C,18-24,West India,Organic Search,SEO Blog Drive,2024-11-15,3,Speaker,No,No,No,0.0,86,No,3,Not Applicable,Interest,Not Converted
+CUST44866,Vikram Bose,B2C,25-34,East India,Email Marketing,Seasonal Offer,2024-01-31,4,Headphones,No,No,No,0.0,153,No,2,Not Applicable,Interest,Not Converted
+CUST91350,Harsh Kapoor,B2C,25-34,South India,Referral,Affiliate Network,2024-10-01,3,Gaming Console,No,No,No,0.0,400,No,1,Not Applicable,Interest,Not Converted
+CUST17938,Geeta Pandey,B2C,45-54,South India,Social Media,LinkedIn B2B Drive,2024-12-24,7,Laptop,Yes,Yes,Yes,3082.03,227,No,5,Retained,Purchase,Converted
+CUST58317,Preeti Menon,SME,18-24,West India,Paid Ads,YouTube Ads,2024-06-09,2,Smartwatch,No,No,No,0.0,242,No,1,Not Applicable,Interest,Not Converted
+CUST86871,Rahul Agarwal,SME,18-24,East India,Paid Ads,Display Retargeting,2024-03-13,3,SSD Drive,No,No,No,0.0,305,No,1,Not Applicable,Interest,Not Converted
